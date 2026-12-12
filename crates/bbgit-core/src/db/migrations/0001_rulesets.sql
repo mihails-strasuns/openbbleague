@@ -28,7 +28,7 @@ CREATE TABLE ruleset_doc (
     PRIMARY KEY (version_id, name)
 ) STRICT;
 
--- RULES-001: a published version never changes.
+-- MODEL-005: a published version never changes.
 CREATE TRIGGER ruleset_version_no_update BEFORE UPDATE ON ruleset_version
 BEGIN SELECT RAISE(ABORT, 'ruleset versions are immutable'); END;
 CREATE TRIGGER ruleset_version_no_delete BEFORE DELETE ON ruleset_version

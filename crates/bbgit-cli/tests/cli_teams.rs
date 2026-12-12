@@ -12,7 +12,7 @@ use std::path::{Path, PathBuf};
 use assert_cmd::Command;
 
 const L: &str = "nuffle-cup";
-const ERRATA: &str = "bb2025_dc_2026_11";
+const ERRATA: &str = "bb2025_e1_2026_12_09";
 const GAWAIN: &str = "Reavers.'Sir Gawain'";
 
 // ------------------------------------------------------------------------------------------

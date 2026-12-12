@@ -36,7 +36,7 @@ fn import_creates_base_and_errata_versions() {
         (errata.kind, errata.parent_id.as_deref()),
         (VersionKind::Errata, Some(BASE))
     );
-    assert_eq!(errata.errata_applied, ["dc_2026_11"]);
+    assert_eq!(errata.errata_applied, ["bb2025_e1_2026_12_09"]);
     assert_ne!(base.content_hash, errata.content_hash);
 }
 
@@ -78,7 +78,7 @@ fn req_model_002_pre_and_post_errata_differ_by_recorded_changes() {
     let recorded = post["errata.json"]["changes"].as_array().unwrap().len();
     assert_eq!(recorded, 19);
 
-    let sources = HashSet::from(["dc_2026_11".to_owned()]);
+    let sources = HashSet::from(["bb2025_e1_2026_12_09".to_owned()]);
     let mut reverted_steps = Vec::new();
     for (name, doc) in &post {
         let mut doc = doc.clone();

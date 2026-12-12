@@ -194,7 +194,7 @@ mod tests {
     use serde_json::json;
 
     fn src() -> HashSet<String> {
-        HashSet::from(["dc".to_owned()])
+        HashSet::from(["rs_e1_2026_01_01".to_owned()])
     }
 
     #[test]
@@ -203,11 +203,11 @@ mod tests {
             "id": "knight", "cost": 100, "skills": [{"skill": "block"}, {"skill": "loner", "param": "3+"}],
             "secondary": ["a"],
             "errata": [
-                {"op": "set", "field": "cost", "previous": 95, "current": 100, "source": "dc", "ref": "r"},
+                {"op": "set", "field": "cost", "previous": 95, "current": 100, "source": "rs_e1_2026_01_01", "ref": "r"},
                 {"op": "set", "field": "skills", "key": {"skill": "loner"}, "attr": "param",
-                 "previous": "4+", "current": "3+", "source": "dc", "ref": "r"},
-                {"op": "add", "field": "skills", "value": {"skill": "block"}, "source": "dc", "ref": "r"},
-                {"op": "remove", "field": "secondary", "value": "m", "source": "dc", "ref": "r"},
+                 "previous": "4+", "current": "3+", "source": "rs_e1_2026_01_01", "ref": "r"},
+                {"op": "add", "field": "skills", "value": {"skill": "block"}, "source": "rs_e1_2026_01_01", "ref": "r"},
+                {"op": "remove", "field": "secondary", "value": "m", "source": "rs_e1_2026_01_01", "ref": "r"},
                 {"op": "set", "field": "cost", "previous": 1, "current": 2, "source": "other", "ref": "r"}
             ]
         }]});
@@ -228,7 +228,7 @@ mod tests {
     #[test]
     fn mismatched_current_value_is_an_error() {
         let mut doc = json!({"cost": 7, "errata": [
-            {"op": "set", "field": "cost", "previous": 1, "current": 2, "source": "dc", "ref": "r"}]});
+            {"op": "set", "field": "cost", "previous": 1, "current": 2, "source": "rs_e1_2026_01_01", "ref": "r"}]});
         assert!(transform(&mut doc, &src(), Direction::Revert).is_err());
     }
 }

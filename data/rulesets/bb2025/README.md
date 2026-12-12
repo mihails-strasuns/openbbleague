@@ -9,7 +9,7 @@ JSON is pretty-printed with a 2-space indent.
 
 | File | Contents |
 |---|---|
-| `ruleset.json` | Manifest: the two derivable versions (`bb2025_base`, `bb2025_dc_2026_11`) and the data file list. |
+| `ruleset.json` | Manifest: the two derivable versions (`bb2025_base`, `bb2025_e1_2026_12_09`) and the data file list. |
 | `teams.json` | `leagues`, team `special_rules`, `favoured_of_choices`, and 31 `teams` with 165 positionals. |
 | `skills.json` | 110 skills and traits: category, active/passive, mandatory (`*`), elite, parameter kind, skill-table position, `requires_any_of`, `incompatible_with`. |
 | `star_players.json` | 64 star players: cost, mega-star flag, one or more profiles (pairs), special rule name, `plays_for`. |
@@ -49,7 +49,13 @@ scraper's validation, described under Method.
 ## Errata scheme
 
 The errata here come from one official release, Games Workshop's **Blood Bowl December Update**
-(FAQ and errata), announced on 2026-12-09. `errata.json` → `documents` names it with its
+(FAQ and errata), announced on 2026-12-09.
+
+**Naming.** An errata release is named `<ruleset>_e<sequence>_<YYYY>_<MM>_<DD>`: the ruleset, the
+release's place among the ruleset's errata (from 1, in `documents` order) and its publication
+date. The December Update is `bb2025_e1_2026_12_09`. A ruleset version is named after the last
+release it applies (`bb2025_e1_2026_12_09` is `bb2025` with that release), or `<ruleset>_base`
+before any. The schemas and the importer refuse any other name. `errata.json` → `documents` names it with its
 publisher, publication date, announcement URL and download page; every errata release added later
 must carry the same, so each change can be traced to an official announcement.
 
@@ -63,7 +69,7 @@ No `<s>`, `<strike>` or CSS line-through is used. The scraper renders every page
 **Every field holds the post-errata value.** An object that changed carries an `errata` array. Each change is one of:
 
 ```json
-{"op": "set",    "field": "cost", "previous": 95000, "current": 100000, "source": "dc_2026_11", "ref": "Page 162 - Bretonnian Teams - Grail Knight"}
+{"op": "set",    "field": "cost", "previous": 95000, "current": 100000, "source": "bb2025_e1_2026_12_09", "ref": "Page 162 - Bretonnian Teams - Grail Knight"}
 {"op": "set",    "field": "skills", "key": {"skill": "loner"}, "attr": "param", "previous": "4+", "current": "3+", ...}
 {"op": "add",    "field": "skills", "value": {"skill": "hit_and_run", "param": null}, ...}
 {"op": "remove", "field": "secondary", "value": "mutation", ...}
@@ -72,7 +78,7 @@ No `<s>`, `<strike>` or CSS line-through is used. The scraper renders every page
 `remove_entry` and `add_entry` (with no field) are reserved for a whole object that errata removed or added. The current site has none.
 
 To build **pre-errata** data, apply each object's `errata` in reverse order: `set` puts back `previous`, `add` removes `value`, and `remove` appends `value` again (list order carries no meaning). The scraper does this round-trip for every positional and checks that it matches the parsed pre-errata page.
-The **post-errata** data is the files as they are. `source` points to `errata.json` → `documents[].id` (`dc_2026_11`), and `ref` is the exact heading of the errata entry.
+The **post-errata** data is the files as they are. `source` points to `errata.json` → `documents[].id` (`bb2025_e1_2026_12_09`), and `ref` is the exact heading of the errata entry.
 
 `errata.json` → `entries` lists every entry of the release, with these `kind` values:
 

@@ -376,7 +376,7 @@ mod tests {
         for line in [
             "user new bob",
             "user new alice",
-            "league new nc --commissioner bob --ruleset bb2025_dc_2026_11",
+            "league new nc --commissioner bob --ruleset bb2025_e1_2026_12_09",
         ] {
             super::handle(&mut s, &mut ed, line).unwrap();
         }

@@ -1,7 +1,7 @@
 //! Rulesets: immutable, versioned sets of JSON documents (G1, G6).
 //!
 //! A ruleset (e.g. `bb2025`) has one or more versions (e.g. `bb2025_base`,
-//! `bb2025_dc_2026_11`). Each version is the full set of data documents, stored
+//! `bb2025_e1_2026_12_09`). Each version is the full set of data documents, stored
 //! content-addressed so identical documents are shared. Versions never change once stored
 //! (MODEL-005): the database refuses updates and deletes.
 

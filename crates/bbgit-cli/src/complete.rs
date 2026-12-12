@@ -318,7 +318,7 @@ mod tests {
         Names {
             users: vec!["alice".into(), "bob".into(), "Big Mike".into()],
             leagues: vec!["nuffle-cup".into(), "Old World Cup".into()],
-            versions: vec!["bb2025_base".into(), "bb2025_dc_2026_11".into()],
+            versions: vec!["bb2025_base".into(), "bb2025_e1_2026_12_09".into()],
             teams: vec!["bretonnian".into(), "amazon".into()],
             categories: vec!["agility".into(), "general".into()],
             paths: PathNames {

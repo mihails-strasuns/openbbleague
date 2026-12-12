@@ -425,7 +425,7 @@
               "field": "cost",
               "previous": 10000,
               "current": 25000,
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 142 - Purchasing Inducements - 0-3 Prayers to Nuffle"
             }
           ]
@@ -696,7 +696,7 @@
               "field": "cost",
               "previous": 10000,
               "current": 25000,
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 142 - Purchasing Inducements - 0-3 Prayers to Nuffle"
             }
           ]
@@ -835,7 +835,7 @@
               "field": "cost",
               "previous": 85000,
               "current": 90000,
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 162 - Bretonnian Teams - Knight Catcher"
             },
             {
@@ -845,7 +845,7 @@
                 "skill": "hit_and_run",
                 "param": null
               },
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 162 - Bretonnian Teams - Knight Catcher"
             }
           ]
@@ -930,7 +930,7 @@
               "field": "cost",
               "previous": 95000,
               "current": 100000,
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 162 - Bretonnian Teams - Grail Knight"
             },
             {
@@ -938,7 +938,7 @@
               "field": "st",
               "previous": 3,
               "current": 4,
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 162 - Bretonnian Teams - Grail Knight"
             }
           ]
@@ -1028,7 +1028,7 @@
               "field": "cost",
               "previous": 10000,
               "current": 25000,
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 142 - Purchasing Inducements - 0-3 Prayers to Nuffle"
             }
           ]
@@ -1378,7 +1378,7 @@
               "field": "cost",
               "previous": 10000,
               "current": 25000,
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 142 - Purchasing Inducements - 0-3 Prayers to Nuffle"
             }
           ]
@@ -1733,7 +1733,7 @@
               "field": "cost",
               "previous": 10000,
               "current": 25000,
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 142 - Purchasing Inducements - 0-3 Prayers to Nuffle"
             }
           ]
@@ -2136,7 +2136,7 @@
               "attr": "param",
               "previous": "4+",
               "current": "3+",
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 165 - Chaos Renegade Teams - Ogre"
             },
             {
@@ -2146,7 +2146,7 @@
                 "skill": "mighty_blow",
                 "param": null
               },
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 165 - Chaos Renegade Teams - Ogre"
             }
           ]
@@ -2292,7 +2292,7 @@
               "field": "cost",
               "previous": 10000,
               "current": 25000,
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 142 - Purchasing Inducements - 0-3 Prayers to Nuffle"
             }
           ]
@@ -2596,7 +2596,7 @@
               "field": "cost",
               "previous": 10000,
               "current": 25000,
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 142 - Purchasing Inducements - 0-3 Prayers to Nuffle"
             }
           ]
@@ -2746,7 +2746,7 @@
               "op": "add",
               "field": "secondary",
               "value": "agility",
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 167 - Dwarf Teams - Dwarf Runner"
             }
           ]
@@ -2900,7 +2900,7 @@
               "field": "cost",
               "previous": 170000,
               "current": 120000,
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 167 - Dwarf Teams - Deathroller"
             }
           ]
@@ -2970,7 +2970,7 @@
               "field": "cost",
               "previous": 10000,
               "current": 25000,
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 142 - Purchasing Inducements - 0-3 Prayers to Nuffle"
             }
           ]
@@ -3237,7 +3237,7 @@
               "field": "cost",
               "previous": 10000,
               "current": 25000,
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 142 - Purchasing Inducements - 0-3 Prayers to Nuffle"
             }
           ]
@@ -3557,7 +3557,7 @@
               "field": "cost",
               "previous": 10000,
               "current": 25000,
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 142 - Purchasing Inducements - 0-3 Prayers to Nuffle"
             }
           ]
@@ -4046,7 +4046,7 @@
               "field": "cost",
               "previous": 10000,
               "current": 25000,
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 142 - Purchasing Inducements - 0-3 Prayers to Nuffle"
             }
           ]
@@ -4326,7 +4326,7 @@
               "field": "cost",
               "previous": 10000,
               "current": 25000,
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 142 - Purchasing Inducements - 0-3 Prayers to Nuffle"
             }
           ]
@@ -4593,7 +4593,7 @@
               "field": "cost",
               "previous": 10000,
               "current": 25000,
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 142 - Purchasing Inducements - 0-3 Prayers to Nuffle"
             }
           ]
@@ -4877,7 +4877,7 @@
               "op": "remove",
               "field": "secondary",
               "value": "mutation",
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Pages 172, 173 & 180 - Human Teams, Imperial Nobility Teams, Old World Alliance Teams - Ogre"
             }
           ]
@@ -4967,7 +4967,7 @@
               "field": "cost",
               "previous": 10000,
               "current": 25000,
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 142 - Purchasing Inducements - 0-3 Prayers to Nuffle"
             }
           ]
@@ -5218,7 +5218,7 @@
               "op": "remove",
               "field": "secondary",
               "value": "mutation",
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Pages 172, 173 & 180 - Human Teams, Imperial Nobility Teams, Old World Alliance Teams - Ogre"
             }
           ]
@@ -5308,7 +5308,7 @@
               "field": "cost",
               "previous": 10000,
               "current": 25000,
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 142 - Purchasing Inducements - 0-3 Prayers to Nuffle"
             }
           ]
@@ -5587,7 +5587,7 @@
               "field": "cost",
               "previous": 10000,
               "current": 25000,
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 142 - Purchasing Inducements - 0-3 Prayers to Nuffle"
             }
           ]
@@ -5872,7 +5872,7 @@
               "field": "cost",
               "previous": 10000,
               "current": 25000,
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 142 - Purchasing Inducements - 0-3 Prayers to Nuffle"
             }
           ]
@@ -6203,7 +6203,7 @@
               "field": "cost",
               "previous": 10000,
               "current": 25000,
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 142 - Purchasing Inducements - 0-3 Prayers to Nuffle"
             }
           ]
@@ -6632,7 +6632,7 @@
               "field": "cost",
               "previous": 10000,
               "current": 25000,
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 142 - Purchasing Inducements - 0-3 Prayers to Nuffle"
             }
           ]
@@ -6985,7 +6985,7 @@
               "field": "cost",
               "previous": 10000,
               "current": 25000,
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 142 - Purchasing Inducements - 0-3 Prayers to Nuffle"
             }
           ]
@@ -7312,7 +7312,7 @@
               "field": "cost",
               "previous": 10000,
               "current": 25000,
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 142 - Purchasing Inducements - 0-3 Prayers to Nuffle"
             }
           ]
@@ -7558,7 +7558,7 @@
               "field": "cost",
               "previous": 10000,
               "current": 25000,
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 142 - Purchasing Inducements - 0-3 Prayers to Nuffle"
             }
           ]
@@ -7701,7 +7701,7 @@
               "field": "qty_max",
               "previous": 5,
               "current": 3,
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 180 - Old World Alliance Teams - Halfling Hopeful"
             }
           ]
@@ -8017,7 +8017,7 @@
               "op": "remove",
               "field": "secondary",
               "value": "mutation",
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Pages 172, 173 & 180 - Human Teams, Imperial Nobility Teams, Old World Alliance Teams - Ogre"
             }
           ]
@@ -8087,7 +8087,7 @@
                 "skill": "loner",
                 "param": "4+"
               },
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 180 - Old World Alliance Teams - Altern Forest Treeman"
             }
           ]
@@ -8177,7 +8177,7 @@
               "field": "cost",
               "previous": 10000,
               "current": 25000,
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 142 - Purchasing Inducements - 0-3 Prayers to Nuffle"
             }
           ]
@@ -8321,7 +8321,7 @@
               "field": "pa",
               "previous": 3,
               "current": 4,
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 181 - Orc Teams - Goblin Lineman"
             }
           ]
@@ -8441,14 +8441,14 @@
               "op": "remove",
               "field": "primary",
               "value": "general",
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 181 - Orc Teams - Big Un Blocker"
             },
             {
               "op": "add",
               "field": "secondary",
               "value": "general",
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 181 - Orc Teams - Big Un Blocker"
             }
           ]
@@ -8580,7 +8580,7 @@
               "field": "cost",
               "previous": 10000,
               "current": 25000,
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 142 - Purchasing Inducements - 0-3 Prayers to Nuffle"
             }
           ]
@@ -8896,7 +8896,7 @@
               "field": "cost",
               "previous": 10000,
               "current": 25000,
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 142 - Purchasing Inducements - 0-3 Prayers to Nuffle"
             }
           ]
@@ -9215,7 +9215,7 @@
               "field": "cost",
               "previous": 10000,
               "current": 25000,
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 142 - Purchasing Inducements - 0-3 Prayers to Nuffle"
             }
           ]
@@ -9656,7 +9656,7 @@
               "field": "cost",
               "previous": 10000,
               "current": 25000,
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 142 - Purchasing Inducements - 0-3 Prayers to Nuffle"
             }
           ]
@@ -9945,7 +9945,7 @@
               "field": "cost",
               "previous": 10000,
               "current": 25000,
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 142 - Purchasing Inducements - 0-3 Prayers to Nuffle"
             }
           ]
@@ -10439,7 +10439,7 @@
               "field": "cost",
               "previous": 10000,
               "current": 25000,
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 142 - Purchasing Inducements - 0-3 Prayers to Nuffle"
             }
           ]
@@ -10758,7 +10758,7 @@
               "field": "cost",
               "previous": 10000,
               "current": 25000,
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 142 - Purchasing Inducements - 0-3 Prayers to Nuffle"
             }
           ]
@@ -11055,7 +11055,7 @@
               "field": "cost",
               "previous": 10000,
               "current": 25000,
-              "source": "dc_2026_11",
+              "source": "bb2025_e1_2026_12_09",
               "ref": "Page 142 - Purchasing Inducements - 0-3 Prayers to Nuffle"
             }
           ]

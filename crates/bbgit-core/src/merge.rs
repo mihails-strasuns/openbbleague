@@ -858,7 +858,7 @@ mod tests {
         (
             state,
             LeagueRules::load(&db, "bb2025_base", preset).unwrap(),
-            LeagueRules::load(&db, "bb2025_dc_2026_11", preset).unwrap(),
+            LeagueRules::load(&db, "bb2025_e1_2026_12_09", preset).unwrap(),
         )
     }
 

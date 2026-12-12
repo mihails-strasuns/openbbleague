@@ -56,7 +56,7 @@ CREATE TABLE change (
 
 CREATE INDEX change_object ON change (object_id);
 
--- Signatures sit outside the hashed content, so co-signers can be added later (PROV-006).
+-- Signatures sit outside the hashed content, so co-signers can be added later (EVENT-015).
 CREATE TABLE event_signature (
     event_id   TEXT NOT NULL REFERENCES event (id),
     user       TEXT NOT NULL,                      -- user object id
@@ -64,7 +64,7 @@ CREATE TABLE event_signature (
     PRIMARY KEY (event_id, user)
 ) STRICT;
 
--- Cache of every object's current state; rebuildable from the layers (LAYER-001).
+-- Cache of every object's current state; rebuildable from the layers (EVENT-001).
 CREATE TABLE object_state (
     object_id  TEXT PRIMARY KEY REFERENCES object (id),
     event_id   TEXT NOT NULL REFERENCES event (id),

@@ -98,25 +98,27 @@ fn req_model_011_new_preset_file_becomes_selectable() {
 fn req_model_010_preset_for_another_ruleset_is_refused() {
     let tmp = tempfile::tempdir().unwrap();
     copy_rulesets(tmp.path());
-    // A second ruleset: a copy of bb2025 under another id.
+    // A second ruleset: a copy of bb2025, renamed throughout (ids, errata, presets).
     let other = tmp.path().join("oldworld");
     copy_dir(&tmp.path().join("bb2025"), &other);
-    let manifest_path = other.join("ruleset.json");
-    let mut manifest: Value =
-        serde_json::from_str(&std::fs::read_to_string(&manifest_path).unwrap()).unwrap();
-    manifest["ruleset"] = json!("oldworld");
-    for v in manifest["versions"].as_array_mut().unwrap() {
-        let id = v["id"].as_str().unwrap().replace("bb2025", "oldworld");
-        v["id"] = json!(id);
+    for dir in [other.clone(), other.join("presets")] {
+        for entry in std::fs::read_dir(&dir).unwrap() {
+            let path = entry.unwrap().path();
+            if path.extension().is_some_and(|e| e == "json") {
+                let text = std::fs::read_to_string(&path)
+                    .unwrap()
+                    .replace("bb2025", "oldworld");
+                std::fs::remove_file(&path).unwrap();
+                let name = path
+                    .file_name()
+                    .unwrap()
+                    .to_str()
+                    .unwrap()
+                    .replace("bb2025", "oldworld");
+                std::fs::write(dir.join(name), text).unwrap();
+            }
+        }
     }
-    write_json(&manifest_path, &manifest);
-    let preset_path = other.join("presets/bb2025-standard.json");
-    let mut standard: Value =
-        serde_json::from_str(&std::fs::read_to_string(&preset_path).unwrap()).unwrap();
-    std::fs::remove_file(&preset_path).unwrap();
-    standard["id"] = json!("oldworld-standard");
-    standard["ruleset"] = json!("oldworld");
-    write_json(&other.join("presets/oldworld-standard.json"), &standard);
 
     let db = Db::open_in_memory().unwrap();
     ruleset::import_dir(&db, tmp.path()).unwrap();

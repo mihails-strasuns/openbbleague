@@ -31,7 +31,7 @@ bbgit ruleset teams
 bbgit ruleset team bretonnian                    # errata-changed values marked with *
 bbgit ruleset team bretonnian -r bb2025_base      # pick a version with -r
 bbgit ruleset skills --category agility
-bbgit ruleset diff bb2025_base bb2025_dc_2026_11
+bbgit ruleset diff bb2025_base bb2025_e1_2026_12_09
 ```
 
 ## Interactive shell
@@ -199,8 +199,8 @@ A commissioner moves a league to another ruleset version (an errata) or preset w
 event. History is never rewritten; the merge is a layer on top, and the mode is required:
 
 ```sh
-bbgit -L nuffle-cup league merge bb2025_dc_2026_11 --mode retro --dry-run   # preview, records nothing
-bbgit -L nuffle-cup league merge bb2025_dc_2026_11 --mode retro --reason "December update errata"
+bbgit -L nuffle-cup league merge bb2025_e1_2026_12_09 --mode retro --dry-run   # preview, records nothing
+bbgit -L nuffle-cup league merge bb2025_e1_2026_12_09 --mode retro --reason "December update errata"
 bbgit -L nuffle-cup league merge --preset house --mode forward
 ```
 

@@ -120,6 +120,9 @@ fn import_ruleset(
         latest.insert(file.clone(), doc);
     }
 
+    check_version_names(&manifest, latest.get("errata.json"))
+        .map_err(|e| Error::Invalid(format!("{}: {e}", dir.display())))?;
+
     // The source files hold the values of the version with every errata applied.
     let all_errata: HashSet<String> = manifest
         .versions
@@ -229,4 +232,144 @@ fn import_ruleset(
         parent = Some(mv.id.clone());
     }
     Ok((manifest.ruleset, outcomes))
+}
+
+/// The id of a ruleset's `seq`-th errata release (from 1), published on `date` (`YYYY-MM-DD`):
+/// `<ruleset>_e<seq>_<YYYY>_<MM>_<DD>`, e.g. `bb2025_e1_2026_12_09`. The version with that
+/// release applied takes the same id.
+fn errata_id(ruleset: &str, seq: usize, date: &str) -> String {
+    format!("{ruleset}_e{seq}_{}", date.replace('-', "_"))
+}
+
+/// The id of a ruleset's version before any errata: `<ruleset>_base`.
+fn base_id(ruleset: &str) -> String {
+    format!("{ruleset}_base")
+}
+
+/// Check the naming pattern: each errata release in `errata.json` is named by [`errata_id`]
+/// with its position and date, in order; a version without errata is [`base_id`]; a version
+/// with errata applies the releases in order from the first, and takes the last one's id.
+fn check_version_names(
+    manifest: &Manifest,
+    errata: Option<&Value>,
+) -> std::result::Result<(), String> {
+    let ruleset = &manifest.ruleset;
+    let documents = errata
+        .and_then(|e| e["documents"].as_array())
+        .map(Vec::as_slice)
+        .unwrap_or_default();
+    let mut releases = Vec::new();
+    for (i, d) in documents.iter().enumerate() {
+        let (id, date) = (
+            d["id"].as_str().unwrap_or(""),
+            d["date"].as_str().unwrap_or(""),
+        );
+        let want = errata_id(ruleset, i + 1, date);
+        if id != want {
+            return Err(format!(
+                "errata release {} ({date}) must be named '{want}', not '{id}'",
+                i + 1
+            ));
+        }
+        releases.push(want);
+    }
+    for v in &manifest.versions {
+        let n = v.errata_applied.len();
+        let want = match v.errata_applied.last() {
+            None => base_id(ruleset),
+            Some(last) => {
+                if releases.get(..n) != Some(&v.errata_applied[..]) {
+                    return Err(format!(
+                        "version '{}' must apply the errata releases in order from the first",
+                        v.id
+                    ));
+                }
+                last.clone()
+            }
+        };
+        if v.id != want {
+            return Err(format!("version '{}' must be named '{want}'", v.id));
+        }
+    }
+    Ok(())
+}
+
+#[cfg(test)]
+mod tests {
+    use serde_json::json;
+
+    use super::*;
+
+    fn manifest(versions: &[(&str, &[&str])]) -> Manifest {
+        Manifest {
+            ruleset: "bb2025".into(),
+            name: "Blood Bowl".into(),
+            versions: versions
+                .iter()
+                .map(|(id, applied)| ManifestVersion {
+                    id: (*id).into(),
+                    description: String::new(),
+                    errata_applied: applied.iter().map(|s| (*s).to_owned()).collect(),
+                })
+                .collect(),
+            data_files: vec![],
+        }
+    }
+
+    fn errata(ids_dates: &[(&str, &str)]) -> Value {
+        json!({"documents": ids_dates.iter()
+            .map(|(id, date)| json!({"id": id, "date": date}))
+            .collect::<Vec<_>>()})
+    }
+
+    const E1: &str = "bb2025_e1_2026_12_09";
+    const E2: &str = "bb2025_e2_2027_03_01";
+
+    #[test]
+    fn ids_are_base_sequence_and_date() {
+        assert_eq!(errata_id("bb2025", 1, "2026-12-09"), E1);
+        assert_eq!(
+            errata_id("bb2025", 12, "2030-01-31"),
+            "bb2025_e12_2030_01_31"
+        );
+        assert_eq!(base_id("bb2025"), "bb2025_base");
+    }
+
+    #[test]
+    fn well_named_versions_pass() {
+        let e = errata(&[(E1, "2026-12-09"), (E2, "2027-03-01")]);
+        let m = manifest(&[("bb2025_base", &[]), (E1, &[E1]), (E2, &[E1, E2])]);
+        assert_eq!(check_version_names(&m, Some(&e)), Ok(()));
+        assert_eq!(
+            check_version_names(&manifest(&[("bb2025_base", &[])]), None),
+            Ok(())
+        );
+    }
+
+    #[test]
+    fn a_release_named_off_pattern_is_refused() {
+        let base = manifest(&[("bb2025_base", &[])]);
+        for docs in [
+            errata(&[("dc_2026_11", "2026-12-09")]),
+            errata(&[("bb2025_e1_2026_12_10", "2026-12-09")]),
+            errata(&[("bb2025_e2_2026_12_09", "2026-12-09")]),
+            errata(&[(E2, "2027-03-01"), (E1, "2026-12-09")]),
+        ] {
+            assert!(check_version_names(&base, Some(&docs)).is_err(), "{docs}");
+        }
+    }
+
+    #[test]
+    fn a_version_named_off_pattern_is_refused() {
+        let e = errata(&[(E1, "2026-12-09"), (E2, "2027-03-01")]);
+        for m in [
+            manifest(&[("bb2025", &[])]),
+            manifest(&[("bb2025_post", &[E1])]),
+            manifest(&[(E2, &[E2])]),
+            manifest(&[(E2, &[E2, E1])]),
+            manifest(&[("bb2025_e3_2028_01_01", &[E1, E2, "bb2025_e3_2028_01_01"])]),
+        ] {
+            assert!(check_version_names(&m, Some(&e)).is_err());
+        }
+    }
 }

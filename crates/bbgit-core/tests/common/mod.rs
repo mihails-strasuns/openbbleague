@@ -5,7 +5,7 @@ use std::path::{Path, PathBuf};
 use bbgit_core::{Actor, Db, ruleset, user};
 
 pub const BASE: &str = "bb2025_base";
-pub const ERRATA: &str = "bb2025_dc_2026_11";
+pub const ERRATA: &str = "bb2025_e1_2026_12_09";
 
 pub fn rulesets_dir() -> PathBuf {
     Path::new(env!("CARGO_MANIFEST_DIR")).join("../../data/rulesets")

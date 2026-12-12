@@ -70,7 +70,7 @@ fn init_imports_rulesets_and_creates_site_admin() {
     let site = Site::new();
     let versions = site.ok(&["ruleset", "versions"]);
     assert!(
-        versions.contains("bb2025_base") && versions.contains("bb2025_dc_2026_11"),
+        versions.contains("bb2025_base") && versions.contains("bb2025_e1_2026_12_09"),
         "{versions}"
     );
     let users = site.ok(&["user", "list"]);
@@ -152,7 +152,10 @@ fn ruleset_views_follow_the_league_version_and_mark_errata() {
         knight.contains("100k*") && knight.contains("4*"),
         "{knight}"
     );
-    assert!(team.contains("changed by errata (dc_2026_11)"), "{team}");
+    assert!(
+        team.contains("changed by errata (bb2025_e1_2026_12_09)"),
+        "{team}"
+    );
 
     let base = site.ok(&["ruleset", "team", "bretonnian", "-r", "bb2025_base"]);
     let knight = base.lines().find(|l| l.contains("Grail Knight")).unwrap();
@@ -173,7 +176,7 @@ fn ruleset_views_follow_the_league_version_and_mark_errata() {
 #[test]
 fn ruleset_diff_lists_errata_changes() {
     let site = Site::new();
-    let diff = site.ok(&["ruleset", "diff", "bb2025_base", "bb2025_dc_2026_11"]);
+    let diff = site.ok(&["ruleset", "diff", "bb2025_base", "bb2025_e1_2026_12_09"]);
     assert!(
         diff.contains("deathroller].cost") && diff.contains("170000") && diff.contains("120000"),
         "{diff}"
@@ -208,7 +211,7 @@ fn export_round_trips() {
     let out = site.ok(&[
         "ruleset",
         "export",
-        "bb2025_dc_2026_11",
+        "bb2025_e1_2026_12_09",
         dir.path().to_str().unwrap(),
     ]);
     assert!(out.contains("Exported 9 documents"), "{out}");
@@ -241,7 +244,7 @@ fn league_merge_previews_then_records_in_either_mode() {
         run(&["member", "add", "alice", "coach"]);
         run(&["--as", "alice", "team", "new", "Dwarfs", "dwarf"]);
         run(&["--as", "alice", "team", "buy", "hire.deathroller", "Bomber"]);
-        let merge = ["league", "merge", "bb2025_dc_2026_11", "--mode", mode];
+        let merge = ["league", "merge", "bb2025_e1_2026_12_09", "--mode", mode];
 
         let dry = run(&[&merge[..], &["--dry-run"]].concat());
         assert!(dry.contains("nothing recorded"), "{dry}");
@@ -253,7 +256,7 @@ fn league_merge_previews_then_records_in_either_mode() {
 
         let done = run(&merge);
         assert!(done.contains("league.merge"), "{done}");
-        assert!(run(&["league"]).contains("bb2025_dc_2026_11"));
+        assert!(run(&["league"]).contains("bb2025_e1_2026_12_09"));
         let cv = run(&["team", "show", "Dwarfs.Bomber.cv"]);
         let want = if mode == "retro" { "120k" } else { "170k" };
         assert!(cv.contains(want), "{mode}: {cv}");
