@@ -1,0 +1,29 @@
+{
+  "ruleset": "bb2025",
+  "scraped": "2026-12-11",
+  "name": "Blood Bowl 2025 (Third Season)",
+  "versions": [
+    {
+      "id": "bb2025_base",
+      "description": "Rulebook values before the errata",
+      "errata_applied": []
+    },
+    {
+      "id": "bb2025_dc_2026_11",
+      "description": "With the Blood Bowl December Update errata (Games Workshop, 2026-12-09)",
+      "errata_applied": [
+        "dc_2026_11"
+      ]
+    }
+  ],
+  "data_files": [
+    "skills.json",
+    "teams.json",
+    "star_players.json",
+    "inducements.json",
+    "league.json",
+    "injuries.json",
+    "matched_play.json",
+    "errata.json"
+  ]
+}

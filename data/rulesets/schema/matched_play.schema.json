@@ -1,0 +1,109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.bbgit.invalid/rulesets/matched_play.schema.json",
+  "title": "Matched play",
+  "description": "Skill points and limits by tier, and mega-stars.",
+  "type": "object",
+  "required": [
+    "ruleset",
+    "scraped",
+    "common_budgets",
+    "dedicated_fans_start",
+    "max_each_elite_skill",
+    "max_extra_skills_per_player",
+    "max_mega_stars",
+    "max_secondary_skills_by_tier",
+    "max_star_players_by_tier",
+    "mega_stars",
+    "pair_star_counts_as_one_choice",
+    "skill_point_costs",
+    "skill_points_by_tier",
+    "skills_add_value",
+    "spend_all_gold"
+  ],
+  "properties": {
+    "ruleset": {
+      "$ref": "common.schema.json#/$defs/ruleset_id"
+    },
+    "scraped": {
+      "$ref": "common.schema.json#/$defs/date"
+    },
+    "common_budgets": {
+      "type": "array",
+      "items": {
+        "$ref": "common.schema.json#/$defs/money"
+      },
+      "minItems": 1
+    },
+    "dedicated_fans_start": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "max_each_elite_skill": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "max_extra_skills_per_player": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "max_mega_stars": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "max_secondary_skills_by_tier": {
+      "$ref": "common.schema.json#/$defs/tier_map"
+    },
+    "max_star_players_by_tier": {
+      "$ref": "common.schema.json#/$defs/tier_map"
+    },
+    "mega_stars": {
+      "type": "array",
+      "items": {
+        "$ref": "common.schema.json#/$defs/id"
+      },
+      "uniqueItems": true
+    },
+    "pair_star_counts_as_one_choice": {
+      "type": "boolean"
+    },
+    "skill_point_costs": {
+      "type": "object",
+      "required": [
+        "mega_star",
+        "primary_skill",
+        "secondary_skill",
+        "star_player"
+      ],
+      "properties": {
+        "mega_star": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "primary_skill": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "secondary_skill": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "star_player": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "skill_points_by_tier": {
+      "$ref": "common.schema.json#/$defs/tier_map"
+    },
+    "skills_add_value": {
+      "type": "boolean"
+    },
+    "spend_all_gold": {
+      "type": "boolean"
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,215 @@
+{
+  "ruleset": "bb2025",
+  "scraped": "2026-12-11",
+  "injury_table": {
+    "dice": "2D6",
+    "table": [
+      {
+        "roll": [
+          2,
+          7
+        ],
+        "result": "stunned",
+        "name": "Stunned"
+      },
+      {
+        "roll": [
+          8,
+          9
+        ],
+        "result": "knocked_out",
+        "name": "Knocked-out"
+      },
+      {
+        "roll": [
+          10,
+          12
+        ],
+        "result": "casualty",
+        "name": "Casualty"
+      }
+    ]
+  },
+  "stunty_injury_table": {
+    "dice": "2D6",
+    "applies_to_skill": "stunty",
+    "table": [
+      {
+        "roll": [
+          2,
+          6
+        ],
+        "result": "stunned",
+        "name": "Stunned"
+      },
+      {
+        "roll": [
+          7,
+          8
+        ],
+        "result": "knocked_out",
+        "name": "Knocked-out"
+      },
+      {
+        "roll": [
+          9,
+          9
+        ],
+        "result": "casualty",
+        "name": "Badly Hurt",
+        "casualty_result": "badly_hurt"
+      },
+      {
+        "roll": [
+          10,
+          12
+        ],
+        "result": "casualty",
+        "name": "Casualty"
+      }
+    ]
+  },
+  "casualty_table": {
+    "dice": "D16",
+    "table": [
+      {
+        "roll": [
+          1,
+          8
+        ],
+        "result": "badly_hurt",
+        "name": "Badly Hurt",
+        "effects": {
+          "miss_next_game": false,
+          "niggling_injury": false,
+          "characteristic_reduction": false,
+          "dead": false
+        }
+      },
+      {
+        "roll": [
+          9,
+          10
+        ],
+        "result": "seriously_hurt",
+        "name": "Seriously Hurt",
+        "effects": {
+          "miss_next_game": true,
+          "niggling_injury": false,
+          "characteristic_reduction": false,
+          "dead": false
+        }
+      },
+      {
+        "roll": [
+          11,
+          12
+        ],
+        "result": "serious_injury",
+        "name": "Serious Injury",
+        "effects": {
+          "miss_next_game": true,
+          "niggling_injury": true,
+          "characteristic_reduction": false,
+          "dead": false
+        }
+      },
+      {
+        "roll": [
+          13,
+          14
+        ],
+        "result": "lasting_injury",
+        "name": "Lasting Injury",
+        "effects": {
+          "miss_next_game": true,
+          "niggling_injury": false,
+          "characteristic_reduction": true,
+          "dead": false
+        }
+      },
+      {
+        "roll": [
+          15,
+          16
+        ],
+        "result": "dead",
+        "name": "Dead",
+        "effects": {
+          "miss_next_game": false,
+          "niggling_injury": false,
+          "characteristic_reduction": false,
+          "dead": true
+        }
+      }
+    ],
+    "niggling_injury_modifier": {
+      "per_niggling_injury": 1
+    }
+  },
+  "lasting_injury_table": {
+    "dice": "D6",
+    "table": [
+      {
+        "roll": [
+          1,
+          2
+        ],
+        "id": "head_injury",
+        "name": "Head Injury",
+        "characteristic": "av",
+        "change": -1
+      },
+      {
+        "roll": [
+          3,
+          3
+        ],
+        "id": "smashed_knee",
+        "name": "Smashed Knee",
+        "characteristic": "ma",
+        "change": -1
+      },
+      {
+        "roll": [
+          4,
+          4
+        ],
+        "id": "broken_arm",
+        "name": "Broken Arm",
+        "characteristic": "pa",
+        "change": -1
+      },
+      {
+        "roll": [
+          5,
+          5
+        ],
+        "id": "dislocated_hip",
+        "name": "Dislocated Hip",
+        "characteristic": "ag",
+        "change": -1
+      },
+      {
+        "roll": [
+          6,
+          6
+        ],
+        "id": "broken_shoulder",
+        "name": "Broken Shoulder",
+        "characteristic": "st",
+        "change": -1
+      }
+    ],
+    "unapplicable_reduction_effect": {
+      "miss_next_game": true
+    },
+    "note": "site prints '-1 MV' for Smashed Knee; recorded as ma. Target-number stats worsen: ag/pa target +1, av target -1."
+  },
+  "apothecary": {
+    "uses_per_game": 1,
+    "knocked_out": "becomes_stunned",
+    "casualty": "reroll casualty table, choose either result; badly_hurt = patched up to reserves"
+  },
+  "star_players_casualties_waived_after_game": true
+}

@@ -1,0 +1,166 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.bbgit.invalid/rulesets/skills.schema.json",
+  "title": "Skills and traits",
+  "description": "Skill categories and every skill and trait.",
+  "type": "object",
+  "required": [
+    "ruleset",
+    "scraped",
+    "categories",
+    "skills"
+  ],
+  "properties": {
+    "ruleset": {
+      "$ref": "common.schema.json#/$defs/ruleset_id"
+    },
+    "scraped": {
+      "$ref": "common.schema.json#/$defs/date"
+    },
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "letter"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "common.schema.json#/$defs/skill_category"
+          },
+          "letter": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[A-Z]$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "skills": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/skill"
+      },
+      "minItems": 1
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "skill": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "kind",
+        "category",
+        "activation",
+        "mandatory",
+        "elite",
+        "parameter",
+        "random_table",
+        "requires_any_of",
+        "incompatible_with",
+        "rules_text_errata"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "enum": [
+            "skill",
+            "trait"
+          ]
+        },
+        "category": {
+          "$ref": "common.schema.json#/$defs/skill_category"
+        },
+        "activation": {
+          "$ref": "common.schema.json#/$defs/activation"
+        },
+        "mandatory": {
+          "description": "Marked * (must be used).",
+          "type": "boolean"
+        },
+        "elite": {
+          "type": "boolean"
+        },
+        "parameter": {
+          "description": "Kind of X the skill takes; null if none.",
+          "anyOf": [
+            {
+              "$ref": "common.schema.json#/$defs/id"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "random_table": {
+          "description": "Position on the random skill table; null if not on it.",
+          "anyOf": [
+            {
+              "type": "object",
+              "required": [
+                "first_d6",
+                "second_d6"
+              ],
+              "properties": {
+                "first_d6": {
+                  "type": "string",
+                  "pattern": "^[1-6](-[1-6])?$"
+                },
+                "second_d6": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 6
+                }
+              },
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "requires_any_of": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/id"
+          },
+          "uniqueItems": true
+        },
+        "incompatible_with": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/id"
+          },
+          "uniqueItems": true
+        },
+        "rules_text_errata": {
+          "description": "Rules text changed by errata.",
+          "type": "boolean"
+        }
+      },
+      "allOf": [
+        {
+          "$ref": "common.schema.json#/$defs/amendable"
+        }
+      ],
+      "unevaluatedProperties": false
+    }
+  }
+}

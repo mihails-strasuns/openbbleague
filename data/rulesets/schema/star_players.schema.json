@@ -1,0 +1,202 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.bbgit.invalid/rulesets/star_players.schema.json",
+  "title": "Star players",
+  "description": "Star players, their profiles and eligibility.",
+  "type": "object",
+  "required": [
+    "ruleset",
+    "scraped",
+    "star_players"
+  ],
+  "properties": {
+    "ruleset": {
+      "$ref": "common.schema.json#/$defs/ruleset_id"
+    },
+    "scraped": {
+      "$ref": "common.schema.json#/$defs/date"
+    },
+    "star_players": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/star_player"
+      },
+      "minItems": 1
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "star_player": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "cost",
+        "mega_star",
+        "hired_as_group",
+        "profiles",
+        "plays_for",
+        "site_accepts_teams"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "cost": {
+          "$ref": "common.schema.json#/$defs/money"
+        },
+        "mega_star": {
+          "type": "boolean"
+        },
+        "hired_as_group": {
+          "description": "Pair hired together.",
+          "type": "boolean"
+        },
+        "profiles": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/profile"
+          },
+          "minItems": 1
+        },
+        "plays_for": {
+          "description": "Eligible if any entry matches.",
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/plays_for"
+          },
+          "minItems": 1
+        },
+        "site_accepts_teams": {
+          "description": "Site convenience list; not authoritative.",
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/id"
+          }
+        }
+      },
+      "allOf": [
+        {
+          "$ref": "common.schema.json#/$defs/amendable"
+        }
+      ],
+      "unevaluatedProperties": false
+    },
+    "profile": {
+      "type": "object",
+      "required": [
+        "name",
+        "keywords",
+        "skills",
+        "special_rule"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "keywords": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/id"
+          },
+          "uniqueItems": true
+        },
+        "skills": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/skill_ref"
+          }
+        },
+        "special_rule": {
+          "type": "object",
+          "required": [
+            "id",
+            "name"
+          ],
+          "properties": {
+            "id": {
+              "$ref": "common.schema.json#/$defs/id"
+            },
+            "name": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "allOf": [
+        {
+          "$ref": "common.schema.json#/$defs/amendable"
+        },
+        {
+          "$ref": "common.schema.json#/$defs/characteristics"
+        }
+      ],
+      "unevaluatedProperties": false
+    },
+    "plays_for": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "league"
+          ],
+          "properties": {
+            "league": {
+              "$ref": "common.schema.json#/$defs/id"
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "special_rule",
+            "choice"
+          ],
+          "properties": {
+            "special_rule": {
+              "$ref": "common.schema.json#/$defs/id"
+            },
+            "choice": {
+              "$ref": "common.schema.json#/$defs/id"
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "any_team"
+          ],
+          "properties": {
+            "any_team": {
+              "const": true
+            },
+            "except_teams": {
+              "type": "array",
+              "items": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "minItems": 1
+            },
+            "except_leagues": {
+              "type": "array",
+              "items": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "minItems": 1
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    }
+  }
+}

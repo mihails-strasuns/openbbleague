@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.bbgit.invalid/rulesets/preset.schema.json",
+  "title": "League rule preset",
+  "description": "A named, versioned set of steps over a ruleset's league rules (G8). The standard preset of a ruleset has no parent; every other preset derives from a pinned parent version and holds only what it changes.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "ruleset", "version", "parent", "steps"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+([_-][a-z0-9]+)*$"
+    },
+    "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+    "ruleset": { "$ref": "common.schema.json#/$defs/ruleset_id" },
+    "version": { "type": "integer", "minimum": 1 },
+    "note": { "type": "string", "maxLength": 200 },
+    "parent": {
+      "anyOf": [
+        { "type": "null" },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["id", "version"],
+          "properties": {
+            "id": { "type": "string", "pattern": "^[a-z0-9]+([_-][a-z0-9]+)*$" },
+            "version": { "type": "integer", "minimum": 1 }
+          }
+        }
+      ]
+    },
+    "steps": { "type": "array", "items": { "$ref": "#/$defs/step" } }
+  },
+  "$defs": {
+    "step": {
+      "description": "The errata step body plus a root path and a document name.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["op", "path"],
+      "properties": {
+        "op": { "enum": ["set", "add", "remove"] },
+        "doc": { "type": "string", "pattern": "^[a-z_]+\\.json$" },
+        "path": { "type": "string", "pattern": "^[a-z0-9_]+(\\.[a-z0-9_]+)*$" },
+        "key": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": { "type": ["string", "integer"] }
+        },
+        "attr": { "$ref": "common.schema.json#/$defs/id" },
+        "value": true,
+        "previous": true,
+        "note": { "type": "string", "maxLength": 200 }
+      }
+    }
+  }
+}

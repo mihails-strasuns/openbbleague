@@ -1,0 +1,273 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.bbgit.invalid/rulesets/injuries.schema.json",
+  "title": "Injury tables",
+  "description": "Injury, stunty injury, casualty and lasting injury tables.",
+  "type": "object",
+  "required": [
+    "ruleset",
+    "scraped",
+    "injury_table",
+    "stunty_injury_table",
+    "casualty_table",
+    "lasting_injury_table",
+    "apothecary",
+    "star_players_casualties_waived_after_game"
+  ],
+  "properties": {
+    "ruleset": {
+      "$ref": "common.schema.json#/$defs/ruleset_id"
+    },
+    "scraped": {
+      "$ref": "common.schema.json#/$defs/date"
+    },
+    "injury_table": {
+      "type": "object",
+      "required": [
+        "dice",
+        "table"
+      ],
+      "properties": {
+        "dice": {
+          "$ref": "common.schema.json#/$defs/dice"
+        },
+        "table": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "roll",
+              "result",
+              "name"
+            ],
+            "properties": {
+              "roll": {
+                "$ref": "common.schema.json#/$defs/roll_range"
+              },
+              "result": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "additionalProperties": false
+          },
+          "minItems": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "stunty_injury_table": {
+      "type": "object",
+      "required": [
+        "dice",
+        "applies_to_skill",
+        "table"
+      ],
+      "properties": {
+        "dice": {
+          "$ref": "common.schema.json#/$defs/dice"
+        },
+        "applies_to_skill": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "table": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "roll",
+              "result",
+              "name"
+            ],
+            "properties": {
+              "roll": {
+                "$ref": "common.schema.json#/$defs/roll_range"
+              },
+              "result": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "casualty_result": {
+                "description": "Fixed casualty result instead of a roll.",
+                "$ref": "common.schema.json#/$defs/id"
+              }
+            },
+            "additionalProperties": false
+          },
+          "minItems": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "casualty_table": {
+      "type": "object",
+      "required": [
+        "dice",
+        "niggling_injury_modifier",
+        "table"
+      ],
+      "properties": {
+        "dice": {
+          "$ref": "common.schema.json#/$defs/dice"
+        },
+        "niggling_injury_modifier": {
+          "type": "object",
+          "required": [
+            "per_niggling_injury"
+          ],
+          "properties": {
+            "per_niggling_injury": {
+              "type": "integer"
+            }
+          },
+          "additionalProperties": false
+        },
+        "table": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "roll",
+              "result",
+              "name",
+              "effects"
+            ],
+            "properties": {
+              "roll": {
+                "$ref": "common.schema.json#/$defs/roll_range"
+              },
+              "result": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "effects": {
+                "type": "object",
+                "required": [
+                  "characteristic_reduction",
+                  "dead",
+                  "miss_next_game",
+                  "niggling_injury"
+                ],
+                "properties": {
+                  "characteristic_reduction": {
+                    "type": "boolean"
+                  },
+                  "dead": {
+                    "type": "boolean"
+                  },
+                  "miss_next_game": {
+                    "type": "boolean"
+                  },
+                  "niggling_injury": {
+                    "type": "boolean"
+                  }
+                },
+                "additionalProperties": false
+              }
+            },
+            "additionalProperties": false
+          },
+          "minItems": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "lasting_injury_table": {
+      "type": "object",
+      "required": [
+        "dice",
+        "table",
+        "unapplicable_reduction_effect"
+      ],
+      "properties": {
+        "dice": {
+          "$ref": "common.schema.json#/$defs/dice"
+        },
+        "note": {
+          "description": "Short scraper note, not rules text.",
+          "type": "string"
+        },
+        "table": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "roll",
+              "id",
+              "name",
+              "characteristic",
+              "change"
+            ],
+            "properties": {
+              "roll": {
+                "$ref": "common.schema.json#/$defs/roll_range"
+              },
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "characteristic": {
+                "$ref": "common.schema.json#/$defs/characteristic"
+              },
+              "change": {
+                "type": "integer"
+              }
+            },
+            "additionalProperties": false
+          },
+          "minItems": 1
+        },
+        "unapplicable_reduction_effect": {
+          "type": "object",
+          "required": [
+            "miss_next_game"
+          ],
+          "properties": {
+            "miss_next_game": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "apothecary": {
+      "type": "object",
+      "required": [
+        "uses_per_game",
+        "knocked_out",
+        "casualty"
+      ],
+      "properties": {
+        "uses_per_game": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "knocked_out": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "casualty": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "star_players_casualties_waived_after_game": {
+      "type": "boolean"
+    }
+  },
+  "additionalProperties": false
+}

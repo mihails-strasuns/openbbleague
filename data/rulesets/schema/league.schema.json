@@ -1,0 +1,1502 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.bbgit.invalid/rulesets/league.schema.json",
+  "title": "League rules",
+  "description": "Draft, team value, SPP, advancement, post-game and league rules.",
+  "type": "object",
+  "required": [
+    "ruleset",
+    "scraped",
+    "draft",
+    "team_value",
+    "spp",
+    "advancement_spp_cost",
+    "value_increase",
+    "characteristic_improvement",
+    "random_skill",
+    "characteristic_caps",
+    "winnings",
+    "dedicated_fans_update",
+    "expensive_mistakes",
+    "hiring",
+    "journeymen",
+    "petty_cash",
+    "conceding",
+    "unplayed_fixture",
+    "friendlies",
+    "getting_even",
+    "league_points",
+    "organisation",
+    "post_game_sequence",
+    "prizes",
+    "redraft"
+  ],
+  "properties": {
+    "ruleset": {
+      "$ref": "common.schema.json#/$defs/ruleset_id"
+    },
+    "scraped": {
+      "$ref": "common.schema.json#/$defs/date"
+    },
+    "draft": {
+      "type": "object",
+      "required": [
+        "budget",
+        "min_players",
+        "max_players",
+        "constraints",
+        "dedicated_fans",
+        "position_keywords",
+        "rerolls",
+        "sideline_staff"
+      ],
+      "properties": {
+        "budget": {
+          "$ref": "common.schema.json#/$defs/money"
+        },
+        "min_players": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "max_players": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "constraints": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "type",
+              "skill"
+            ],
+            "properties": {
+              "type": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "skill": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "note": {
+                "description": "Short scraper note, not rules text.",
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "dedicated_fans": {
+          "type": "object",
+          "required": [
+            "cost_per_point",
+            "start",
+            "max_at_draft",
+            "league_min",
+            "league_max"
+          ],
+          "properties": {
+            "cost_per_point": {
+              "$ref": "common.schema.json#/$defs/money"
+            },
+            "start": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "max_at_draft": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "league_min": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "league_max": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "additionalProperties": false
+        },
+        "position_keywords": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/id"
+          },
+          "uniqueItems": true
+        },
+        "rerolls": {
+          "type": "object",
+          "required": [
+            "max",
+            "mid_league_cost_multiplier",
+            "mid_league_counts_at_base_value_for_tv"
+          ],
+          "properties": {
+            "max": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "mid_league_cost_multiplier": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "mid_league_counts_at_base_value_for_tv": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false
+        },
+        "sideline_staff": {
+          "description": "Staff by id.",
+          "type": "object",
+          "propertyNames": {
+            "$ref": "common.schema.json#/$defs/id"
+          },
+          "additionalProperties": {
+            "type": "object",
+            "required": [
+              "cost",
+              "max"
+            ],
+            "properties": {
+              "cost": {
+                "$ref": "common.schema.json#/$defs/money"
+              },
+              "max": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "requires_team_flag": {
+                "description": "Team boolean that must be true.",
+                "$ref": "common.schema.json#/$defs/id"
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "team_value": {
+      "type": "object",
+      "required": [
+        "tv_includes",
+        "tv_excludes",
+        "ctv_excludes",
+        "ctv_includes_journeymen",
+        "player_current_value",
+        "low_cost_linemen"
+      ],
+      "properties": {
+        "tv_includes": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/id"
+          }
+        },
+        "tv_excludes": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/id"
+          }
+        },
+        "ctv_excludes": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/id"
+          }
+        },
+        "ctv_includes_journeymen": {
+          "type": "boolean"
+        },
+        "player_current_value": {
+          "description": "Formula or condition over named quantities.",
+          "type": "string"
+        },
+        "low_cost_linemen": {
+          "type": "object",
+          "required": [
+            "special_rule",
+            "lineman_hiring_fee_counts_as",
+            "value_increases_still_count"
+          ],
+          "properties": {
+            "special_rule": {
+              "$ref": "common.schema.json#/$defs/id"
+            },
+            "lineman_hiring_fee_counts_as": {
+              "$ref": "common.schema.json#/$defs/money"
+            },
+            "value_increases_still_count": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "spp": {
+      "type": "object",
+      "required": [
+        "awards",
+        "team_rule_overrides",
+        "prayer_overrides",
+        "mvp",
+        "journeymen_earn_spp",
+        "star_players_earn_spp",
+        "must_advance_when_spp_reaches_characteristic_cost"
+      ],
+      "properties": {
+        "awards": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "event",
+              "spp"
+            ],
+            "properties": {
+              "event": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "spp": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "note": {
+                "description": "Short scraper note, not rules text.",
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          },
+          "minItems": 1
+        },
+        "team_rule_overrides": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "event",
+              "special_rule",
+              "spp"
+            ],
+            "properties": {
+              "event": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "special_rule": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "spp": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "prayer_overrides": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "event",
+              "prayer",
+              "spp"
+            ],
+            "properties": {
+              "event": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "prayer": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "spp": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "mvp": {
+          "type": "object",
+          "required": [
+            "dice",
+            "nominees"
+          ],
+          "properties": {
+            "dice": {
+              "$ref": "common.schema.json#/$defs/dice"
+            },
+            "nominees": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "additionalProperties": false
+        },
+        "journeymen_earn_spp": {
+          "type": "boolean"
+        },
+        "star_players_earn_spp": {
+          "type": "boolean"
+        },
+        "must_advance_when_spp_reaches_characteristic_cost": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "advancement_spp_cost": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "advancement_number",
+          "level_name",
+          "random_primary",
+          "chosen_primary",
+          "chosen_secondary",
+          "characteristic"
+        ],
+        "properties": {
+          "advancement_number": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "level_name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "random_primary": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "chosen_primary": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "chosen_secondary": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "characteristic": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "value_increase": {
+      "type": "object",
+      "required": [
+        "ma",
+        "st",
+        "ag",
+        "pa",
+        "av",
+        "primary_skill",
+        "secondary_skill",
+        "elite_skill_extra"
+      ],
+      "properties": {
+        "ma": {
+          "$ref": "common.schema.json#/$defs/money"
+        },
+        "st": {
+          "$ref": "common.schema.json#/$defs/money"
+        },
+        "ag": {
+          "$ref": "common.schema.json#/$defs/money"
+        },
+        "pa": {
+          "$ref": "common.schema.json#/$defs/money"
+        },
+        "av": {
+          "$ref": "common.schema.json#/$defs/money"
+        },
+        "primary_skill": {
+          "$ref": "common.schema.json#/$defs/money"
+        },
+        "secondary_skill": {
+          "$ref": "common.schema.json#/$defs/money"
+        },
+        "elite_skill_extra": {
+          "$ref": "common.schema.json#/$defs/money"
+        }
+      },
+      "additionalProperties": false
+    },
+    "characteristic_improvement": {
+      "type": "object",
+      "required": [
+        "dice",
+        "may_take_skill_instead",
+        "table"
+      ],
+      "properties": {
+        "dice": {
+          "$ref": "common.schema.json#/$defs/dice"
+        },
+        "may_take_skill_instead": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/id"
+          }
+        },
+        "table": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "roll",
+              "any_characteristic",
+              "options"
+            ],
+            "properties": {
+              "roll": {
+                "$ref": "common.schema.json#/$defs/roll_range"
+              },
+              "any_characteristic": {
+                "type": "boolean"
+              },
+              "options": {
+                "type": "array",
+                "items": {
+                  "$ref": "common.schema.json#/$defs/characteristic"
+                },
+                "uniqueItems": true
+              }
+            },
+            "additionalProperties": false
+          },
+          "minItems": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "random_skill": {
+      "type": "object",
+      "required": [
+        "dice",
+        "rolls",
+        "pick_one"
+      ],
+      "properties": {
+        "dice": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/dice"
+          },
+          "minItems": 1
+        },
+        "rolls": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "pick_one": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "characteristic_caps": {
+      "type": "object",
+      "required": [
+        "limits",
+        "max_improvements_per_characteristic"
+      ],
+      "properties": {
+        "limits": {
+          "type": "object",
+          "description": "maximum is the best allowed value, minimum the worst.",
+          "required": [
+            "ma",
+            "st",
+            "ag",
+            "pa",
+            "av"
+          ],
+          "properties": {
+            "ma": {
+              "type": "object",
+              "required": [
+                "minimum",
+                "maximum"
+              ],
+              "properties": {
+                "minimum": {
+                  "type": "integer"
+                },
+                "maximum": {
+                  "type": "integer"
+                }
+              },
+              "additionalProperties": false
+            },
+            "st": {
+              "type": "object",
+              "required": [
+                "minimum",
+                "maximum"
+              ],
+              "properties": {
+                "minimum": {
+                  "type": "integer"
+                },
+                "maximum": {
+                  "type": "integer"
+                }
+              },
+              "additionalProperties": false
+            },
+            "ag": {
+              "type": "object",
+              "required": [
+                "minimum",
+                "maximum"
+              ],
+              "properties": {
+                "minimum": {
+                  "type": "integer"
+                },
+                "maximum": {
+                  "type": "integer"
+                }
+              },
+              "additionalProperties": false
+            },
+            "pa": {
+              "type": "object",
+              "required": [
+                "minimum",
+                "maximum"
+              ],
+              "properties": {
+                "minimum": {
+                  "type": "integer"
+                },
+                "maximum": {
+                  "type": "integer"
+                }
+              },
+              "additionalProperties": false
+            },
+            "av": {
+              "type": "object",
+              "required": [
+                "minimum",
+                "maximum"
+              ],
+              "properties": {
+                "minimum": {
+                  "type": "integer"
+                },
+                "maximum": {
+                  "type": "integer"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        },
+        "max_improvements_per_characteristic": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "note": {
+          "description": "Short scraper note, not rules text.",
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "winnings": {
+      "type": "object",
+      "required": [
+        "formula",
+        "fan_attendance",
+        "fan_attendance_divisor",
+        "fan_factor",
+        "multiplier",
+        "no_stalling_bonus",
+        "rounding"
+      ],
+      "properties": {
+        "formula": {
+          "description": "Formula or condition over named quantities.",
+          "type": "string"
+        },
+        "fan_attendance": {
+          "description": "Formula or condition over named quantities.",
+          "type": "string"
+        },
+        "fan_attendance_divisor": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "fan_factor": {
+          "type": "object",
+          "required": [
+            "dice",
+            "plus"
+          ],
+          "properties": {
+            "dice": {
+              "$ref": "common.schema.json#/$defs/dice"
+            },
+            "plus": {
+              "$ref": "common.schema.json#/$defs/id"
+            }
+          },
+          "additionalProperties": false
+        },
+        "multiplier": {
+          "$ref": "common.schema.json#/$defs/money"
+        },
+        "no_stalling_bonus": {
+          "type": "integer"
+        },
+        "rounding": {
+          "description": "Rounding rule; null where the rules state none.",
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "dedicated_fans_update": {
+      "type": "object",
+      "required": [
+        "dice",
+        "win",
+        "draw",
+        "loss"
+      ],
+      "properties": {
+        "dice": {
+          "$ref": "common.schema.json#/$defs/dice"
+        },
+        "win": {
+          "type": "object",
+          "required": [
+            "change"
+          ],
+          "properties": {
+            "change": {
+              "type": "integer"
+            },
+            "condition": {
+              "description": "Formula or condition over named quantities.",
+              "type": "string"
+            },
+            "min": {
+              "type": "integer"
+            },
+            "max": {
+              "type": "integer"
+            }
+          },
+          "additionalProperties": false
+        },
+        "draw": {
+          "type": "object",
+          "required": [
+            "change"
+          ],
+          "properties": {
+            "change": {
+              "type": "integer"
+            },
+            "condition": {
+              "description": "Formula or condition over named quantities.",
+              "type": "string"
+            },
+            "min": {
+              "type": "integer"
+            },
+            "max": {
+              "type": "integer"
+            }
+          },
+          "additionalProperties": false
+        },
+        "loss": {
+          "type": "object",
+          "required": [
+            "change"
+          ],
+          "properties": {
+            "change": {
+              "type": "integer"
+            },
+            "condition": {
+              "description": "Formula or condition over named quantities.",
+              "type": "string"
+            },
+            "min": {
+              "type": "integer"
+            },
+            "max": {
+              "type": "integer"
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "expensive_mistakes": {
+      "type": "object",
+      "required": [
+        "threshold",
+        "dice",
+        "not_applied_to",
+        "bands",
+        "outcomes"
+      ],
+      "properties": {
+        "threshold": {
+          "$ref": "common.schema.json#/$defs/money"
+        },
+        "dice": {
+          "$ref": "common.schema.json#/$defs/dice"
+        },
+        "not_applied_to": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/id"
+          }
+        },
+        "bands": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "treasury_min",
+              "treasury_max",
+              "results"
+            ],
+            "properties": {
+              "treasury_min": {
+                "$ref": "common.schema.json#/$defs/money"
+              },
+              "treasury_max": {
+                "description": "Null for the open-ended top band.",
+                "anyOf": [
+                  {
+                    "$ref": "common.schema.json#/$defs/money"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "results": {
+                "type": "object",
+                "propertyNames": {
+                  "pattern": "^[1-9][0-9]*$"
+                },
+                "additionalProperties": {
+                  "$ref": "common.schema.json#/$defs/id"
+                },
+                "minProperties": 1
+              }
+            },
+            "additionalProperties": false
+          },
+          "minItems": 1
+        },
+        "outcomes": {
+          "type": "object",
+          "propertyNames": {
+            "$ref": "common.schema.json#/$defs/id"
+          },
+          "additionalProperties": {
+            "type": "object",
+            "required": [
+              "name",
+              "effect"
+            ],
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "effect": {
+                "type": "object",
+                "required": [
+                  "type"
+                ],
+                "properties": {
+                  "type": {
+                    "$ref": "common.schema.json#/$defs/id"
+                  },
+                  "dice": {
+                    "$ref": "common.schema.json#/$defs/dice"
+                  },
+                  "multiplier": {
+                    "$ref": "common.schema.json#/$defs/money"
+                  },
+                  "round_down_to": {
+                    "$ref": "common.schema.json#/$defs/money"
+                  }
+                },
+                "additionalProperties": false
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "hiring": {
+      "type": "object",
+      "required": [
+        "steps",
+        "fire_min_eligible_players",
+        "rerolls_cannot_be_removed",
+        "temporarily_retired"
+      ],
+      "properties": {
+        "steps": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/id"
+          }
+        },
+        "fire_min_eligible_players": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "rerolls_cannot_be_removed": {
+          "type": "boolean"
+        },
+        "temporarily_retired": {
+          "type": "object",
+          "required": [
+            "trigger",
+            "counts_for_ctv",
+            "counts_toward_max_players"
+          ],
+          "properties": {
+            "trigger": {
+              "$ref": "common.schema.json#/$defs/id"
+            },
+            "counts_for_ctv": {
+              "type": "boolean"
+            },
+            "counts_toward_max_players": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "journeymen": {
+      "type": "object",
+      "required": [
+        "source",
+        "fill_to_available_players",
+        "gains",
+        "on_hire_loses",
+        "hire_cost",
+        "keeps_spp",
+        "counts_for_ctv"
+      ],
+      "properties": {
+        "source": {
+          "description": "Short scraper note, not rules text.",
+          "type": "string"
+        },
+        "fill_to_available_players": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "gains": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/skill_ref"
+          }
+        },
+        "on_hire_loses": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/id"
+          }
+        },
+        "hire_cost": {
+          "description": "Formula or condition over named quantities.",
+          "type": "string"
+        },
+        "keeps_spp": {
+          "type": "boolean"
+        },
+        "counts_for_ctv": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "petty_cash": {
+      "type": "object",
+      "required": [
+        "higher_ctv_spends_treasury_first",
+        "equal_ctv_treasury_spending_allowed",
+        "lower_ctv_petty_cash",
+        "lower_ctv_treasury_top_up_max",
+        "unspent_petty_cash_lost"
+      ],
+      "properties": {
+        "higher_ctv_spends_treasury_first": {
+          "type": "boolean"
+        },
+        "equal_ctv_treasury_spending_allowed": {
+          "type": "boolean"
+        },
+        "lower_ctv_petty_cash": {
+          "description": "Formula or condition over named quantities.",
+          "type": "string"
+        },
+        "lower_ctv_treasury_top_up_max": {
+          "$ref": "common.schema.json#/$defs/money"
+        },
+        "unspent_petty_cash_lost": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "conceding": {
+      "type": "object",
+      "required": [
+        "conceder_winnings",
+        "conceder_mvp",
+        "conceder_spp_lost",
+        "conceder_dedicated_fans_loss",
+        "opponent_extra_mvp",
+        "opponent_min_score",
+        "opponent_winnings",
+        "veteran_desertion",
+        "without_penalty"
+      ],
+      "properties": {
+        "conceder_winnings": {
+          "$ref": "common.schema.json#/$defs/money"
+        },
+        "conceder_mvp": {
+          "type": "boolean"
+        },
+        "conceder_spp_lost": {
+          "type": "boolean"
+        },
+        "conceder_dedicated_fans_loss": {
+          "type": "object",
+          "required": [
+            "dice",
+            "min"
+          ],
+          "properties": {
+            "dice": {
+              "$ref": "common.schema.json#/$defs/dice"
+            },
+            "min": {
+              "type": "integer"
+            }
+          },
+          "additionalProperties": false
+        },
+        "opponent_extra_mvp": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "opponent_min_score": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "opponent_winnings": {
+          "description": "Formula or condition over named quantities.",
+          "type": "string"
+        },
+        "veteran_desertion": {
+          "type": "object",
+          "required": [
+            "dice",
+            "min_advancements",
+            "stays_on"
+          ],
+          "properties": {
+            "dice": {
+              "$ref": "common.schema.json#/$defs/dice"
+            },
+            "min_advancements": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "stays_on": {
+              "type": "integer"
+            }
+          },
+          "additionalProperties": false
+        },
+        "without_penalty": {
+          "type": "object",
+          "required": [
+            "condition",
+            "opponent_min_score",
+            "other_penalties"
+          ],
+          "properties": {
+            "condition": {
+              "description": "Formula or condition over named quantities.",
+              "type": "string"
+            },
+            "opponent_min_score": {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "other_penalties": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "unplayed_fixture": {
+      "type": "object",
+      "required": [
+        "result",
+        "winnings",
+        "mvp",
+        "real_life_concession"
+      ],
+      "properties": {
+        "result": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "winnings": {
+          "$ref": "common.schema.json#/$defs/money"
+        },
+        "mvp": {
+          "type": "boolean"
+        },
+        "real_life_concession": {
+          "type": "object",
+          "required": [
+            "conceder",
+            "opponent_mvps",
+            "opponent_winnings"
+          ],
+          "properties": {
+            "conceder": {
+              "$ref": "common.schema.json#/$defs/id"
+            },
+            "opponent_mvps": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "opponent_winnings": {
+              "type": "object",
+              "required": [
+                "dice",
+                "multiplier"
+              ],
+              "properties": {
+                "dice": {
+                  "$ref": "common.schema.json#/$defs/dice"
+                },
+                "multiplier": {
+                  "$ref": "common.schema.json#/$defs/money"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "friendlies": {
+      "type": "object",
+      "required": [
+        "casualty_result",
+        "league_points",
+        "miss_next_game_carries",
+        "spp",
+        "winnings"
+      ],
+      "properties": {
+        "casualty_result": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "league_points": {
+          "type": "boolean"
+        },
+        "miss_next_game_carries": {
+          "type": "boolean"
+        },
+        "spp": {
+          "type": "boolean"
+        },
+        "winnings": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "getting_even": {
+      "type": "object",
+      "required": [
+        "triggers",
+        "dice",
+        "success_on",
+        "gain",
+        "excluded_keywords"
+      ],
+      "properties": {
+        "triggers": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/id"
+          }
+        },
+        "dice": {
+          "$ref": "common.schema.json#/$defs/dice"
+        },
+        "success_on": {
+          "type": "integer"
+        },
+        "gain": {
+          "$ref": "common.schema.json#/$defs/skill_ref"
+        },
+        "excluded_keywords": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/id"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "league_points": {
+      "type": "object",
+      "required": [
+        "win",
+        "draw",
+        "loss",
+        "optional_bonuses",
+        "optional_bonus_usage",
+        "traditional_tiebreakers"
+      ],
+      "properties": {
+        "win": {
+          "type": "integer"
+        },
+        "draw": {
+          "type": "integer"
+        },
+        "loss": {
+          "type": "integer"
+        },
+        "optional_bonuses": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "points"
+            ],
+            "properties": {
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "points": {
+                "type": "integer"
+              },
+              "min_touchdowns_scored": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "max_touchdowns_conceded": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "min_spp_casualties": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "optional_bonus_usage": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/id"
+          }
+        },
+        "traditional_tiebreakers": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/id"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "organisation": {
+      "type": "object",
+      "required": [
+        "min_teams",
+        "min_teams_per_division",
+        "recommended_playoff_sizes",
+        "playoffs_use_extra_time_and_penalties"
+      ],
+      "properties": {
+        "min_teams": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "min_teams_per_division": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "recommended_playoff_sizes": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "playoffs_use_extra_time_and_penalties": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "post_game_sequence": {
+      "type": "array",
+      "items": {
+        "$ref": "common.schema.json#/$defs/id"
+      },
+      "minItems": 1
+    },
+    "prizes": {
+      "type": "object",
+      "properties": {
+        "league_trophy": {
+          "type": "object",
+          "required": [
+            "cost",
+            "counts_for_tv",
+            "extra_team_reroll",
+            "held_until"
+          ],
+          "properties": {
+            "cost": {
+              "$ref": "common.schema.json#/$defs/money"
+            },
+            "counts_for_tv": {
+              "type": "boolean"
+            },
+            "extra_team_reroll": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "held_until": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "patternProperties": {
+        "^[1-9][0-9]*(st|nd|rd|th)$": {
+          "type": "object",
+          "required": [
+            "gold"
+          ],
+          "properties": {
+            "gold": {
+              "$ref": "common.schema.json#/$defs/money"
+            },
+            "league_trophy": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "redraft": {
+      "type": "object",
+      "required": [
+        "steps",
+        "base_budget",
+        "bonus_per_fixture_played",
+        "bonus_per_win",
+        "bonus_per_draw",
+        "recommended_budget_cap",
+        "adds_treasury",
+        "agent_fee_per_previous_season",
+        "agent_fee_affects_current_value",
+        "rehire_cost",
+        "carry_over_staff_and_rerolls_at",
+        "rest_and_relaxation"
+      ],
+      "properties": {
+        "steps": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/id"
+          }
+        },
+        "base_budget": {
+          "$ref": "common.schema.json#/$defs/money"
+        },
+        "bonus_per_fixture_played": {
+          "$ref": "common.schema.json#/$defs/money"
+        },
+        "bonus_per_win": {
+          "$ref": "common.schema.json#/$defs/money"
+        },
+        "bonus_per_draw": {
+          "$ref": "common.schema.json#/$defs/money"
+        },
+        "recommended_budget_cap": {
+          "$ref": "common.schema.json#/$defs/money"
+        },
+        "adds_treasury": {
+          "type": "boolean"
+        },
+        "agent_fee_per_previous_season": {
+          "$ref": "common.schema.json#/$defs/money"
+        },
+        "agent_fee_affects_current_value": {
+          "type": "boolean"
+        },
+        "rehire_cost": {
+          "description": "Formula or condition over named quantities.",
+          "type": "string"
+        },
+        "carry_over_staff_and_rerolls_at": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "rest_and_relaxation": {
+          "type": "object",
+          "required": [
+            "miss_next_game_cleared",
+            "niggling_injury",
+            "temporarily_retired",
+            "acquired_hatred"
+          ],
+          "properties": {
+            "miss_next_game_cleared": {
+              "type": "boolean"
+            },
+            "niggling_injury": {
+              "type": "object",
+              "required": [
+                "apothecary_modifier",
+                "dice",
+                "per",
+                "removed_on"
+              ],
+              "properties": {
+                "apothecary_modifier": {
+                  "type": "integer"
+                },
+                "dice": {
+                  "$ref": "common.schema.json#/$defs/dice"
+                },
+                "per": {
+                  "$ref": "common.schema.json#/$defs/id"
+                },
+                "removed_on": {
+                  "type": "integer"
+                }
+              },
+              "additionalProperties": false
+            },
+            "temporarily_retired": {
+              "type": "object",
+              "required": [
+                "apothecary_modifier",
+                "dice",
+                "per",
+                "reduction_removed_on",
+                "not_rehired"
+              ],
+              "properties": {
+                "apothecary_modifier": {
+                  "type": "integer"
+                },
+                "dice": {
+                  "$ref": "common.schema.json#/$defs/dice"
+                },
+                "per": {
+                  "$ref": "common.schema.json#/$defs/id"
+                },
+                "reduction_removed_on": {
+                  "type": "integer"
+                },
+                "not_rehired": {
+                  "$ref": "common.schema.json#/$defs/id"
+                }
+              },
+              "additionalProperties": false
+            },
+            "acquired_hatred": {
+              "type": "object",
+              "required": [
+                "dice",
+                "per",
+                "lost_on",
+                "inherent_excluded"
+              ],
+              "properties": {
+                "dice": {
+                  "$ref": "common.schema.json#/$defs/dice"
+                },
+                "per": {
+                  "$ref": "common.schema.json#/$defs/id"
+                },
+                "lost_on": {
+                  "type": "integer"
+                },
+                "inherent_excluded": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

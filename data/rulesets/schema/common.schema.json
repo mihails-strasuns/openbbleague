@@ -1,0 +1,387 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.bbgit.invalid/rulesets/common.schema.json",
+  "title": "Ruleset data: shared definitions",
+  "description": "Definitions shared by the ruleset data schemas.",
+  "$defs": {
+    "id": {
+      "description": "Stable snake_case identifier.",
+      "type": "string",
+      "pattern": "^[a-z0-9]+(_[a-z0-9]+)*$"
+    },
+    "ruleset_id": {
+      "description": "Ruleset the file belongs to, e.g. bb2025.",
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "date": {
+      "description": "ISO date, YYYY-MM-DD.",
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https?://"
+    },
+    "money": {
+      "description": "Amount in gold pieces.",
+      "type": "integer",
+      "minimum": 0
+    },
+    "dice": {
+      "description": "Dice expression, e.g. D6, 2D6, D16.",
+      "type": "string",
+      "pattern": "^[1-9]?D[1-9][0-9]*$"
+    },
+    "roll_range": {
+      "description": "Inclusive [low, high] roll range.",
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "tier": {
+      "description": "Team tier; null where the source gives none.",
+      "anyOf": [
+        {
+          "type": "integer",
+          "minimum": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "tier_map": {
+      "description": "Value per team tier, keyed by tier number.",
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^[1-9][0-9]*$"
+      },
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "minProperties": 1
+    },
+    "characteristic": {
+      "description": "Characteristic name.",
+      "enum": [
+        "ma",
+        "st",
+        "ag",
+        "pa",
+        "av"
+      ]
+    },
+    "target_number": {
+      "description": "N of an N+ roll.",
+      "type": "integer",
+      "minimum": 1
+    },
+    "characteristics": {
+      "description": "Characteristic block, inlined in a record. ma/st are plain values; ag/pa/av are target numbers; pa null means no PA (\"-\").",
+      "type": "object",
+      "required": [
+        "ma",
+        "st",
+        "ag",
+        "pa",
+        "av"
+      ],
+      "properties": {
+        "ma": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "st": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "ag": {
+          "$ref": "common.schema.json#/$defs/target_number"
+        },
+        "pa": {
+          "anyOf": [
+            {
+              "$ref": "common.schema.json#/$defs/target_number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "av": {
+          "$ref": "common.schema.json#/$defs/target_number"
+        }
+      }
+    },
+    "skill_category": {
+      "enum": [
+        "general",
+        "agility",
+        "strength",
+        "passing",
+        "mutation",
+        "devious",
+        "trait"
+      ]
+    },
+    "activation": {
+      "enum": [
+        "active",
+        "passive"
+      ]
+    },
+    "skill_ref": {
+      "type": "object",
+      "description": "Reference to a skill, with its parameter.",
+      "required": [
+        "skill",
+        "param"
+      ],
+      "properties": {
+        "skill": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "param": {
+          "description": "Fills the X of a parameterised skill; null otherwise.",
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "errata_op": {
+      "enum": [
+        "set",
+        "add",
+        "remove",
+        "add_entry",
+        "remove_entry"
+      ]
+    },
+    "errata_step_body": {
+      "description": "Errata step without closure, so errata.json can extend it with a location.",
+      "type": "object",
+      "required": [
+        "op",
+        "source",
+        "ref"
+      ],
+      "properties": {
+        "op": {
+          "$ref": "common.schema.json#/$defs/errata_op"
+        },
+        "source": {
+          "description": "Errata document id (errata.json documents[].id).",
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "ref": {
+          "description": "Exact errata entry heading.",
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "oneOf": [
+        {
+          "properties": {
+            "op": {
+              "const": "set"
+            },
+            "field": {
+              "type": "string",
+              "minLength": 1
+            },
+            "key": {
+              "description": "Selects the list item by its fields, e.g. {\"skill\": \"loner\"}.",
+              "type": "object",
+              "minProperties": 1,
+              "additionalProperties": {
+                "type": "string"
+              }
+            },
+            "attr": {
+              "description": "Attribute of the selected list item.",
+              "type": "string",
+              "minLength": 1
+            },
+            "previous": {
+              "description": "Pre-errata value."
+            },
+            "current": {
+              "description": "Post-errata value."
+            }
+          },
+          "required": [
+            "field",
+            "previous",
+            "current"
+          ],
+          "dependentRequired": {
+            "key": [
+              "attr"
+            ],
+            "attr": [
+              "key"
+            ]
+          }
+        },
+        {
+          "properties": {
+            "op": {
+              "enum": [
+                "add",
+                "remove"
+              ]
+            },
+            "field": {
+              "type": "string",
+              "minLength": 1
+            },
+            "value": true
+          },
+          "required": [
+            "field",
+            "value"
+          ]
+        },
+        {
+          "properties": {
+            "op": {
+              "enum": [
+                "add_entry",
+                "remove_entry"
+              ]
+            },
+            "field": false,
+            "value": true
+          }
+        }
+      ]
+    },
+    "errata_step": {
+      "description": "One structured errata change; the record holds the post-errata value.",
+      "$ref": "#/$defs/errata_step_body",
+      "unevaluatedProperties": false
+    },
+    "correction_step": {
+      "description": "Local hand-fix of a wrong scraped value. Same shape as an errata step, with a reason instead of source/ref; `previous` is the site's value.",
+      "type": "object",
+      "required": [
+        "op",
+        "field",
+        "reason"
+      ],
+      "properties": {
+        "op": {
+          "enum": [
+            "set",
+            "add",
+            "remove"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "oneOf": [
+        {
+          "properties": {
+            "op": {
+              "const": "set"
+            },
+            "field": {
+              "type": "string",
+              "minLength": 1
+            },
+            "key": {
+              "description": "Selects the list item by its fields, e.g. {\"skill\": \"loner\"}.",
+              "type": "object",
+              "minProperties": 1,
+              "additionalProperties": {
+                "type": "string"
+              }
+            },
+            "attr": {
+              "description": "Attribute of the selected list item.",
+              "type": "string",
+              "minLength": 1
+            },
+            "previous": {
+              "description": "Pre-errata value."
+            },
+            "current": {
+              "description": "Post-errata value."
+            }
+          },
+          "required": [
+            "field",
+            "previous",
+            "current"
+          ],
+          "dependentRequired": {
+            "key": [
+              "attr"
+            ],
+            "attr": [
+              "key"
+            ]
+          }
+        },
+        {
+          "properties": {
+            "op": {
+              "enum": [
+                "add",
+                "remove"
+              ]
+            },
+            "field": {
+              "type": "string",
+              "minLength": 1
+            },
+            "value": true
+          },
+          "required": [
+            "field",
+            "value"
+          ]
+        }
+      ],
+      "unevaluatedProperties": false
+    },
+    "amendable": {
+      "description": "Optional errata and corrections arrays, shared by records.",
+      "type": "object",
+      "properties": {
+        "errata": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/errata_step"
+          },
+          "minItems": 1
+        },
+        "corrections": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/correction_step"
+          },
+          "minItems": 1
+        }
+      }
+    }
+  }
+}

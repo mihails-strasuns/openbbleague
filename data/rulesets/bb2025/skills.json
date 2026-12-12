@@ -1,0 +1,1849 @@
+{
+  "ruleset": "bb2025",
+  "scraped": "2026-12-11",
+  "categories": [
+    {
+      "id": "agility",
+      "letter": "A"
+    },
+    {
+      "id": "devious",
+      "letter": "D"
+    },
+    {
+      "id": "general",
+      "letter": "G"
+    },
+    {
+      "id": "mutation",
+      "letter": "M"
+    },
+    {
+      "id": "passing",
+      "letter": "P"
+    },
+    {
+      "id": "strength",
+      "letter": "S"
+    },
+    {
+      "id": "trait",
+      "letter": null
+    }
+  ],
+  "skills": [
+    {
+      "id": "catch",
+      "name": "Catch",
+      "category": "agility",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "1-3",
+        "second_d6": 1
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "diving_catch",
+      "name": "Diving Catch",
+      "category": "agility",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "1-3",
+        "second_d6": 2
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "diving_tackle",
+      "name": "Diving Tackle",
+      "category": "agility",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "1-3",
+        "second_d6": 3
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "dodge",
+      "name": "Dodge",
+      "category": "agility",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": true,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "1-3",
+        "second_d6": 4
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "defensive",
+      "name": "Defensive",
+      "category": "agility",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "1-3",
+        "second_d6": 5
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "hit_and_run",
+      "name": "Hit and Run",
+      "category": "agility",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "1-3",
+        "second_d6": 6
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "jump_up",
+      "name": "Jump Up",
+      "category": "agility",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "4-6",
+        "second_d6": 1
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "leap",
+      "name": "Leap",
+      "category": "agility",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "4-6",
+        "second_d6": 2
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "safe_pair_of_hands",
+      "name": "Safe Pair of Hands",
+      "category": "agility",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "4-6",
+        "second_d6": 3
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "sidestep",
+      "name": "Sidestep",
+      "category": "agility",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "4-6",
+        "second_d6": 4
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "sprint",
+      "name": "Sprint",
+      "category": "agility",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "4-6",
+        "second_d6": 5
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "sure_feet",
+      "name": "Sure Feet",
+      "category": "agility",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "4-6",
+        "second_d6": 6
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "dirty_player",
+      "name": "Dirty Player",
+      "category": "devious",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "1-3",
+        "second_d6": 1
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "eye_gouge",
+      "name": "Eye Gouge",
+      "category": "devious",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "1-3",
+        "second_d6": 2
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "fumblerooski",
+      "name": "Fumblerooski",
+      "category": "devious",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "1-3",
+        "second_d6": 3
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "lethal_flight",
+      "name": "Lethal Flight",
+      "category": "devious",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "1-3",
+        "second_d6": 4
+      },
+      "requires_any_of": [
+        "right_stuff"
+      ],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "lone_fouler",
+      "name": "Lone Fouler",
+      "category": "devious",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "1-3",
+        "second_d6": 5
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "pile_driver",
+      "name": "Pile Driver",
+      "category": "devious",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "1-3",
+        "second_d6": 6
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "put_the_boot_in",
+      "name": "Put the Boot In",
+      "category": "devious",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "4-6",
+        "second_d6": 1
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "quick_foul",
+      "name": "Quick Foul",
+      "category": "devious",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "4-6",
+        "second_d6": 2
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "saboteur",
+      "name": "Saboteur",
+      "category": "devious",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "4-6",
+        "second_d6": 3
+      },
+      "requires_any_of": [
+        "secret_weapon"
+      ],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "shadowing",
+      "name": "Shadowing",
+      "category": "devious",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "4-6",
+        "second_d6": 4
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "sneaky_git",
+      "name": "Sneaky Git",
+      "category": "devious",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "4-6",
+        "second_d6": 5
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "violent_innovator",
+      "name": "Violent Innovator",
+      "category": "devious",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "4-6",
+        "second_d6": 6
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "block",
+      "name": "Block",
+      "category": "general",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": true,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "1-3",
+        "second_d6": 1
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "dauntless",
+      "name": "Dauntless",
+      "category": "general",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "1-3",
+        "second_d6": 2
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "fend",
+      "name": "Fend",
+      "category": "general",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "1-3",
+        "second_d6": 3
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "frenzy",
+      "name": "Frenzy",
+      "category": "general",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": true,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "1-3",
+        "second_d6": 4
+      },
+      "requires_any_of": [],
+      "incompatible_with": [
+        "grab",
+        "hit_and_run",
+        "multiple_block"
+      ],
+      "rules_text_errata": false
+    },
+    {
+      "id": "kick",
+      "name": "Kick",
+      "category": "general",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "1-3",
+        "second_d6": 5
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "pro",
+      "name": "Pro",
+      "category": "general",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "1-3",
+        "second_d6": 6
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "steady_footing",
+      "name": "Steady Footing",
+      "category": "general",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "4-6",
+        "second_d6": 1
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": true
+    },
+    {
+      "id": "strip_ball",
+      "name": "Strip Ball",
+      "category": "general",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "4-6",
+        "second_d6": 2
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "sure_hands",
+      "name": "Sure Hands",
+      "category": "general",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "4-6",
+        "second_d6": 3
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "tackle",
+      "name": "Tackle",
+      "category": "general",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "4-6",
+        "second_d6": 4
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "taunt",
+      "name": "Taunt",
+      "category": "general",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "4-6",
+        "second_d6": 5
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "wrestle",
+      "name": "Wrestle",
+      "category": "general",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "4-6",
+        "second_d6": 6
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "big_hand",
+      "name": "Big Hand",
+      "category": "mutation",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "1-3",
+        "second_d6": 1
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "claws",
+      "name": "Claws",
+      "category": "mutation",
+      "kind": "skill",
+      "activation": "passive",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "1-3",
+        "second_d6": 2
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "disturbing_presence",
+      "name": "Disturbing Presence",
+      "category": "mutation",
+      "kind": "skill",
+      "activation": "passive",
+      "mandatory": true,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "1-3",
+        "second_d6": 3
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "extra_arms",
+      "name": "Extra Arms",
+      "category": "mutation",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "1-3",
+        "second_d6": 4
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "foul_appearance",
+      "name": "Foul Appearance",
+      "category": "mutation",
+      "kind": "skill",
+      "activation": "passive",
+      "mandatory": true,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "1-3",
+        "second_d6": 5
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "horns",
+      "name": "Horns",
+      "category": "mutation",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "1-3",
+        "second_d6": 6
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "iron_hard_skin",
+      "name": "Iron Hard Skin",
+      "category": "mutation",
+      "kind": "skill",
+      "activation": "passive",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "4-6",
+        "second_d6": 1
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "monstrous_mouth",
+      "name": "Monstrous Mouth",
+      "category": "mutation",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "4-6",
+        "second_d6": 2
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "prehensile_tail",
+      "name": "Prehensile Tail",
+      "category": "mutation",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "4-6",
+        "second_d6": 3
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "tentacles",
+      "name": "Tentacles",
+      "category": "mutation",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "4-6",
+        "second_d6": 4
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "two_heads",
+      "name": "Two Heads",
+      "category": "mutation",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "4-6",
+        "second_d6": 5
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "very_long_legs",
+      "name": "Very Long Legs",
+      "category": "mutation",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "4-6",
+        "second_d6": 6
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "accurate",
+      "name": "Accurate",
+      "category": "passing",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "1-3",
+        "second_d6": 1
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "cannoneer",
+      "name": "Cannoneer",
+      "category": "passing",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "1-3",
+        "second_d6": 2
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "cloud_burster",
+      "name": "Cloud Burster",
+      "category": "passing",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "1-3",
+        "second_d6": 3
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "dump_off",
+      "name": "Dump-off",
+      "category": "passing",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "1-3",
+        "second_d6": 4
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "give_and_go",
+      "name": "Give and Go",
+      "category": "passing",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "1-3",
+        "second_d6": 5
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "hail_mary_pass",
+      "name": "Hail Mary Pass",
+      "category": "passing",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "1-3",
+        "second_d6": 6
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "leader",
+      "name": "Leader",
+      "category": "passing",
+      "kind": "skill",
+      "activation": "passive",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "4-6",
+        "second_d6": 1
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "nerves_of_steel",
+      "name": "Nerves of Steel",
+      "category": "passing",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "4-6",
+        "second_d6": 2
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "on_the_ball",
+      "name": "On the Ball",
+      "category": "passing",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "4-6",
+        "second_d6": 3
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "pass",
+      "name": "Pass",
+      "category": "passing",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "4-6",
+        "second_d6": 4
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "punt",
+      "name": "Punt",
+      "category": "passing",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "4-6",
+        "second_d6": 5
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "safe_pass",
+      "name": "Safe Pass",
+      "category": "passing",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "4-6",
+        "second_d6": 6
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "arm_bar",
+      "name": "Arm Bar",
+      "category": "strength",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "1-3",
+        "second_d6": 1
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "brawler",
+      "name": "Brawler",
+      "category": "strength",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "1-3",
+        "second_d6": 2
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "break_tackle",
+      "name": "Break Tackle",
+      "category": "strength",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "1-3",
+        "second_d6": 3
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "bullseye",
+      "name": "Bullseye",
+      "category": "strength",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "1-3",
+        "second_d6": 4
+      },
+      "requires_any_of": [
+        "throw_team_mate",
+        "kick_team_mate"
+      ],
+      "incompatible_with": [],
+      "errata": [
+        {
+          "op": "set",
+          "field": "requires_any_of",
+          "previous": [
+            "throw_team_mate"
+          ],
+          "current": [
+            "throw_team_mate",
+            "kick_team_mate"
+          ],
+          "source": "dc_2026_11",
+          "ref": "Page 126 - Skills and Traits - Bullseye"
+        }
+      ],
+      "rules_text_errata": true
+    },
+    {
+      "id": "grab",
+      "name": "Grab",
+      "category": "strength",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "1-3",
+        "second_d6": 5
+      },
+      "requires_any_of": [],
+      "incompatible_with": [
+        "frenzy"
+      ],
+      "rules_text_errata": false
+    },
+    {
+      "id": "guard",
+      "name": "Guard",
+      "category": "strength",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": true,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "1-3",
+        "second_d6": 6
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "juggernaut",
+      "name": "Juggernaut",
+      "category": "strength",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "4-6",
+        "second_d6": 1
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "mighty_blow",
+      "name": "Mighty Blow",
+      "category": "strength",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": true,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "4-6",
+        "second_d6": 2
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "multiple_block",
+      "name": "Multiple Block",
+      "category": "strength",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "4-6",
+        "second_d6": 3
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "stand_firm",
+      "name": "Stand Firm",
+      "category": "strength",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "4-6",
+        "second_d6": 4
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "strong_arm",
+      "name": "Strong Arm",
+      "category": "strength",
+      "kind": "skill",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "4-6",
+        "second_d6": 5
+      },
+      "requires_any_of": [
+        "throw_team_mate",
+        "kick_team_mate"
+      ],
+      "incompatible_with": [],
+      "errata": [
+        {
+          "op": "set",
+          "field": "requires_any_of",
+          "previous": [
+            "throw_team_mate"
+          ],
+          "current": [
+            "throw_team_mate",
+            "kick_team_mate"
+          ],
+          "source": "dc_2026_11",
+          "ref": "Page 136 - Skills and Traits - Strong Arm"
+        }
+      ],
+      "rules_text_errata": true
+    },
+    {
+      "id": "thick_skull",
+      "name": "Thick Skull",
+      "category": "strength",
+      "kind": "skill",
+      "activation": "passive",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": {
+        "first_d6": "4-6",
+        "second_d6": 6
+      },
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "always_hungry",
+      "name": "Always Hungry",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "active",
+      "mandatory": true,
+      "elite": false,
+      "parameter": null,
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "animal_savagery",
+      "name": "Animal Savagery",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "passive",
+      "mandatory": true,
+      "elite": false,
+      "parameter": null,
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "animosity",
+      "name": "Animosity",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "active",
+      "mandatory": true,
+      "elite": false,
+      "parameter": "text",
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "ball_and_chain",
+      "name": "Ball & Chain",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "active",
+      "mandatory": true,
+      "elite": false,
+      "parameter": null,
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [
+        "diving_tackle",
+        "eye_gouge",
+        "frenzy",
+        "grab",
+        "hit_and_run",
+        "leap",
+        "multiple_block",
+        "on_the_ball",
+        "shadowing",
+        "steady_footing"
+      ],
+      "rules_text_errata": true
+    },
+    {
+      "id": "bloodlust",
+      "name": "Bloodlust",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "passive",
+      "mandatory": true,
+      "elite": false,
+      "parameter": "target_number",
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "bombardier",
+      "name": "Bombardier",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "bone_head",
+      "name": "Bone Head",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "passive",
+      "mandatory": true,
+      "elite": false,
+      "parameter": null,
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "breathe_fire",
+      "name": "Breathe Fire",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "chainsaw",
+      "name": "Chainsaw",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "active",
+      "mandatory": true,
+      "elite": false,
+      "parameter": null,
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "decay",
+      "name": "Decay",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "passive",
+      "mandatory": true,
+      "elite": false,
+      "parameter": null,
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "drunkard",
+      "name": "Drunkard",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "passive",
+      "mandatory": true,
+      "elite": false,
+      "parameter": null,
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "hatred",
+      "name": "Hatred",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "passive",
+      "mandatory": true,
+      "elite": false,
+      "parameter": "text",
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "hypnotic_gaze",
+      "name": "Hypnotic Gaze",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "insignificant",
+      "name": "Insignificant",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "passive",
+      "mandatory": true,
+      "elite": false,
+      "parameter": null,
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "kick_team_mate",
+      "name": "Kick Team-mate",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "passive",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "loner",
+      "name": "Loner",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "passive",
+      "mandatory": true,
+      "elite": false,
+      "parameter": "target_number",
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "my_ball",
+      "name": "My Ball",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "passive",
+      "mandatory": true,
+      "elite": false,
+      "parameter": null,
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "no_ball",
+      "name": "No Ball",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "passive",
+      "mandatory": true,
+      "elite": false,
+      "parameter": null,
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "pick_me_up",
+      "name": "Pick-me-up",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "plague_ridden",
+      "name": "Plague Ridden",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "passive",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "pogo",
+      "name": "Pogo",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "projectile_vomit",
+      "name": "Projectile Vomit",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "really_stupid",
+      "name": "Really Stupid",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "passive",
+      "mandatory": true,
+      "elite": false,
+      "parameter": null,
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "regeneration",
+      "name": "Regeneration",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "passive",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "right_stuff",
+      "name": "Right Stuff",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "passive",
+      "mandatory": true,
+      "elite": false,
+      "parameter": null,
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "secret_weapon",
+      "name": "Secret Weapon",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "passive",
+      "mandatory": true,
+      "elite": false,
+      "parameter": null,
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "squig_rage",
+      "name": "Squig Rage",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "passive",
+      "mandatory": true,
+      "elite": false,
+      "parameter": null,
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "squig_restraint",
+      "name": "Squig Restraint",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "passive",
+      "mandatory": true,
+      "elite": false,
+      "parameter": null,
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "stab",
+      "name": "Stab",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "stunty",
+      "name": "Stunty",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "passive",
+      "mandatory": true,
+      "elite": false,
+      "parameter": null,
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "swoop",
+      "name": "Swoop",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "take_root",
+      "name": "Take Root",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "passive",
+      "mandatory": true,
+      "elite": false,
+      "parameter": null,
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "throw_team_mate",
+      "name": "Throw Team-mate",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "timmm_ber",
+      "name": "Timmm-ber!",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "passive",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "titchy",
+      "name": "Titchy",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "passive",
+      "mandatory": true,
+      "elite": false,
+      "parameter": null,
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "trickster",
+      "name": "Trickster",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "active",
+      "mandatory": false,
+      "elite": false,
+      "parameter": null,
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "unchannelled_fury",
+      "name": "Unchannelled Fury",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "passive",
+      "mandatory": true,
+      "elite": false,
+      "parameter": null,
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    },
+    {
+      "id": "unsteady",
+      "name": "Unsteady",
+      "category": "trait",
+      "kind": "trait",
+      "activation": "passive",
+      "mandatory": true,
+      "elite": false,
+      "parameter": null,
+      "random_table": null,
+      "requires_any_of": [],
+      "incompatible_with": [],
+      "rules_text_errata": false
+    }
+  ]
+}

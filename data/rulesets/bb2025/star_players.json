@@ -1,0 +1,4470 @@
+{
+  "ruleset": "bb2025",
+  "scraped": "2026-12-11",
+  "star_players": [
+    {
+      "id": "akhorne_the_squirrel",
+      "name": "Akhorne The Squirrel",
+      "cost": 80000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "any_team": true
+        }
+      ],
+      "site_accepts_teams": [
+        "amazon",
+        "black_orc",
+        "bretonnian",
+        "chaos_chosen",
+        "chaos_dwarf",
+        "chaos_renegades",
+        "dark_elf",
+        "dwarf",
+        "elven_union",
+        "gnome",
+        "goblin",
+        "halfling",
+        "high_elf",
+        "human",
+        "imperial_nobility",
+        "khorne",
+        "lizardmen",
+        "necromantic_horror",
+        "night_goblin",
+        "norse",
+        "nurgle",
+        "ogre",
+        "old_world_alliance",
+        "orc",
+        "shambling_undead",
+        "skaven",
+        "snotling",
+        "tomb_kings",
+        "underworld_denizens",
+        "vampire",
+        "wood_elf"
+      ],
+      "profiles": [
+        {
+          "name": "Akhorne The Squirrel",
+          "ma": 7,
+          "st": 1,
+          "ag": 2,
+          "pa": null,
+          "av": 6,
+          "keywords": [
+            "blitzer",
+            "squirrel"
+          ],
+          "skills": [
+            {
+              "skill": "claws",
+              "param": null
+            },
+            {
+              "skill": "dauntless",
+              "param": null
+            },
+            {
+              "skill": "dodge",
+              "param": null
+            },
+            {
+              "skill": "frenzy",
+              "param": null
+            },
+            {
+              "skill": "jump_up",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "no_ball",
+              "param": null
+            },
+            {
+              "skill": "sidestep",
+              "param": null
+            },
+            {
+              "skill": "stunty",
+              "param": null
+            },
+            {
+              "skill": "titchy",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "blind_rage",
+            "name": "Blind Rage"
+          }
+        }
+      ]
+    },
+    {
+      "id": "anqi_panqi",
+      "name": "Anqi Panqi",
+      "cost": 190000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "lustrian_superleague"
+        }
+      ],
+      "site_accepts_teams": [
+        "amazon",
+        "lizardmen"
+      ],
+      "profiles": [
+        {
+          "name": "Anqi Panqi",
+          "ma": 7,
+          "st": 4,
+          "ag": 5,
+          "pa": 6,
+          "av": 10,
+          "keywords": [
+            "blocker",
+            "lizardman"
+          ],
+          "skills": [
+            {
+              "skill": "block",
+              "param": null
+            },
+            {
+              "skill": "grab",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "stand_firm",
+              "param": null
+            },
+            {
+              "skill": "unsteady",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "savage_blow",
+            "name": "Savage Blow"
+          }
+        }
+      ]
+    },
+    {
+      "id": "barik_farblast",
+      "name": "Barik Farblast",
+      "cost": 80000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "old_world_classic"
+        },
+        {
+          "league": "worlds_edge_superleague"
+        }
+      ],
+      "site_accepts_teams": [
+        "bretonnian",
+        "dwarf",
+        "human",
+        "imperial_nobility",
+        "norse",
+        "ogre",
+        "old_world_alliance"
+      ],
+      "profiles": [
+        {
+          "name": "Barik Farblast",
+          "ma": 6,
+          "st": 3,
+          "ag": 4,
+          "pa": 3,
+          "av": 9,
+          "keywords": [
+            "dwarf",
+            "thrower"
+          ],
+          "skills": [
+            {
+              "skill": "cannoneer",
+              "param": null
+            },
+            {
+              "skill": "hail_mary_pass",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "pass",
+              "param": null
+            },
+            {
+              "skill": "secret_weapon",
+              "param": null
+            },
+            {
+              "skill": "sure_hands",
+              "param": null
+            },
+            {
+              "skill": "thick_skull",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "blast_it",
+            "name": "Blast It!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bilerot_vomitflesh",
+      "name": "Bilerot Vomitflesh",
+      "cost": 180000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "special_rule": "favoured_of",
+          "choice": "nurgle"
+        }
+      ],
+      "site_accepts_teams": [
+        "chaos_chosen",
+        "chaos_renegades",
+        "nurgle"
+      ],
+      "profiles": [
+        {
+          "name": "Bilerot Vomitflesh",
+          "ma": 4,
+          "st": 5,
+          "ag": 4,
+          "pa": 6,
+          "av": 10,
+          "keywords": [
+            "blocker",
+            "human"
+          ],
+          "skills": [
+            {
+              "skill": "dirty_player",
+              "param": null
+            },
+            {
+              "skill": "disturbing_presence",
+              "param": null
+            },
+            {
+              "skill": "foul_appearance",
+              "param": null
+            },
+            {
+              "skill": "lone_fouler",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "regeneration",
+              "param": null
+            },
+            {
+              "skill": "unsteady",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "putrid_regurgitation",
+            "name": "Putrid Regurgitation"
+          }
+        }
+      ]
+    },
+    {
+      "id": "boa_konssstriktr",
+      "name": "Boa Kon'ssstriktr",
+      "cost": 180000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "lustrian_superleague"
+        }
+      ],
+      "site_accepts_teams": [
+        "amazon",
+        "lizardmen"
+      ],
+      "profiles": [
+        {
+          "name": "Boa Kon'ssstriktr",
+          "ma": 6,
+          "st": 3,
+          "ag": 3,
+          "pa": 4,
+          "av": 9,
+          "keywords": [
+            "runner",
+            "snakeman"
+          ],
+          "skills": [
+            {
+              "skill": "dodge",
+              "param": null
+            },
+            {
+              "skill": "fend",
+              "param": null
+            },
+            {
+              "skill": "hypnotic_gaze",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "prehensile_tail",
+              "param": null
+            },
+            {
+              "skill": "safe_pair_of_hands",
+              "param": null
+            },
+            {
+              "skill": "sidestep",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "look_into_my_eyes",
+            "name": "Look Into My Eyes"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bomber_dribblesnot",
+      "name": "Bomber Dribblesnot",
+      "cost": 80000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "badlands_brawl"
+        },
+        {
+          "league": "underworld_challenge"
+        }
+      ],
+      "site_accepts_teams": [
+        "black_orc",
+        "chaos_dwarf",
+        "goblin",
+        "night_goblin",
+        "ogre",
+        "orc",
+        "skaven",
+        "snotling",
+        "underworld_denizens"
+      ],
+      "profiles": [
+        {
+          "name": "Bomber Dribblesnot",
+          "ma": 6,
+          "st": 2,
+          "ag": 3,
+          "pa": 3,
+          "av": 8,
+          "keywords": [
+            "goblin",
+            "special"
+          ],
+          "skills": [
+            {
+              "skill": "accurate",
+              "param": null
+            },
+            {
+              "skill": "bombardier",
+              "param": null
+            },
+            {
+              "skill": "dodge",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "right_stuff",
+              "param": null
+            },
+            {
+              "skill": "secret_weapon",
+              "param": null
+            },
+            {
+              "skill": "stunty",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "kaboom",
+            "name": "Kaboom!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "captain_karina_von_riesz",
+      "name": "Captain Karina von Riesz",
+      "cost": 230000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "sylvanian_spotlight"
+        }
+      ],
+      "site_accepts_teams": [
+        "necromantic_horror",
+        "tomb_kings",
+        "shambling_undead",
+        "vampire"
+      ],
+      "profiles": [
+        {
+          "name": "Captain Karina von Riesz",
+          "ma": 7,
+          "st": 4,
+          "ag": 2,
+          "pa": 3,
+          "av": 9,
+          "keywords": [
+            "runner",
+            "vampire"
+          ],
+          "skills": [
+            {
+              "skill": "bloodlust",
+              "param": "2+"
+            },
+            {
+              "skill": "dodge",
+              "param": null
+            },
+            {
+              "skill": "hypnotic_gaze",
+              "param": null
+            },
+            {
+              "skill": "jump_up",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "regeneration",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "tasty_morsel",
+            "name": "Tasty Morsel"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cindy_piewhistle",
+      "name": "Cindy Piewhistle",
+      "cost": 100000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "halfling_thimble_cup"
+        },
+        {
+          "league": "old_world_classic"
+        }
+      ],
+      "site_accepts_teams": [
+        "bretonnian",
+        "gnome",
+        "halfling",
+        "human",
+        "imperial_nobility",
+        "norse",
+        "old_world_alliance"
+      ],
+      "profiles": [
+        {
+          "name": "Cindy Piewhistle",
+          "ma": 5,
+          "st": 2,
+          "ag": 3,
+          "pa": 3,
+          "av": 7,
+          "keywords": [
+            "halfling",
+            "special"
+          ],
+          "skills": [
+            {
+              "skill": "accurate",
+              "param": null
+            },
+            {
+              "skill": "bombardier",
+              "param": null
+            },
+            {
+              "skill": "dodge",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "secret_weapon",
+              "param": null
+            },
+            {
+              "skill": "stunty",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "all_you_can_eat",
+            "name": "All You Can Eat"
+          }
+        }
+      ]
+    },
+    {
+      "id": "count_luthor_von_drakenborg",
+      "name": "Count Luthor von Drakenborg",
+      "cost": 300000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "sylvanian_spotlight"
+        }
+      ],
+      "site_accepts_teams": [
+        "necromantic_horror",
+        "tomb_kings",
+        "shambling_undead",
+        "vampire"
+      ],
+      "profiles": [
+        {
+          "name": "Count Luthor von Drakenborg",
+          "ma": 6,
+          "st": 5,
+          "ag": 2,
+          "pa": 3,
+          "av": 10,
+          "keywords": [
+            "blocker",
+            "vampire"
+          ],
+          "skills": [
+            {
+              "skill": "block",
+              "param": null
+            },
+            {
+              "skill": "hypnotic_gaze",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "regeneration",
+              "param": null
+            },
+            {
+              "skill": "sidestep",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "star_of_the_show",
+            "name": "Star of the Show"
+          }
+        }
+      ]
+    },
+    {
+      "id": "da_red_gobbos_squigmobile",
+      "name": "Da Red Gobbo's Squigmobile",
+      "cost": 200000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "any_team": true,
+          "except_teams": [
+            "dwarf"
+          ]
+        }
+      ],
+      "site_accepts_teams": [
+        "amazon",
+        "black_orc",
+        "bretonnian",
+        "chaos_chosen",
+        "chaos_dwarf",
+        "chaos_renegades",
+        "dark_elf",
+        "elven_union",
+        "gnome",
+        "goblin",
+        "halfling",
+        "high_elf",
+        "human",
+        "imperial_nobility",
+        "khorne",
+        "lizardmen",
+        "necromantic_horror",
+        "night_goblin",
+        "norse",
+        "nurgle",
+        "ogre",
+        "old_world_alliance",
+        "orc",
+        "shambling_undead",
+        "skaven",
+        "snotling",
+        "tomb_kings",
+        "underworld_denizens",
+        "vampire",
+        "wood_elf"
+      ],
+      "profiles": [
+        {
+          "name": "Da Red Gobbo's Squigmobile",
+          "ma": 5,
+          "st": 6,
+          "ag": 5,
+          "pa": null,
+          "av": 10,
+          "keywords": [
+            "big_guy",
+            "goblin",
+            "special"
+          ],
+          "skills": [
+            {
+              "skill": "bombardier",
+              "param": null
+            },
+            {
+              "skill": "break_tackle",
+              "param": null
+            },
+            {
+              "skill": "dirty_player",
+              "param": null
+            },
+            {
+              "skill": "hail_mary_pass",
+              "param": null
+            },
+            {
+              "skill": "hatred",
+              "param": "Dwarf"
+            },
+            {
+              "skill": "juggernaut",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "mighty_blow",
+              "param": null
+            },
+            {
+              "skill": "no_ball",
+              "param": null
+            },
+            {
+              "skill": "secret_weapon",
+              "param": null
+            },
+            {
+              "skill": "stand_firm",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "have_a_present_ya_git",
+            "name": "Have a Present, Ya Git"
+          }
+        }
+      ]
+    },
+    {
+      "id": "deeproot_strongbranch",
+      "name": "Deeproot Strongbranch",
+      "cost": 280000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "woodland_league"
+        }
+      ],
+      "site_accepts_teams": [
+        "gnome",
+        "halfling",
+        "wood_elf"
+      ],
+      "profiles": [
+        {
+          "name": "Deeproot Strongbranch",
+          "ma": 2,
+          "st": 7,
+          "ag": 5,
+          "pa": 4,
+          "av": 11,
+          "keywords": [
+            "big_guy",
+            "treeman"
+          ],
+          "skills": [
+            {
+              "skill": "block",
+              "param": null
+            },
+            {
+              "skill": "bullseye",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "mighty_blow",
+              "param": null
+            },
+            {
+              "skill": "stand_firm",
+              "param": null
+            },
+            {
+              "skill": "strong_arm",
+              "param": null
+            },
+            {
+              "skill": "thick_skull",
+              "param": null
+            },
+            {
+              "skill": "throw_team_mate",
+              "param": null
+            },
+            {
+              "skill": "timmm_ber",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "reliable",
+            "name": "Reliable"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dribl_and_drull",
+      "name": "Dribl and Drull",
+      "cost": 230000,
+      "mega_star": false,
+      "hired_as_group": true,
+      "plays_for": [
+        {
+          "league": "lustrian_superleague"
+        }
+      ],
+      "site_accepts_teams": [
+        "amazon",
+        "lizardmen"
+      ],
+      "profiles": [
+        {
+          "name": "Dribl",
+          "ma": 8,
+          "st": 2,
+          "ag": 3,
+          "pa": 4,
+          "av": 8,
+          "keywords": [
+            "skink",
+            "special"
+          ],
+          "skills": [
+            {
+              "skill": "dirty_player",
+              "param": null
+            },
+            {
+              "skill": "dodge",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "quick_foul",
+              "param": null
+            },
+            {
+              "skill": "sidestep",
+              "param": null
+            },
+            {
+              "skill": "sneaky_git",
+              "param": null
+            },
+            {
+              "skill": "stunty",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "a_sneaky_pair",
+            "name": "A Sneaky Pair"
+          }
+        },
+        {
+          "name": "Drull",
+          "ma": 8,
+          "st": 2,
+          "ag": 3,
+          "pa": 4,
+          "av": 8,
+          "keywords": [
+            "skink",
+            "special"
+          ],
+          "skills": [
+            {
+              "skill": "dodge",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "sidestep",
+              "param": null
+            },
+            {
+              "skill": "stab",
+              "param": null
+            },
+            {
+              "skill": "stunty",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "a_sneaky_pair",
+            "name": "A Sneaky Pair"
+          }
+        }
+      ]
+    },
+    {
+      "id": "eldril_sidewinder",
+      "name": "Eldril Sidewinder",
+      "cost": 220000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "elven_kingdoms_league"
+        }
+      ],
+      "site_accepts_teams": [
+        "dark_elf",
+        "elven_union",
+        "high_elf",
+        "wood_elf"
+      ],
+      "profiles": [
+        {
+          "name": "Eldril Sidewinder",
+          "ma": 8,
+          "st": 3,
+          "ag": 2,
+          "pa": 3,
+          "av": 8,
+          "keywords": [
+            "catcher",
+            "elf"
+          ],
+          "skills": [
+            {
+              "skill": "catch",
+              "param": null
+            },
+            {
+              "skill": "dodge",
+              "param": null
+            },
+            {
+              "skill": "hypnotic_gaze",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "nerves_of_steel",
+              "param": null
+            },
+            {
+              "skill": "on_the_ball",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "mesmerising_dance",
+            "name": "Mesmerising Dance"
+          }
+        }
+      ]
+    },
+    {
+      "id": "estelle_la_veneaux",
+      "name": "Estelle la Veneaux",
+      "cost": 190000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "lustrian_superleague"
+        }
+      ],
+      "site_accepts_teams": [
+        "amazon",
+        "lizardmen"
+      ],
+      "profiles": [
+        {
+          "name": "Estelle la Veneaux",
+          "ma": 6,
+          "st": 3,
+          "ag": 3,
+          "pa": 4,
+          "av": 8,
+          "keywords": [
+            "human",
+            "lineman"
+          ],
+          "skills": [
+            {
+              "skill": "disturbing_presence",
+              "param": null
+            },
+            {
+              "skill": "dodge",
+              "param": null
+            },
+            {
+              "skill": "guard",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "sidestep",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "baleful_hex",
+            "name": "Baleful Hex"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fungus_the_loon",
+      "name": "Fungus the Loon",
+      "cost": 80000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "badlands_brawl"
+        },
+        {
+          "league": "underworld_challenge"
+        }
+      ],
+      "site_accepts_teams": [
+        "black_orc",
+        "chaos_dwarf",
+        "goblin",
+        "night_goblin",
+        "ogre",
+        "orc",
+        "skaven",
+        "snotling",
+        "underworld_denizens"
+      ],
+      "profiles": [
+        {
+          "name": "Fungus the Loon",
+          "ma": 4,
+          "st": 7,
+          "ag": 3,
+          "pa": null,
+          "av": 8,
+          "keywords": [
+            "goblin",
+            "special"
+          ],
+          "skills": [
+            {
+              "skill": "ball_and_chain",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "mighty_blow",
+              "param": null
+            },
+            {
+              "skill": "no_ball",
+              "param": null
+            },
+            {
+              "skill": "secret_weapon",
+              "param": null
+            },
+            {
+              "skill": "stunty",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "whirling_dervish",
+            "name": "Whirling Dervish"
+          }
+        }
+      ]
+    },
+    {
+      "id": "glart_smashrip",
+      "name": "Glart Smashrip",
+      "cost": 175000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "underworld_challenge"
+        }
+      ],
+      "site_accepts_teams": [
+        "goblin",
+        "night_goblin",
+        "skaven",
+        "snotling",
+        "underworld_denizens"
+      ],
+      "profiles": [
+        {
+          "name": "Glart Smashrip",
+          "ma": 5,
+          "st": 4,
+          "ag": 4,
+          "pa": 6,
+          "av": 9,
+          "keywords": [
+            "blocker",
+            "skaven"
+          ],
+          "skills": [
+            {
+              "skill": "block",
+              "param": null
+            },
+            {
+              "skill": "claws",
+              "param": null
+            },
+            {
+              "skill": "grab",
+              "param": null
+            },
+            {
+              "skill": "juggernaut",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "stand_firm",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "frenzied_rush",
+            "name": "Frenzied Rush"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gloriel_summerbloom",
+      "name": "Gloriel Summerbloom",
+      "cost": 150000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "elven_kingdoms_league"
+        }
+      ],
+      "site_accepts_teams": [
+        "dark_elf",
+        "elven_union",
+        "high_elf",
+        "wood_elf"
+      ],
+      "profiles": [
+        {
+          "name": "Gloriel Summerbloom",
+          "ma": 7,
+          "st": 2,
+          "ag": 2,
+          "pa": 2,
+          "av": 8,
+          "keywords": [
+            "elf",
+            "thrower"
+          ],
+          "skills": [
+            {
+              "skill": "accurate",
+              "param": null
+            },
+            {
+              "skill": "dodge",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "3+"
+            },
+            {
+              "skill": "pass",
+              "param": null
+            },
+            {
+              "skill": "sidestep",
+              "param": null
+            },
+            {
+              "skill": "sure_hands",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "shot_to_nothing",
+            "name": "Shot to Nothing"
+          }
+        }
+      ]
+    },
+    {
+      "id": "glotl_stop",
+      "name": "Glotl Stop",
+      "cost": 260000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "lustrian_superleague"
+        }
+      ],
+      "site_accepts_teams": [
+        "amazon",
+        "lizardmen"
+      ],
+      "profiles": [
+        {
+          "name": "Glotl Stop",
+          "ma": 6,
+          "st": 6,
+          "ag": 5,
+          "pa": 6,
+          "av": 10,
+          "keywords": [
+            "big_guy",
+            "lizardman"
+          ],
+          "skills": [
+            {
+              "skill": "animal_savagery",
+              "param": null
+            },
+            {
+              "skill": "frenzy",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "mighty_blow",
+              "param": null
+            },
+            {
+              "skill": "prehensile_tail",
+              "param": null
+            },
+            {
+              "skill": "stand_firm",
+              "param": null
+            },
+            {
+              "skill": "thick_skull",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "primal_savagery",
+            "name": "Primal Savagery"
+          }
+        }
+      ]
+    },
+    {
+      "id": "grak_and_crumbleberry",
+      "name": "Grak and Crumbleberry",
+      "cost": 250000,
+      "mega_star": false,
+      "hired_as_group": true,
+      "plays_for": [
+        {
+          "any_team": true
+        }
+      ],
+      "site_accepts_teams": [
+        "amazon",
+        "black_orc",
+        "bretonnian",
+        "chaos_chosen",
+        "chaos_dwarf",
+        "chaos_renegades",
+        "dark_elf",
+        "dwarf",
+        "elven_union",
+        "gnome",
+        "goblin",
+        "halfling",
+        "high_elf",
+        "human",
+        "imperial_nobility",
+        "khorne",
+        "lizardmen",
+        "necromantic_horror",
+        "night_goblin",
+        "norse",
+        "nurgle",
+        "ogre",
+        "old_world_alliance",
+        "orc",
+        "skaven",
+        "snotling",
+        "tomb_kings",
+        "shambling_undead",
+        "underworld_denizens",
+        "vampire",
+        "wood_elf"
+      ],
+      "profiles": [
+        {
+          "name": "Grak",
+          "ma": 5,
+          "st": 5,
+          "ag": 4,
+          "pa": 4,
+          "av": 10,
+          "keywords": [
+            "big_guy",
+            "ogre"
+          ],
+          "skills": [
+            {
+              "skill": "bone_head",
+              "param": null
+            },
+            {
+              "skill": "kick_team_mate",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "mighty_blow",
+              "param": null
+            },
+            {
+              "skill": "thick_skull",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "ill_carry_you",
+            "name": "I'll Carry You"
+          }
+        },
+        {
+          "name": "Crumbleberry",
+          "ma": 5,
+          "st": 2,
+          "ag": 3,
+          "pa": 5,
+          "av": 7,
+          "keywords": [
+            "halfling",
+            "lineman"
+          ],
+          "skills": [
+            {
+              "skill": "dodge",
+              "param": null
+            },
+            {
+              "skill": "lethal_flight",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "right_stuff",
+              "param": null
+            },
+            {
+              "skill": "stunty",
+              "param": null
+            },
+            {
+              "skill": "sure_hands",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "ill_carry_you",
+            "name": "I'll Carry You"
+          }
+        }
+      ]
+    },
+    {
+      "id": "grashnak_blackhoof",
+      "name": "Grashnak Blackhoof",
+      "cost": 240000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "chaos_clash"
+        }
+      ],
+      "site_accepts_teams": [
+        "chaos_chosen",
+        "chaos_dwarf",
+        "chaos_renegades",
+        "khorne",
+        "norse",
+        "nurgle"
+      ],
+      "profiles": [
+        {
+          "name": "Grashnak Blackhoof",
+          "ma": 6,
+          "st": 6,
+          "ag": 4,
+          "pa": 6,
+          "av": 9,
+          "keywords": [
+            "big_guy",
+            "minotaur"
+          ],
+          "skills": [
+            {
+              "skill": "frenzy",
+              "param": null
+            },
+            {
+              "skill": "horns",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "mighty_blow",
+              "param": null
+            },
+            {
+              "skill": "thick_skull",
+              "param": null
+            },
+            {
+              "skill": "unchannelled_fury",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "gored_by_the_bull",
+            "name": "Gored by the Bull"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gretchen_wachter",
+      "name": "Gretchen Wächter",
+      "cost": 180000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "sylvanian_spotlight"
+        }
+      ],
+      "site_accepts_teams": [
+        "necromantic_horror",
+        "tomb_kings",
+        "shambling_undead",
+        "vampire"
+      ],
+      "profiles": [
+        {
+          "name": "Gretchen Wächter",
+          "ma": 7,
+          "st": 3,
+          "ag": 2,
+          "pa": null,
+          "av": 9,
+          "keywords": [
+            "special",
+            "undead",
+            "wraith"
+          ],
+          "skills": [
+            {
+              "skill": "disturbing_presence",
+              "param": null
+            },
+            {
+              "skill": "dodge",
+              "param": null
+            },
+            {
+              "skill": "foul_appearance",
+              "param": null
+            },
+            {
+              "skill": "jump_up",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "no_ball",
+              "param": null
+            },
+            {
+              "skill": "regeneration",
+              "param": null
+            },
+            {
+              "skill": "shadowing",
+              "param": null
+            },
+            {
+              "skill": "sidestep",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "incorporeal",
+            "name": "Incorporeal"
+          }
+        }
+      ]
+    },
+    {
+      "id": "griff_oberwald",
+      "name": "Griff Oberwald",
+      "cost": 300000,
+      "mega_star": true,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "old_world_classic"
+        }
+      ],
+      "site_accepts_teams": [
+        "bretonnian",
+        "human",
+        "imperial_nobility",
+        "norse",
+        "old_world_alliance"
+      ],
+      "profiles": [
+        {
+          "name": "Griff Oberwald",
+          "ma": 7,
+          "st": 4,
+          "ag": 2,
+          "pa": 3,
+          "av": 9,
+          "keywords": [
+            "blitzer",
+            "human"
+          ],
+          "skills": [
+            {
+              "skill": "block",
+              "param": null
+            },
+            {
+              "skill": "dodge",
+              "param": null
+            },
+            {
+              "skill": "fend",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "3+"
+            },
+            {
+              "skill": "sprint",
+              "param": null
+            },
+            {
+              "skill": "sure_feet",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "consummate_professional",
+            "name": "Consummate Professional"
+          }
+        }
+      ]
+    },
+    {
+      "id": "grim_ironjaw",
+      "name": "Grim Ironjaw",
+      "cost": 190000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "worlds_edge_superleague"
+        }
+      ],
+      "site_accepts_teams": [
+        "dwarf",
+        "ogre"
+      ],
+      "profiles": [
+        {
+          "name": "Grim Ironjaw",
+          "ma": 5,
+          "st": 4,
+          "ag": 3,
+          "pa": 6,
+          "av": 9,
+          "keywords": [
+            "dwarf",
+            "special"
+          ],
+          "skills": [
+            {
+              "skill": "block",
+              "param": null
+            },
+            {
+              "skill": "dauntless",
+              "param": null
+            },
+            {
+              "skill": "frenzy",
+              "param": null
+            },
+            {
+              "skill": "hatred",
+              "param": "Big Guy"
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "multiple_block",
+              "param": null
+            },
+            {
+              "skill": "thick_skull",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "slayer",
+            "name": "Slayer"
+          }
+        }
+      ]
+    },
+    {
+      "id": "grombrindal",
+      "name": "Grombrindal",
+      "cost": 170000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "halfling_thimble_cup"
+        },
+        {
+          "league": "old_world_classic"
+        },
+        {
+          "league": "worlds_edge_superleague"
+        }
+      ],
+      "site_accepts_teams": [
+        "bretonnian",
+        "dwarf",
+        "gnome",
+        "halfling",
+        "human",
+        "imperial_nobility",
+        "norse",
+        "ogre",
+        "old_world_alliance"
+      ],
+      "profiles": [
+        {
+          "name": "Grombrindal",
+          "ma": 5,
+          "st": 3,
+          "ag": 3,
+          "pa": 4,
+          "av": 10,
+          "keywords": [
+            "blocker",
+            "dwarf"
+          ],
+          "skills": [
+            {
+              "skill": "block",
+              "param": null
+            },
+            {
+              "skill": "break_tackle",
+              "param": null
+            },
+            {
+              "skill": "dauntless",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "mighty_blow",
+              "param": null
+            },
+            {
+              "skill": "stand_firm",
+              "param": null
+            },
+            {
+              "skill": "sure_feet",
+              "param": null
+            },
+            {
+              "skill": "thick_skull",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "wisdom_of_the_white_dwarf",
+            "name": "Wisdom of the White Dwarf"
+          }
+        }
+      ]
+    },
+    {
+      "id": "guffle_pusmaw",
+      "name": "Guffle Pusmaw",
+      "cost": 150000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "special_rule": "favoured_of",
+          "choice": "nurgle"
+        }
+      ],
+      "site_accepts_teams": [
+        "chaos_chosen",
+        "chaos_renegades",
+        "nurgle"
+      ],
+      "profiles": [
+        {
+          "name": "Guffle Pusmaw",
+          "ma": 5,
+          "st": 4,
+          "ag": 4,
+          "pa": 6,
+          "av": 10,
+          "keywords": [
+            "blocker",
+            "human"
+          ],
+          "skills": [
+            {
+              "skill": "foul_appearance",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "monstrous_mouth",
+              "param": null
+            },
+            {
+              "skill": "nerves_of_steel",
+              "param": null
+            },
+            {
+              "skill": "on_the_ball",
+              "param": null
+            },
+            {
+              "skill": "plague_ridden",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "quick_bite",
+            "name": "Quick Bite"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hthark_the_unstoppable",
+      "name": "H'thark the Unstoppable",
+      "cost": 300000,
+      "mega_star": true,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "badlands_brawl"
+        },
+        {
+          "special_rule": "favoured_of",
+          "choice": "hashut"
+        }
+      ],
+      "site_accepts_teams": [
+        "black_orc",
+        "chaos_chosen",
+        "chaos_dwarf",
+        "goblin",
+        "ogre",
+        "orc"
+      ],
+      "profiles": [
+        {
+          "name": "H'thark the Unstoppable",
+          "ma": 6,
+          "st": 6,
+          "ag": 4,
+          "pa": 6,
+          "av": 10,
+          "keywords": [
+            "blitzer",
+            "dwarf"
+          ],
+          "skills": [
+            {
+              "skill": "block",
+              "param": null
+            },
+            {
+              "skill": "break_tackle",
+              "param": null
+            },
+            {
+              "skill": "defensive",
+              "param": null
+            },
+            {
+              "skill": "juggernaut",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "sprint",
+              "param": null
+            },
+            {
+              "skill": "sure_feet",
+              "param": null
+            },
+            {
+              "skill": "thick_skull",
+              "param": null
+            },
+            {
+              "skill": "unsteady",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "unstoppable_momentum",
+            "name": "Unstoppable Momentum"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hakflem_skuttlespike",
+      "name": "Hakflem Skuttlespike",
+      "cost": 200000,
+      "mega_star": true,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "underworld_challenge"
+        }
+      ],
+      "site_accepts_teams": [
+        "goblin",
+        "night_goblin",
+        "skaven",
+        "snotling",
+        "underworld_denizens"
+      ],
+      "profiles": [
+        {
+          "name": "Hakflem Skuttlespike",
+          "ma": 8,
+          "st": 3,
+          "ag": 2,
+          "pa": 3,
+          "av": 8,
+          "keywords": [
+            "runner",
+            "skaven"
+          ],
+          "skills": [
+            {
+              "skill": "dodge",
+              "param": null
+            },
+            {
+              "skill": "extra_arms",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "prehensile_tail",
+              "param": null
+            },
+            {
+              "skill": "two_heads",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "treacherous",
+            "name": "Treacherous"
+          }
+        }
+      ]
+    },
+    {
+      "id": "helmut_wulf",
+      "name": "Helmut Wulf",
+      "cost": 140000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "old_world_classic"
+        }
+      ],
+      "site_accepts_teams": [
+        "bretonnian",
+        "human",
+        "imperial_nobility",
+        "norse",
+        "old_world_alliance"
+      ],
+      "profiles": [
+        {
+          "name": "Helmut Wulf",
+          "ma": 6,
+          "st": 3,
+          "ag": 3,
+          "pa": null,
+          "av": 9,
+          "keywords": [
+            "human",
+            "special"
+          ],
+          "skills": [
+            {
+              "skill": "chainsaw",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "no_ball",
+              "param": null
+            },
+            {
+              "skill": "pro",
+              "param": null
+            },
+            {
+              "skill": "secret_weapon",
+              "param": null
+            },
+            {
+              "skill": "stand_firm",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "old_pro",
+            "name": "Old Pro"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ivan_the_animal_deathshroud",
+      "name": "Ivan 'the Animal' Deathshroud",
+      "cost": 210000,
+      "mega_star": true,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "sylvanian_spotlight"
+        }
+      ],
+      "site_accepts_teams": [
+        "necromantic_horror",
+        "tomb_kings",
+        "shambling_undead",
+        "vampire"
+      ],
+      "profiles": [
+        {
+          "name": "Ivan 'the Animal' Deathshroud",
+          "ma": 6,
+          "st": 4,
+          "ag": 4,
+          "pa": 5,
+          "av": 9,
+          "keywords": [
+            "blitzer",
+            "human",
+            "skeleton",
+            "undead"
+          ],
+          "skills": [
+            {
+              "skill": "block",
+              "param": null
+            },
+            {
+              "skill": "disturbing_presence",
+              "param": null
+            },
+            {
+              "skill": "hatred",
+              "param": "Dwarf"
+            },
+            {
+              "skill": "juggernaut",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "regeneration",
+              "param": null
+            },
+            {
+              "skill": "strip_ball",
+              "param": null
+            },
+            {
+              "skill": "tackle",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "dwarven_scourge",
+            "name": "Dwarven Scourge"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ivar_eriksson",
+      "name": "Ivar Eriksson",
+      "cost": 215000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "old_world_classic"
+        }
+      ],
+      "site_accepts_teams": [
+        "bretonnian",
+        "human",
+        "imperial_nobility",
+        "norse",
+        "old_world_alliance"
+      ],
+      "profiles": [
+        {
+          "name": "Ivar Eriksson",
+          "ma": 6,
+          "st": 4,
+          "ag": 3,
+          "pa": 4,
+          "av": 9,
+          "keywords": [
+            "blitzer",
+            "human"
+          ],
+          "skills": [
+            {
+              "skill": "block",
+              "param": null
+            },
+            {
+              "skill": "guard",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "tackle",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "raiding_party",
+            "name": "Raiding Party"
+          }
+        }
+      ]
+    },
+    {
+      "id": "jeremiah_kool",
+      "name": "Jeremiah Kool",
+      "cost": 300000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "elven_kingdoms_league"
+        }
+      ],
+      "site_accepts_teams": [
+        "dark_elf",
+        "elven_union",
+        "high_elf",
+        "wood_elf"
+      ],
+      "profiles": [
+        {
+          "name": "Jeremiah Kool",
+          "ma": 8,
+          "st": 3,
+          "ag": 1,
+          "pa": 2,
+          "av": 9,
+          "keywords": [
+            "elf",
+            "runner"
+          ],
+          "skills": [
+            {
+              "skill": "block",
+              "param": null
+            },
+            {
+              "skill": "dodge",
+              "param": null
+            },
+            {
+              "skill": "diving_catch",
+              "param": null
+            },
+            {
+              "skill": "dump_off",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "nerves_of_steel",
+              "param": null
+            },
+            {
+              "skill": "on_the_ball",
+              "param": null
+            },
+            {
+              "skill": "pass",
+              "param": null
+            },
+            {
+              "skill": "sidestep",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "the_flashing_blade",
+            "name": "The Flashing Blade"
+          }
+        }
+      ]
+    },
+    {
+      "id": "jordell_freshbreeze",
+      "name": "Jordell Freshbreeze",
+      "cost": 280000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "elven_kingdoms_league"
+        },
+        {
+          "league": "woodland_league"
+        }
+      ],
+      "site_accepts_teams": [
+        "dark_elf",
+        "elven_union",
+        "gnome",
+        "halfling",
+        "high_elf",
+        "wood_elf"
+      ],
+      "profiles": [
+        {
+          "name": "Jordell Freshbreeze",
+          "ma": 8,
+          "st": 3,
+          "ag": 1,
+          "pa": 3,
+          "av": 8,
+          "keywords": [
+            "blitzer",
+            "elf"
+          ],
+          "skills": [
+            {
+              "skill": "block",
+              "param": null
+            },
+            {
+              "skill": "diving_catch",
+              "param": null
+            },
+            {
+              "skill": "dodge",
+              "param": null
+            },
+            {
+              "skill": "leap",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "sidestep",
+              "param": null
+            },
+            {
+              "skill": "steady_footing",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "swift_as_the_breeze",
+            "name": "Swift as the Breeze"
+          }
+        }
+      ]
+    },
+    {
+      "id": "josef_bugman",
+      "name": "Josef Bugman",
+      "cost": 180000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "old_world_classic"
+        },
+        {
+          "league": "worlds_edge_superleague"
+        }
+      ],
+      "site_accepts_teams": [
+        "bretonnian",
+        "dwarf",
+        "human",
+        "imperial_nobility",
+        "norse",
+        "ogre",
+        "old_world_alliance"
+      ],
+      "profiles": [
+        {
+          "name": "Josef Bugman",
+          "ma": 5,
+          "st": 3,
+          "ag": 3,
+          "pa": 4,
+          "av": 9,
+          "keywords": [
+            "blocker",
+            "dwarf"
+          ],
+          "skills": [
+            {
+              "skill": "block",
+              "param": null
+            },
+            {
+              "skill": "drunkard",
+              "param": null
+            },
+            {
+              "skill": "fend",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "3+"
+            },
+            {
+              "skill": "tackle",
+              "param": null
+            },
+            {
+              "skill": "taunt",
+              "param": null
+            },
+            {
+              "skill": "thick_skull",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "dwarfen_grit",
+            "name": "Dwarfen Grit"
+          }
+        }
+      ]
+    },
+    {
+      "id": "karla_von_kill",
+      "name": "Karla von Kill",
+      "cost": 210000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "lustrian_superleague"
+        },
+        {
+          "league": "old_world_classic"
+        }
+      ],
+      "site_accepts_teams": [
+        "amazon",
+        "bretonnian",
+        "human",
+        "imperial_nobility",
+        "lizardmen",
+        "norse",
+        "old_world_alliance"
+      ],
+      "profiles": [
+        {
+          "name": "Karla von Kill",
+          "ma": 6,
+          "st": 4,
+          "ag": 3,
+          "pa": 3,
+          "av": 9,
+          "keywords": [
+            "blitzer",
+            "human"
+          ],
+          "skills": [
+            {
+              "skill": "block",
+              "param": null
+            },
+            {
+              "skill": "dauntless",
+              "param": null
+            },
+            {
+              "skill": "dodge",
+              "param": null
+            },
+            {
+              "skill": "jump_up",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            }
+          ],
+          "special_rule": {
+            "id": "indomitable",
+            "name": "Indomitable"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kiroth_krakeneye",
+      "name": "Kiroth Krakeneye",
+      "cost": 160000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "elven_kingdoms_league"
+        }
+      ],
+      "site_accepts_teams": [
+        "dark_elf",
+        "elven_union",
+        "high_elf",
+        "wood_elf"
+      ],
+      "profiles": [
+        {
+          "name": "Kiroth Krakeneye",
+          "ma": 7,
+          "st": 3,
+          "ag": 2,
+          "pa": 3,
+          "av": 8,
+          "keywords": [
+            "elf",
+            "runner"
+          ],
+          "skills": [
+            {
+              "skill": "disturbing_presence",
+              "param": null
+            },
+            {
+              "skill": "foul_appearance",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "on_the_ball",
+              "param": null
+            },
+            {
+              "skill": "tackle",
+              "param": null
+            },
+            {
+              "skill": "tentacles",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "black_ink",
+            "name": "Black Ink"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kreek_rustgouger",
+      "name": "Kreek Rustgouger",
+      "cost": 180000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "underworld_challenge"
+        }
+      ],
+      "site_accepts_teams": [
+        "goblin",
+        "night_goblin",
+        "skaven",
+        "snotling",
+        "underworld_denizens"
+      ],
+      "profiles": [
+        {
+          "name": "Kreek Rustgouger",
+          "ma": 4,
+          "st": 7,
+          "ag": 4,
+          "pa": null,
+          "av": 10,
+          "keywords": [
+            "big_guy",
+            "skaven",
+            "special"
+          ],
+          "skills": [
+            {
+              "skill": "ball_and_chain",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "mighty_blow",
+              "param": null
+            },
+            {
+              "skill": "no_ball",
+              "param": null
+            },
+            {
+              "skill": "prehensile_tail",
+              "param": null
+            },
+            {
+              "skill": "secret_weapon",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "ill_be_back",
+            "name": "I'll Be Back!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "lord_borak_the_despoiler",
+      "name": "Lord Borak the Despoiler",
+      "cost": 270000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "chaos_clash"
+        }
+      ],
+      "site_accepts_teams": [
+        "chaos_chosen",
+        "chaos_dwarf",
+        "chaos_renegades",
+        "khorne",
+        "norse",
+        "nurgle"
+      ],
+      "profiles": [
+        {
+          "name": "Lord Borak the Despoiler",
+          "ma": 5,
+          "st": 5,
+          "ag": 3,
+          "pa": 5,
+          "av": 10,
+          "keywords": [
+            "blocker",
+            "human"
+          ],
+          "skills": [
+            {
+              "skill": "block",
+              "param": null
+            },
+            {
+              "skill": "dirty_player",
+              "param": null
+            },
+            {
+              "skill": "leader",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "3+"
+            },
+            {
+              "skill": "mighty_blow",
+              "param": null
+            },
+            {
+              "skill": "put_the_boot_in",
+              "param": null
+            },
+            {
+              "skill": "sneaky_git",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "lord_of_chaos",
+            "name": "Lord of Chaos"
+          }
+        }
+      ]
+    },
+    {
+      "id": "maple_highgrove",
+      "name": "Maple Highgrove",
+      "cost": 210000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "woodland_league"
+        }
+      ],
+      "site_accepts_teams": [
+        "gnome",
+        "halfling",
+        "wood_elf"
+      ],
+      "profiles": [
+        {
+          "name": "Maple Highgrove",
+          "ma": 3,
+          "st": 5,
+          "ag": 5,
+          "pa": 5,
+          "av": 11,
+          "keywords": [
+            "big_guy",
+            "treeman"
+          ],
+          "skills": [
+            {
+              "skill": "brawler",
+              "param": null
+            },
+            {
+              "skill": "grab",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "mighty_blow",
+              "param": null
+            },
+            {
+              "skill": "stand_firm",
+              "param": null
+            },
+            {
+              "skill": "tentacles",
+              "param": null
+            },
+            {
+              "skill": "thick_skull",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "vicious_vines",
+            "name": "Vicious Vines"
+          }
+        }
+      ]
+    },
+    {
+      "id": "max_spleenripper",
+      "name": "Max Spleenripper",
+      "cost": 130000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "special_rule": "favoured_of",
+          "choice": "khorne"
+        }
+      ],
+      "site_accepts_teams": [
+        "chaos_chosen",
+        "chaos_renegades",
+        "khorne",
+        "norse"
+      ],
+      "profiles": [
+        {
+          "name": "Max Spleenripper",
+          "ma": 5,
+          "st": 4,
+          "ag": 4,
+          "pa": null,
+          "av": 9,
+          "keywords": [
+            "human",
+            "special"
+          ],
+          "skills": [
+            {
+              "skill": "chainsaw",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "no_ball",
+              "param": null
+            },
+            {
+              "skill": "secret_weapon",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "maximum_carnage",
+            "name": "Maximum Carnage"
+          }
+        }
+      ]
+    },
+    {
+      "id": "morg_n_thorg",
+      "name": "Morg 'n' Thorg",
+      "cost": 340000,
+      "mega_star": true,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "any_team": true,
+          "except_leagues": [
+            "sylvanian_spotlight"
+          ]
+        }
+      ],
+      "site_accepts_teams": [
+        "amazon",
+        "black_orc",
+        "bretonnian",
+        "chaos_chosen",
+        "chaos_dwarf",
+        "chaos_renegades",
+        "dark_elf",
+        "dwarf",
+        "elven_union",
+        "gnome",
+        "goblin",
+        "halfling",
+        "high_elf",
+        "human",
+        "imperial_nobility",
+        "khorne",
+        "lizardmen",
+        "night_goblin",
+        "norse",
+        "nurgle",
+        "ogre",
+        "old_world_alliance",
+        "orc",
+        "skaven",
+        "snotling",
+        "underworld_denizens",
+        "wood_elf"
+      ],
+      "profiles": [
+        {
+          "name": "Morg 'n' Thorg",
+          "ma": 6,
+          "st": 6,
+          "ag": 3,
+          "pa": 4,
+          "av": 11,
+          "keywords": [
+            "big_guy",
+            "ogre"
+          ],
+          "skills": [
+            {
+              "skill": "block",
+              "param": null
+            },
+            {
+              "skill": "bullseye",
+              "param": null
+            },
+            {
+              "skill": "hatred",
+              "param": "Undead"
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "mighty_blow",
+              "param": null
+            },
+            {
+              "skill": "thick_skull",
+              "param": null
+            },
+            {
+              "skill": "throw_team_mate",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "the_ballista",
+            "name": "The Ballista"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nobbla_blackwart",
+      "name": "Nobbla Blackwart",
+      "cost": 120000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "badlands_brawl"
+        },
+        {
+          "league": "underworld_challenge"
+        }
+      ],
+      "site_accepts_teams": [
+        "black_orc",
+        "chaos_dwarf",
+        "goblin",
+        "night_goblin",
+        "ogre",
+        "orc",
+        "skaven",
+        "snotling",
+        "underworld_denizens"
+      ],
+      "profiles": [
+        {
+          "name": "Nobbla Blackwart",
+          "ma": 6,
+          "st": 2,
+          "ag": 3,
+          "pa": null,
+          "av": 8,
+          "keywords": [
+            "goblin",
+            "special"
+          ],
+          "skills": [
+            {
+              "skill": "block",
+              "param": null
+            },
+            {
+              "skill": "chainsaw",
+              "param": null
+            },
+            {
+              "skill": "dodge",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "no_ball",
+              "param": null
+            },
+            {
+              "skill": "saboteur",
+              "param": null
+            },
+            {
+              "skill": "secret_weapon",
+              "param": null
+            },
+            {
+              "skill": "stunty",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "kick_em_while_theyre_down",
+            "name": "Kick 'em While They're Down!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "puggy_baconbreath",
+      "name": "Puggy Baconbreath",
+      "cost": 130000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "halfling_thimble_cup"
+        },
+        {
+          "league": "old_world_classic"
+        }
+      ],
+      "site_accepts_teams": [
+        "bretonnian",
+        "gnome",
+        "halfling",
+        "human",
+        "imperial_nobility",
+        "norse",
+        "old_world_alliance"
+      ],
+      "profiles": [
+        {
+          "name": "Puggy Baconbreath",
+          "ma": 5,
+          "st": 3,
+          "ag": 3,
+          "pa": 3,
+          "av": 8,
+          "keywords": [
+            "blitzer",
+            "halfling"
+          ],
+          "skills": [
+            {
+              "skill": "block",
+              "param": null
+            },
+            {
+              "skill": "dodge",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "3+"
+            },
+            {
+              "skill": "nerves_of_steel",
+              "param": null
+            },
+            {
+              "skill": "right_stuff",
+              "param": null
+            },
+            {
+              "skill": "stunty",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "halfling_luck",
+            "name": "Halfling Luck"
+          }
+        }
+      ]
+    },
+    {
+      "id": "rashnak_backstabber",
+      "name": "Rashnak Backstabber",
+      "cost": 130000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "badlands_brawl"
+        }
+      ],
+      "site_accepts_teams": [
+        "black_orc",
+        "chaos_dwarf",
+        "goblin",
+        "ogre",
+        "orc"
+      ],
+      "profiles": [
+        {
+          "name": "Rashnak Backstabber",
+          "ma": 7,
+          "st": 3,
+          "ag": 3,
+          "pa": 5,
+          "av": 8,
+          "keywords": [
+            "goblin",
+            "special"
+          ],
+          "skills": [
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "shadowing",
+              "param": null
+            },
+            {
+              "skill": "sidestep",
+              "param": null
+            },
+            {
+              "skill": "sneaky_git",
+              "param": null
+            },
+            {
+              "skill": "stab",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "toxin_connoisseur",
+            "name": "Toxin Connoisseur"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ripper_bolgrot",
+      "name": "Ripper Bolgrot",
+      "cost": 250000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "badlands_brawl"
+        },
+        {
+          "league": "underworld_challenge"
+        }
+      ],
+      "site_accepts_teams": [
+        "black_orc",
+        "chaos_dwarf",
+        "goblin",
+        "night_goblin",
+        "ogre",
+        "orc",
+        "skaven",
+        "snotling",
+        "underworld_denizens"
+      ],
+      "profiles": [
+        {
+          "name": "Ripper Bolgrot",
+          "ma": 5,
+          "st": 6,
+          "ag": 5,
+          "pa": 4,
+          "av": 10,
+          "keywords": [
+            "big_guy",
+            "troll"
+          ],
+          "skills": [
+            {
+              "skill": "bullseye",
+              "param": null
+            },
+            {
+              "skill": "grab",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "mighty_blow",
+              "param": null
+            },
+            {
+              "skill": "regeneration",
+              "param": null
+            },
+            {
+              "skill": "throw_team_mate",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "thinking_mans_troll",
+            "name": "Thinking Man's Troll"
+          }
+        }
+      ]
+    },
+    {
+      "id": "rodney_roachbait",
+      "name": "Rodney Roachbait",
+      "cost": 70000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "woodland_league"
+        }
+      ],
+      "site_accepts_teams": [
+        "gnome",
+        "halfling",
+        "wood_elf"
+      ],
+      "profiles": [
+        {
+          "name": "Rodney Roachbait",
+          "ma": 6,
+          "st": 2,
+          "ag": 3,
+          "pa": 4,
+          "av": 7,
+          "keywords": [
+            "gnome",
+            "special"
+          ],
+          "skills": [
+            {
+              "skill": "catch",
+              "param": null
+            },
+            {
+              "skill": "diving_catch",
+              "param": null
+            },
+            {
+              "skill": "jump_up",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "on_the_ball",
+              "param": null
+            },
+            {
+              "skill": "sidestep",
+              "param": null
+            },
+            {
+              "skill": "stunty",
+              "param": null
+            },
+            {
+              "skill": "wrestle",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "catch_of_the_day",
+            "name": "Catch of the Day"
+          }
+        }
+      ]
+    },
+    {
+      "id": "rowana_forestfoot",
+      "name": "Rowana Forestfoot",
+      "cost": 160000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "woodland_league"
+        }
+      ],
+      "site_accepts_teams": [
+        "gnome",
+        "halfling",
+        "wood_elf"
+      ],
+      "profiles": [
+        {
+          "name": "Rowana Forestfoot",
+          "ma": 6,
+          "st": 3,
+          "ag": 3,
+          "pa": 4,
+          "av": 8,
+          "keywords": [
+            "blocker",
+            "gnome"
+          ],
+          "skills": [
+            {
+              "skill": "dodge",
+              "param": null
+            },
+            {
+              "skill": "dump_off",
+              "param": null
+            },
+            {
+              "skill": "guard",
+              "param": null
+            },
+            {
+              "skill": "horns",
+              "param": null
+            },
+            {
+              "skill": "jump_up",
+              "param": null
+            },
+            {
+              "skill": "leap",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            }
+          ],
+          "special_rule": {
+            "id": "bounding_leap",
+            "name": "Bounding Leap"
+          }
+        }
+      ]
+    },
+    {
+      "id": "roxanna_darknail",
+      "name": "Roxanna Darknail",
+      "cost": 270000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "elven_kingdoms_league"
+        }
+      ],
+      "site_accepts_teams": [
+        "dark_elf",
+        "elven_union",
+        "high_elf",
+        "wood_elf"
+      ],
+      "profiles": [
+        {
+          "name": "Roxanna Darknail",
+          "ma": 8,
+          "st": 3,
+          "ag": 1,
+          "pa": 3,
+          "av": 8,
+          "keywords": [
+            "elf",
+            "special"
+          ],
+          "skills": [
+            {
+              "skill": "dodge",
+              "param": null
+            },
+            {
+              "skill": "frenzy",
+              "param": null
+            },
+            {
+              "skill": "jump_up",
+              "param": null
+            },
+            {
+              "skill": "juggernaut",
+              "param": null
+            },
+            {
+              "skill": "leap",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            }
+          ],
+          "special_rule": {
+            "id": "slashing_nails",
+            "name": "Slashing Nails"
+          }
+        }
+      ]
+    },
+    {
+      "id": "rumbelow_sheepskin",
+      "name": "Rumbelow Sheepskin",
+      "cost": 170000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "halfling_thimble_cup"
+        }
+      ],
+      "site_accepts_teams": [
+        "gnome",
+        "halfling"
+      ],
+      "profiles": [
+        {
+          "name": "Rumbelow Sheepskin",
+          "ma": 6,
+          "st": 3,
+          "ag": 3,
+          "pa": 5,
+          "av": 8,
+          "keywords": [
+            "blitzer",
+            "halfling"
+          ],
+          "skills": [
+            {
+              "skill": "block",
+              "param": null
+            },
+            {
+              "skill": "horns",
+              "param": null
+            },
+            {
+              "skill": "juggernaut",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "tackle",
+              "param": null
+            },
+            {
+              "skill": "thick_skull",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "ram",
+            "name": "Ram"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scrappa_sorehead",
+      "name": "Scrappa Sorehead",
+      "cost": 120000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "badlands_brawl"
+        },
+        {
+          "league": "underworld_challenge"
+        }
+      ],
+      "site_accepts_teams": [
+        "black_orc",
+        "chaos_dwarf",
+        "goblin",
+        "night_goblin",
+        "ogre",
+        "orc",
+        "skaven",
+        "snotling",
+        "underworld_denizens"
+      ],
+      "profiles": [
+        {
+          "name": "Scrappa Sorehead",
+          "ma": 7,
+          "st": 2,
+          "ag": 3,
+          "pa": 4,
+          "av": 8,
+          "keywords": [
+            "goblin",
+            "special"
+          ],
+          "skills": [
+            {
+              "skill": "dirty_player",
+              "param": null
+            },
+            {
+              "skill": "dodge",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "pogo",
+              "param": null
+            },
+            {
+              "skill": "right_stuff",
+              "param": null
+            },
+            {
+              "skill": "sprint",
+              "param": null
+            },
+            {
+              "skill": "stunty",
+              "param": null
+            },
+            {
+              "skill": "sure_feet",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "yoink",
+            "name": "Yoink!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scyla_anfingrimm",
+      "name": "Scyla Anfingrimm",
+      "cost": 200000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "special_rule": "favoured_of",
+          "choice": "khorne"
+        }
+      ],
+      "site_accepts_teams": [
+        "chaos_chosen",
+        "chaos_renegades",
+        "khorne",
+        "norse"
+      ],
+      "profiles": [
+        {
+          "name": "Scyla Anfingrimm",
+          "ma": 5,
+          "st": 5,
+          "ag": 4,
+          "pa": 6,
+          "av": 10,
+          "keywords": [
+            "big_guy",
+            "spawn"
+          ],
+          "skills": [
+            {
+              "skill": "claws",
+              "param": null
+            },
+            {
+              "skill": "frenzy",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "mighty_blow",
+              "param": null
+            },
+            {
+              "skill": "prehensile_tail",
+              "param": null
+            },
+            {
+              "skill": "thick_skull",
+              "param": null
+            },
+            {
+              "skill": "unchannelled_fury",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "fury_of_the_blood_god",
+            "name": "Fury of the Blood God"
+          }
+        }
+      ]
+    },
+    {
+      "id": "skitter_stab_stab",
+      "name": "Skitter Stab-Stab",
+      "cost": 170000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "underworld_challenge"
+        }
+      ],
+      "site_accepts_teams": [
+        "goblin",
+        "night_goblin",
+        "skaven",
+        "snotling",
+        "underworld_denizens"
+      ],
+      "profiles": [
+        {
+          "name": "Skitter Stab-Stab",
+          "ma": 9,
+          "st": 2,
+          "ag": 2,
+          "pa": 4,
+          "av": 8,
+          "keywords": [
+            "runner",
+            "skaven"
+          ],
+          "skills": [
+            {
+              "skill": "dodge",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "prehensile_tail",
+              "param": null
+            },
+            {
+              "skill": "shadowing",
+              "param": null
+            },
+            {
+              "skill": "stab",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "master_assassin",
+            "name": "Master Assassin"
+          }
+        }
+      ]
+    },
+    {
+      "id": "skrorg_snowpelt",
+      "name": "Skrorg Snowpelt",
+      "cost": 240000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "old_world_classic"
+        },
+        {
+          "league": "worlds_edge_superleague"
+        }
+      ],
+      "site_accepts_teams": [
+        "bretonnian",
+        "dwarf",
+        "human",
+        "imperial_nobility",
+        "norse",
+        "ogre",
+        "old_world_alliance"
+      ],
+      "profiles": [
+        {
+          "name": "Skrorg Snowpelt",
+          "ma": 5,
+          "st": 5,
+          "ag": 4,
+          "pa": 6,
+          "av": 9,
+          "keywords": [
+            "big_guy",
+            "yhetee"
+          ],
+          "skills": [
+            {
+              "skill": "block",
+              "param": null
+            },
+            {
+              "skill": "claws",
+              "param": null
+            },
+            {
+              "skill": "disturbing_presence",
+              "param": null
+            },
+            {
+              "skill": "juggernaut",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "mighty_blow",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "pump_up_the_crowd",
+            "name": "Pump Up the Crowd"
+          }
+        }
+      ]
+    },
+    {
+      "id": "skrull_halfheight",
+      "name": "Skrull Halfheight",
+      "cost": 150000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "sylvanian_spotlight"
+        },
+        {
+          "league": "worlds_edge_superleague"
+        }
+      ],
+      "site_accepts_teams": [
+        "dwarf",
+        "necromantic_horror",
+        "ogre",
+        "shambling_undead",
+        "tomb_kings",
+        "vampire"
+      ],
+      "profiles": [
+        {
+          "name": "Skrull Halfheight",
+          "ma": 6,
+          "st": 3,
+          "ag": 4,
+          "pa": 3,
+          "av": 9,
+          "keywords": [
+            "dwarf",
+            "skeleton",
+            "thrower",
+            "undead"
+          ],
+          "skills": [
+            {
+              "skill": "accurate",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "nerves_of_steel",
+              "param": null
+            },
+            {
+              "skill": "pass",
+              "param": null
+            },
+            {
+              "skill": "regeneration",
+              "param": null
+            },
+            {
+              "skill": "sure_hands",
+              "param": null
+            },
+            {
+              "skill": "thick_skull",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "strong_passing_game",
+            "name": "Strong Passing Game"
+          }
+        }
+      ]
+    },
+    {
+      "id": "swiftvine_glimmershard",
+      "name": "Swiftvine Glimmershard",
+      "cost": 110000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "woodland_league"
+        }
+      ],
+      "site_accepts_teams": [
+        "gnome",
+        "halfling",
+        "wood_elf"
+      ],
+      "profiles": [
+        {
+          "name": "Swiftvine Glimmershard",
+          "ma": 7,
+          "st": 2,
+          "ag": 3,
+          "pa": 5,
+          "av": 7,
+          "keywords": [
+            "special",
+            "spite"
+          ],
+          "skills": [
+            {
+              "skill": "disturbing_presence",
+              "param": null
+            },
+            {
+              "skill": "fend",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "sidestep",
+              "param": null
+            },
+            {
+              "skill": "stab",
+              "param": null
+            },
+            {
+              "skill": "stunty",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "furious_outburst",
+            "name": "Furious Outburst"
+          }
+        }
+      ]
+    },
+    {
+      "id": "the_black_gobbo",
+      "name": "The Black Gobbo",
+      "cost": 210000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "badlands_brawl"
+        },
+        {
+          "league": "underworld_challenge"
+        }
+      ],
+      "site_accepts_teams": [
+        "black_orc",
+        "chaos_dwarf",
+        "goblin",
+        "night_goblin",
+        "ogre",
+        "orc",
+        "skaven",
+        "snotling",
+        "underworld_denizens"
+      ],
+      "profiles": [
+        {
+          "name": "The Black Gobbo",
+          "ma": 6,
+          "st": 2,
+          "ag": 3,
+          "pa": 3,
+          "av": 8,
+          "keywords": [
+            "goblin",
+            "special"
+          ],
+          "skills": [
+            {
+              "skill": "bombardier",
+              "param": null
+            },
+            {
+              "skill": "disturbing_presence",
+              "param": null
+            },
+            {
+              "skill": "dodge",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "3+"
+            },
+            {
+              "skill": "sidestep",
+              "param": null
+            },
+            {
+              "skill": "sneaky_git",
+              "param": null
+            },
+            {
+              "skill": "stab",
+              "param": null
+            },
+            {
+              "skill": "stunty",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "sneakiest_of_the_lot",
+            "name": "Sneakiest of the Lot"
+          },
+          "corrections": [
+            {
+              "op": "add",
+              "field": "skills",
+              "value": {
+                "skill": "stunty",
+                "param": null
+              },
+              "reason": "Site omits Stunty; present in the rulebook profile (confirmed by Bob, 2026-12-11)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the_mighty_zug",
+      "name": "The Mighty Zug",
+      "cost": 220000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "old_world_classic"
+        },
+        {
+          "league": "worlds_edge_superleague"
+        }
+      ],
+      "site_accepts_teams": [
+        "bretonnian",
+        "dwarf",
+        "human",
+        "imperial_nobility",
+        "norse",
+        "ogre",
+        "old_world_alliance"
+      ],
+      "profiles": [
+        {
+          "name": "The Mighty Zug",
+          "ma": 5,
+          "st": 5,
+          "ag": 4,
+          "pa": 6,
+          "av": 10,
+          "keywords": [
+            "blocker",
+            "human"
+          ],
+          "skills": [
+            {
+              "skill": "block",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "mighty_blow",
+              "param": null
+            },
+            {
+              "skill": "unsteady",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "crushing_blow",
+            "name": "Crushing Blow"
+          }
+        }
+      ]
+    },
+    {
+      "id": "the_swift_twins",
+      "name": "The Swift Twins",
+      "cost": 300000,
+      "mega_star": false,
+      "hired_as_group": true,
+      "plays_for": [
+        {
+          "league": "elven_kingdoms_league"
+        }
+      ],
+      "site_accepts_teams": [
+        "dark_elf",
+        "elven_union",
+        "high_elf",
+        "wood_elf"
+      ],
+      "profiles": [
+        {
+          "name": "Lucien Swift",
+          "ma": 7,
+          "st": 3,
+          "ag": 2,
+          "pa": 3,
+          "av": 9,
+          "keywords": [
+            "blitzer",
+            "elf"
+          ],
+          "skills": [
+            {
+              "skill": "block",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "mighty_blow",
+              "param": null
+            },
+            {
+              "skill": "tackle",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "working_in_tandem",
+            "name": "Working In Tandem"
+          }
+        },
+        {
+          "name": "Valen Swift",
+          "ma": 7,
+          "st": 3,
+          "ag": 2,
+          "pa": 2,
+          "av": 9,
+          "keywords": [
+            "elf",
+            "thrower"
+          ],
+          "skills": [
+            {
+              "skill": "accurate",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "nerves_of_steel",
+              "param": null
+            },
+            {
+              "skill": "pass",
+              "param": null
+            },
+            {
+              "skill": "safe_pass",
+              "param": null
+            },
+            {
+              "skill": "sure_hands",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "working_in_tandem",
+            "name": "Working In Tandem"
+          }
+        }
+      ]
+    },
+    {
+      "id": "thorsson_stoutmead",
+      "name": "Thorsson Stoutmead",
+      "cost": 170000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "old_world_classic"
+        },
+        {
+          "league": "worlds_edge_superleague"
+        }
+      ],
+      "site_accepts_teams": [
+        "bretonnian",
+        "dwarf",
+        "human",
+        "imperial_nobility",
+        "norse",
+        "ogre",
+        "old_world_alliance"
+      ],
+      "profiles": [
+        {
+          "name": "Thorsson Stoutmead",
+          "ma": 6,
+          "st": 3,
+          "ag": 4,
+          "pa": 3,
+          "av": 8,
+          "keywords": [
+            "human",
+            "lineman"
+          ],
+          "skills": [
+            {
+              "skill": "block",
+              "param": null
+            },
+            {
+              "skill": "drunkard",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "thick_skull",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "beer_barrel_bash",
+            "name": "Beer Barrel Bash"
+          }
+        }
+      ]
+    },
+    {
+      "id": "varag_ghoul_chewer",
+      "name": "Varag Ghoul-Chewer",
+      "cost": 260000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "badlands_brawl"
+        }
+      ],
+      "site_accepts_teams": [
+        "black_orc",
+        "chaos_dwarf",
+        "goblin",
+        "ogre",
+        "orc"
+      ],
+      "profiles": [
+        {
+          "name": "Varag Ghoul-Chewer",
+          "ma": 6,
+          "st": 5,
+          "ag": 3,
+          "pa": 5,
+          "av": 10,
+          "keywords": [
+            "blocker",
+            "orc"
+          ],
+          "skills": [
+            {
+              "skill": "block",
+              "param": null
+            },
+            {
+              "skill": "hatred",
+              "param": "Undead"
+            },
+            {
+              "skill": "jump_up",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "mighty_blow",
+              "param": null
+            },
+            {
+              "skill": "thick_skull",
+              "param": null
+            },
+            {
+              "skill": "unsteady",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "krump_and_smash",
+            "name": "Krump and Smash"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wilhelm_chaney",
+      "name": "Wilhelm Chaney",
+      "cost": 220000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "sylvanian_spotlight"
+        }
+      ],
+      "site_accepts_teams": [
+        "necromantic_horror",
+        "tomb_kings",
+        "shambling_undead",
+        "vampire"
+      ],
+      "profiles": [
+        {
+          "name": "Wilhelm Chaney",
+          "ma": 8,
+          "st": 4,
+          "ag": 3,
+          "pa": 4,
+          "av": 9,
+          "keywords": [
+            "blitzer",
+            "undead",
+            "werewolf"
+          ],
+          "skills": [
+            {
+              "skill": "catch",
+              "param": null
+            },
+            {
+              "skill": "claws",
+              "param": null
+            },
+            {
+              "skill": "frenzy",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "regeneration",
+              "param": null
+            },
+            {
+              "skill": "wrestle",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "savage_mauling",
+            "name": "Savage Mauling"
+          }
+        }
+      ]
+    },
+    {
+      "id": "willow_rosebark",
+      "name": "Willow Rosebark",
+      "cost": 160000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "woodland_league"
+        }
+      ],
+      "site_accepts_teams": [
+        "gnome",
+        "halfling",
+        "wood_elf"
+      ],
+      "profiles": [
+        {
+          "name": "Willow Rosebark",
+          "ma": 6,
+          "st": 4,
+          "ag": 3,
+          "pa": 5,
+          "av": 9,
+          "keywords": [
+            "blitzer",
+            "dryad"
+          ],
+          "skills": [
+            {
+              "skill": "dauntless",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "sidestep",
+              "param": null
+            },
+            {
+              "skill": "thick_skull",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "woodland_fury",
+            "name": "Woodland Fury"
+          }
+        }
+      ]
+    },
+    {
+      "id": "withergrasp_doubledrool",
+      "name": "Withergrasp Doubledrool",
+      "cost": 170000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "special_rule": "favoured_of",
+          "choice": "nurgle"
+        }
+      ],
+      "site_accepts_teams": [
+        "chaos_chosen",
+        "chaos_renegades",
+        "nurgle"
+      ],
+      "profiles": [
+        {
+          "name": "Withergrasp Doubledrool",
+          "ma": 6,
+          "st": 3,
+          "ag": 3,
+          "pa": 4,
+          "av": 9,
+          "keywords": [
+            "beastman",
+            "blocker"
+          ],
+          "skills": [
+            {
+              "skill": "foul_appearance",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "prehensile_tail",
+              "param": null
+            },
+            {
+              "skill": "tackle",
+              "param": null
+            },
+            {
+              "skill": "tentacles",
+              "param": null
+            },
+            {
+              "skill": "two_heads",
+              "param": null
+            },
+            {
+              "skill": "wrestle",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "watch_out",
+            "name": "Watch Out!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "zolcath_the_zoat",
+      "name": "Zolcath the Zoat",
+      "cost": 220000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "league": "elven_kingdoms_league"
+        },
+        {
+          "league": "lustrian_superleague"
+        }
+      ],
+      "site_accepts_teams": [
+        "amazon",
+        "dark_elf",
+        "elven_union",
+        "high_elf",
+        "lizardmen",
+        "wood_elf"
+      ],
+      "profiles": [
+        {
+          "name": "Zolcath the Zoat",
+          "ma": 5,
+          "st": 5,
+          "ag": 4,
+          "pa": 5,
+          "av": 10,
+          "keywords": [
+            "big_guy",
+            "zoat"
+          ],
+          "skills": [
+            {
+              "skill": "disturbing_presence",
+              "param": null
+            },
+            {
+              "skill": "juggernaut",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "mighty_blow",
+              "param": null
+            },
+            {
+              "skill": "prehensile_tail",
+              "param": null
+            },
+            {
+              "skill": "regeneration",
+              "param": null
+            },
+            {
+              "skill": "sure_feet",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "excuse_me_are_you_a_zoat",
+            "name": "\"Excuse me, are you a Zoat?\""
+          }
+        }
+      ]
+    },
+    {
+      "id": "zzharg_madeye",
+      "name": "Zzharg Madeye",
+      "cost": 130000,
+      "mega_star": false,
+      "hired_as_group": false,
+      "plays_for": [
+        {
+          "special_rule": "favoured_of",
+          "choice": "hashut"
+        }
+      ],
+      "site_accepts_teams": [
+        "chaos_chosen",
+        "chaos_dwarf"
+      ],
+      "profiles": [
+        {
+          "name": "Zzharg Madeye",
+          "ma": 4,
+          "st": 4,
+          "ag": 4,
+          "pa": 3,
+          "av": 10,
+          "keywords": [
+            "dwarf",
+            "special"
+          ],
+          "skills": [
+            {
+              "skill": "cannoneer",
+              "param": null
+            },
+            {
+              "skill": "hail_mary_pass",
+              "param": null
+            },
+            {
+              "skill": "loner",
+              "param": "4+"
+            },
+            {
+              "skill": "nerves_of_steel",
+              "param": null
+            },
+            {
+              "skill": "secret_weapon",
+              "param": null
+            },
+            {
+              "skill": "thick_skull",
+              "param": null
+            }
+          ],
+          "special_rule": {
+            "id": "blastin_solves_everything",
+            "name": "\"Blastin' Solves Everything\""
+          }
+        }
+      ]
+    }
+  ]
+}

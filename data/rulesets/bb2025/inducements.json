@@ -1,0 +1,412 @@
+{
+  "ruleset": "bb2025",
+  "scraped": "2026-12-11",
+  "inducements": [
+    {
+      "id": "prayers_to_nuffle",
+      "name": "Prayers to Nuffle",
+      "max": 3,
+      "max_variants": [],
+      "cost": 25000,
+      "cost_variants": [],
+      "price_varies": false,
+      "eligibility": {
+        "any_team": true
+      },
+      "options": [],
+      "errata": [
+        {
+          "op": "set",
+          "field": "cost",
+          "previous": 10000,
+          "current": 25000,
+          "source": "dc_2026_11",
+          "ref": "Page 142 - Purchasing Inducements - 0-3 Prayers to Nuffle"
+        }
+      ]
+    },
+    {
+      "id": "part_time_assistant_coach",
+      "name": "Part-time Assistant Coaches",
+      "max": 5,
+      "max_variants": [],
+      "cost": 20000,
+      "cost_variants": [],
+      "price_varies": false,
+      "eligibility": {
+        "any_team": true
+      },
+      "options": []
+    },
+    {
+      "id": "temp_agency_cheerleader",
+      "name": "Temp Agency Cheerleaders",
+      "max": 5,
+      "max_variants": [],
+      "cost": 5000,
+      "cost_variants": [],
+      "price_varies": false,
+      "eligibility": {
+        "any_team": true
+      },
+      "options": []
+    },
+    {
+      "id": "team_mascot",
+      "name": "Team Mascot",
+      "max": 1,
+      "max_variants": [],
+      "cost": 25000,
+      "cost_variants": [],
+      "price_varies": false,
+      "eligibility": {
+        "any_team": true
+      },
+      "options": []
+    },
+    {
+      "id": "weather_mage",
+      "name": "Weather Mage",
+      "max": 1,
+      "max_variants": [],
+      "cost": 25000,
+      "cost_variants": [],
+      "price_varies": false,
+      "eligibility": {
+        "any_team": true
+      },
+      "options": []
+    },
+    {
+      "id": "blitzers_best_keg",
+      "name": "Blitzer's Best Kegs",
+      "max": 2,
+      "max_variants": [],
+      "cost": 50000,
+      "cost_variants": [],
+      "price_varies": false,
+      "eligibility": {
+        "any_team": true
+      },
+      "options": []
+    },
+    {
+      "id": "bribe",
+      "name": "Bribes",
+      "max": 3,
+      "max_variants": [
+        {
+          "condition": {
+            "special_rule": "bribery_and_corruption"
+          },
+          "max": 6
+        }
+      ],
+      "cost": 100000,
+      "cost_variants": [
+        {
+          "condition": {
+            "special_rule": "bribery_and_corruption"
+          },
+          "cost": 50000
+        }
+      ],
+      "price_varies": false,
+      "eligibility": {
+        "any_team": true
+      },
+      "options": []
+    },
+    {
+      "id": "extra_team_training",
+      "name": "Extra Team Training",
+      "max": 8,
+      "max_variants": [],
+      "cost": 100000,
+      "cost_variants": [],
+      "price_varies": false,
+      "eligibility": {
+        "any_team": true
+      },
+      "options": []
+    },
+    {
+      "id": "mortuary_assistant",
+      "name": "Mortuary Assistant",
+      "max": 1,
+      "max_variants": [],
+      "cost": 100000,
+      "cost_variants": [],
+      "price_varies": false,
+      "eligibility": {
+        "special_rule": "masters_of_undeath"
+      },
+      "options": []
+    },
+    {
+      "id": "plague_doctor",
+      "name": "Plague Doctor",
+      "max": 1,
+      "max_variants": [],
+      "cost": 100000,
+      "cost_variants": [],
+      "price_varies": false,
+      "eligibility": {
+        "special_rule": "favoured_of",
+        "choice": "nurgle"
+      },
+      "options": []
+    },
+    {
+      "id": "riotous_rookies",
+      "name": "Riotous Rookies",
+      "max": 1,
+      "max_variants": [],
+      "cost": 150000,
+      "cost_variants": [],
+      "price_varies": false,
+      "eligibility": {
+        "special_rule": "low_cost_linemen"
+      },
+      "options": []
+    },
+    {
+      "id": "wandering_apothecary",
+      "name": "Wandering Apothecary",
+      "max": 2,
+      "max_variants": [],
+      "cost": 100000,
+      "cost_variants": [],
+      "price_varies": false,
+      "eligibility": {
+        "apothecary_allowed": true
+      },
+      "options": []
+    },
+    {
+      "id": "halfling_master_chef",
+      "name": "Halfling Master Chef",
+      "max": 1,
+      "max_variants": [],
+      "cost": 300000,
+      "cost_variants": [
+        {
+          "condition": {
+            "team": "halfling"
+          },
+          "cost": 100000
+        }
+      ],
+      "price_varies": false,
+      "eligibility": {
+        "any_team": true
+      },
+      "options": []
+    },
+    {
+      "id": "biased_referee",
+      "name": "Biased Referee",
+      "max": 1,
+      "max_variants": [],
+      "cost": null,
+      "cost_variants": [],
+      "price_varies": true,
+      "eligibility": null,
+      "options": [
+        {
+          "id": "dodgy_league_rep",
+          "name": "Dodgy League Rep",
+          "cost": 120000,
+          "cost_variants": [
+            {
+              "condition": {
+                "special_rule": "bribery_and_corruption"
+              },
+              "cost": 80000
+            }
+          ],
+          "eligibility": {
+            "any_team": true
+          },
+          "both_teams_may_hire": true
+        }
+      ]
+    },
+    {
+      "id": "infamous_coaching_staff",
+      "name": "Infamous Coaching Staff",
+      "max": 1,
+      "max_variants": [],
+      "cost": null,
+      "cost_variants": [],
+      "price_varies": true,
+      "eligibility": null,
+      "options": [
+        {
+          "id": "josef_bugman",
+          "name": "Josef Bugman",
+          "cost": 100000,
+          "cost_variants": [],
+          "eligibility": {
+            "any_team": true
+          },
+          "excludes_star_player": "josef_bugman",
+          "both_teams_may_hire": true
+        }
+      ]
+    },
+    {
+      "id": "mercenary_player",
+      "name": "Mercenary Players",
+      "max": 3,
+      "max_variants": [],
+      "cost": null,
+      "cost_variants": [],
+      "price_varies": true,
+      "eligibility": {
+        "any_team": true
+      },
+      "options": [],
+      "mercenary": {
+        "surcharge": 30000,
+        "gains": [
+          {
+            "skill": "loner",
+            "param": "4+"
+          }
+        ],
+        "optional_primary_skill_cost": 50000,
+        "max_extra_skills": 1,
+        "counts_toward_positional_qty": true,
+        "hireable_post_game": false
+      }
+    },
+    {
+      "id": "star_player",
+      "name": "Star Players",
+      "max": 2,
+      "max_variants": [],
+      "cost": null,
+      "cost_variants": [],
+      "price_varies": true,
+      "eligibility": {
+        "see": "star_players"
+      },
+      "options": [],
+      "star_players": {
+        "pair_counts_as_one_choice": true,
+        "pair_takes_roster_slots": 2,
+        "cannot_exceed_max_players": 16,
+        "earn_spp": false
+      }
+    },
+    {
+      "id": "wizard",
+      "name": "Wizard",
+      "max": 1,
+      "max_variants": [],
+      "cost": null,
+      "cost_variants": [],
+      "price_varies": true,
+      "eligibility": null,
+      "options": [
+        {
+          "id": "sports_wizard",
+          "name": "Sports-Wizard",
+          "cost": 150000,
+          "cost_variants": [],
+          "eligibility": {
+            "any_team": true
+          },
+          "both_teams_may_hire": true
+        }
+      ]
+    }
+  ],
+  "prayers_to_nuffle": {
+    "dice": "D16",
+    "reroll_duplicates": true,
+    "table": [
+      {
+        "roll": 1,
+        "id": "treacherous_trapdoor",
+        "name": "Treacherous Trapdoor"
+      },
+      {
+        "roll": 2,
+        "id": "friends_with_the_ref",
+        "name": "Friends with the Ref"
+      },
+      {
+        "roll": 3,
+        "id": "stiletto",
+        "name": "Stiletto"
+      },
+      {
+        "roll": 4,
+        "id": "iron_man",
+        "name": "Iron Man"
+      },
+      {
+        "roll": 5,
+        "id": "knuckle_dusters",
+        "name": "Knuckle Dusters"
+      },
+      {
+        "roll": 6,
+        "id": "bad_habits",
+        "name": "Bad Habits"
+      },
+      {
+        "roll": 7,
+        "id": "greasy_cleats",
+        "name": "Greasy Cleats"
+      },
+      {
+        "roll": 8,
+        "id": "blessing_of_nuffle",
+        "name": "Blessing of Nuffle"
+      },
+      {
+        "roll": 9,
+        "id": "moles_under_the_pitch",
+        "name": "Moles Under the Pitch"
+      },
+      {
+        "roll": 10,
+        "id": "perfect_passing",
+        "name": "Perfect Passing"
+      },
+      {
+        "roll": 11,
+        "id": "dazzling_catching",
+        "name": "Dazzling Catching"
+      },
+      {
+        "roll": 12,
+        "id": "fan_interaction",
+        "name": "Fan Interaction"
+      },
+      {
+        "roll": 13,
+        "id": "fouling_frenzy",
+        "name": "Fouling Frenzy"
+      },
+      {
+        "roll": 14,
+        "id": "throw_a_rock",
+        "name": "Throw a Rock"
+      },
+      {
+        "roll": 15,
+        "id": "under_scrutiny",
+        "name": "Under Scrutiny"
+      },
+      {
+        "roll": 16,
+        "id": "intensive_training",
+        "name": "Intensive Training"
+      }
+    ]
+  }
+}

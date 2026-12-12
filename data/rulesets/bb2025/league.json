@@ -1,0 +1,689 @@
+{
+  "ruleset": "bb2025",
+  "scraped": "2026-12-11",
+  "draft": {
+    "budget": 1000000,
+    "min_players": 11,
+    "max_players": 16,
+    "rerolls": {
+      "max": 8,
+      "mid_league_cost_multiplier": 2,
+      "mid_league_counts_at_base_value_for_tv": true
+    },
+    "sideline_staff": {
+      "assistant_coach": {
+        "cost": 10000,
+        "max": 6
+      },
+      "cheerleader": {
+        "cost": 10000,
+        "max": 6
+      },
+      "apothecary": {
+        "cost": 50000,
+        "max": 1,
+        "requires_team_flag": "apothecary_allowed"
+      }
+    },
+    "dedicated_fans": {
+      "start": 1,
+      "max_at_draft": 3,
+      "cost_per_point": 5000,
+      "league_min": 1,
+      "league_max": 7
+    },
+    "constraints": [
+      {
+        "type": "trait_count_not_exceeding_others",
+        "skill": "insignificant",
+        "note": "players with the trait may not outnumber players without it"
+      }
+    ],
+    "position_keywords": [
+      "lineman",
+      "thrower",
+      "catcher",
+      "runner",
+      "blitzer",
+      "blocker",
+      "big_guy",
+      "special"
+    ]
+  },
+  "team_value": {
+    "tv_includes": [
+      "player_current_value",
+      "sideline_staff",
+      "team_rerolls"
+    ],
+    "tv_excludes": [
+      "dedicated_fans",
+      "treasury"
+    ],
+    "player_current_value": "hiring_fee + value_increases",
+    "ctv_excludes": [
+      "players_missing_next_game",
+      "temporarily_retired_players"
+    ],
+    "ctv_includes_journeymen": true,
+    "low_cost_linemen": {
+      "special_rule": "low_cost_linemen",
+      "lineman_hiring_fee_counts_as": 0,
+      "value_increases_still_count": true
+    }
+  },
+  "spp": {
+    "awards": [
+      {
+        "event": "completion",
+        "spp": 1
+      },
+      {
+        "event": "throw_team_mate_superb_throw",
+        "spp": 1,
+        "note": "thrower; thrown player must land on their feet"
+      },
+      {
+        "event": "thrown_player_lands_safely",
+        "spp": 1
+      },
+      {
+        "event": "interception",
+        "spp": 2
+      },
+      {
+        "event": "casualty",
+        "spp": 2,
+        "note": "only casualties from a Block Action knock-down"
+      },
+      {
+        "event": "touchdown",
+        "spp": 3
+      },
+      {
+        "event": "mvp",
+        "spp": 4
+      }
+    ],
+    "team_rule_overrides": [
+      {
+        "special_rule": "brawlin_brutes",
+        "event": "casualty",
+        "spp": 3
+      },
+      {
+        "special_rule": "brawlin_brutes",
+        "event": "touchdown",
+        "spp": 2
+      }
+    ],
+    "prayer_overrides": [
+      {
+        "prayer": "perfect_passing",
+        "event": "completion",
+        "spp": 2
+      },
+      {
+        "prayer": "dazzling_catching",
+        "event": "catch_from_pass_action",
+        "spp": 1
+      },
+      {
+        "prayer": "fan_interaction",
+        "event": "casualty_pushed_into_crowd",
+        "spp": 2
+      },
+      {
+        "prayer": "fouling_frenzy",
+        "event": "casualty_from_foul",
+        "spp": 2
+      }
+    ],
+    "mvp": {
+      "nominees": 6,
+      "dice": "D6"
+    },
+    "star_players_earn_spp": false,
+    "journeymen_earn_spp": true,
+    "must_advance_when_spp_reaches_characteristic_cost": true
+  },
+  "advancement_spp_cost": [
+    {
+      "advancement_number": 1,
+      "level_name": "Experienced",
+      "random_primary": 3,
+      "chosen_primary": 6,
+      "chosen_secondary": 10,
+      "characteristic": 14
+    },
+    {
+      "advancement_number": 2,
+      "level_name": "Veteran",
+      "random_primary": 4,
+      "chosen_primary": 8,
+      "chosen_secondary": 12,
+      "characteristic": 16
+    },
+    {
+      "advancement_number": 3,
+      "level_name": "Emerging Star",
+      "random_primary": 6,
+      "chosen_primary": 12,
+      "chosen_secondary": 16,
+      "characteristic": 20
+    },
+    {
+      "advancement_number": 4,
+      "level_name": "Star",
+      "random_primary": 8,
+      "chosen_primary": 16,
+      "chosen_secondary": 20,
+      "characteristic": 24
+    },
+    {
+      "advancement_number": 5,
+      "level_name": "Superstar",
+      "random_primary": 10,
+      "chosen_primary": 20,
+      "chosen_secondary": 24,
+      "characteristic": 28
+    },
+    {
+      "advancement_number": 6,
+      "level_name": "Legend",
+      "random_primary": 15,
+      "chosen_primary": 30,
+      "chosen_secondary": 34,
+      "characteristic": 38
+    }
+  ],
+  "value_increase": {
+    "primary_skill": 20000,
+    "secondary_skill": 40000,
+    "av": 10000,
+    "ma": 20000,
+    "pa": 20000,
+    "ag": 30000,
+    "st": 60000,
+    "elite_skill_extra": 10000
+  },
+  "characteristic_improvement": {
+    "dice": "D8",
+    "table": [
+      {
+        "roll": [
+          1,
+          1
+        ],
+        "options": [
+          "av"
+        ],
+        "any_characteristic": false
+      },
+      {
+        "roll": [
+          2,
+          2
+        ],
+        "options": [
+          "av",
+          "pa"
+        ],
+        "any_characteristic": false
+      },
+      {
+        "roll": [
+          3,
+          4
+        ],
+        "options": [
+          "av",
+          "ma",
+          "pa"
+        ],
+        "any_characteristic": false
+      },
+      {
+        "roll": [
+          5,
+          5
+        ],
+        "options": [
+          "ma",
+          "pa"
+        ],
+        "any_characteristic": false
+      },
+      {
+        "roll": [
+          6,
+          6
+        ],
+        "options": [
+          "ag",
+          "ma"
+        ],
+        "any_characteristic": false
+      },
+      {
+        "roll": [
+          7,
+          7
+        ],
+        "options": [
+          "ag",
+          "st"
+        ],
+        "any_characteristic": false
+      },
+      {
+        "roll": [
+          8,
+          8
+        ],
+        "options": [
+          "ma",
+          "st",
+          "ag",
+          "pa",
+          "av"
+        ],
+        "any_characteristic": true
+      }
+    ],
+    "may_take_skill_instead": [
+      "primary",
+      "secondary"
+    ]
+  },
+  "characteristic_caps": {
+    "note": "ma/st are plain values (higher is better); ag/pa/av are target numbers N meaning N+ (ag/pa: lower is better, av: higher is better). 'maximum' is the best allowed value.",
+    "limits": {
+      "ma": {
+        "maximum": 9,
+        "minimum": 1
+      },
+      "st": {
+        "maximum": 8,
+        "minimum": 1
+      },
+      "ag": {
+        "maximum": 1,
+        "minimum": 6
+      },
+      "pa": {
+        "maximum": 1,
+        "minimum": 6
+      },
+      "av": {
+        "maximum": 11,
+        "minimum": 3
+      }
+    },
+    "max_improvements_per_characteristic": 2
+  },
+  "random_skill": {
+    "rolls": 2,
+    "pick_one": true,
+    "dice": [
+      "D6",
+      "D6"
+    ]
+  },
+  "winnings": {
+    "fan_factor": {
+      "dice": "D3",
+      "plus": "dedicated_fans"
+    },
+    "fan_attendance": "sum of both teams' fan_factor",
+    "formula": "(fan_attendance / 2 + touchdowns_scored + (1 if no player stalled else 0)) * multiplier",
+    "fan_attendance_divisor": 2,
+    "no_stalling_bonus": 1,
+    "multiplier": 10000,
+    "rounding": null
+  },
+  "dedicated_fans_update": {
+    "dice": "D6",
+    "win": {
+      "condition": "roll >= dedicated_fans",
+      "change": 1,
+      "max": 7
+    },
+    "loss": {
+      "condition": "roll < dedicated_fans",
+      "change": -1,
+      "min": 1
+    },
+    "draw": {
+      "change": 0
+    }
+  },
+  "expensive_mistakes": {
+    "threshold": 100000,
+    "dice": "D6",
+    "bands": [
+      {
+        "treasury_min": 100000,
+        "treasury_max": 195000,
+        "results": {
+          "1": "minor_incident",
+          "2": "crisis_averted",
+          "3": "crisis_averted",
+          "4": "crisis_averted",
+          "5": "crisis_averted",
+          "6": "crisis_averted"
+        }
+      },
+      {
+        "treasury_min": 200000,
+        "treasury_max": 295000,
+        "results": {
+          "1": "minor_incident",
+          "2": "minor_incident",
+          "3": "crisis_averted",
+          "4": "crisis_averted",
+          "5": "crisis_averted",
+          "6": "crisis_averted"
+        }
+      },
+      {
+        "treasury_min": 300000,
+        "treasury_max": 395000,
+        "results": {
+          "1": "major_incident",
+          "2": "minor_incident",
+          "3": "minor_incident",
+          "4": "crisis_averted",
+          "5": "crisis_averted",
+          "6": "crisis_averted"
+        }
+      },
+      {
+        "treasury_min": 400000,
+        "treasury_max": 495000,
+        "results": {
+          "1": "major_incident",
+          "2": "major_incident",
+          "3": "minor_incident",
+          "4": "minor_incident",
+          "5": "crisis_averted",
+          "6": "crisis_averted"
+        }
+      },
+      {
+        "treasury_min": 500000,
+        "treasury_max": 595000,
+        "results": {
+          "1": "catastrophe",
+          "2": "major_incident",
+          "3": "major_incident",
+          "4": "minor_incident",
+          "5": "minor_incident",
+          "6": "crisis_averted"
+        }
+      },
+      {
+        "treasury_min": 600000,
+        "treasury_max": null,
+        "results": {
+          "1": "catastrophe",
+          "2": "catastrophe",
+          "3": "major_incident",
+          "4": "major_incident",
+          "5": "minor_incident",
+          "6": "minor_incident"
+        }
+      }
+    ],
+    "outcomes": {
+      "crisis_averted": {
+        "name": "Crisis Averted",
+        "effect": {
+          "type": "none"
+        }
+      },
+      "minor_incident": {
+        "name": "Minor Incident",
+        "effect": {
+          "type": "lose",
+          "dice": "D3",
+          "multiplier": 10000
+        }
+      },
+      "major_incident": {
+        "name": "Major Incident",
+        "effect": {
+          "type": "halve",
+          "round_down_to": 5000
+        }
+      },
+      "catastrophe": {
+        "name": "Catastrophe",
+        "effect": {
+          "type": "keep_only",
+          "dice": "2D6",
+          "multiplier": 10000
+        }
+      }
+    },
+    "not_applied_to": [
+      "glittering_prizes"
+    ]
+  },
+  "post_game_sequence": [
+    "record_outcome_and_collect_winnings",
+    "update_dedicated_fans",
+    "player_advancement",
+    "hiring_firing_and_temporarily_retiring",
+    "expensive_mistakes",
+    "prepare_for_next_fixture"
+  ],
+  "hiring": {
+    "fire_min_eligible_players": 11,
+    "rerolls_cannot_be_removed": true,
+    "steps": [
+      "remove_dead",
+      "hire_players",
+      "fire_players",
+      "sideline_staff_and_rerolls",
+      "hire_journeymen"
+    ],
+    "temporarily_retired": {
+      "counts_toward_max_players": true,
+      "counts_for_ctv": false,
+      "trigger": "lasting_injury"
+    }
+  },
+  "journeymen": {
+    "source": "lineman positional with qty_max 16",
+    "gains": [
+      {
+        "skill": "loner",
+        "param": "4+"
+      }
+    ],
+    "fill_to_available_players": 11,
+    "counts_for_ctv": true,
+    "hire_cost": "hiring_fee + value_increases",
+    "on_hire_loses": [
+      "loner"
+    ],
+    "keeps_spp": true
+  },
+  "petty_cash": {
+    "higher_ctv_spends_treasury_first": true,
+    "lower_ctv_petty_cash": "ctv_difference + gold spent from treasury by higher-CTV team",
+    "lower_ctv_treasury_top_up_max": 50000,
+    "unspent_petty_cash_lost": true,
+    "equal_ctv_treasury_spending_allowed": false
+  },
+  "getting_even": {
+    "triggers": [
+      "seriously_hurt",
+      "serious_injury",
+      "lasting_injury"
+    ],
+    "dice": "D6",
+    "success_on": 4,
+    "gain": {
+      "skill": "hatred",
+      "param": "keyword of the player who caused the casualty"
+    },
+    "excluded_keywords": [
+      "big_guy",
+      "blitzer",
+      "blocker",
+      "catcher",
+      "lineman",
+      "runner",
+      "special",
+      "thrower"
+    ]
+  },
+  "conceding": {
+    "opponent_min_score": [
+      2,
+      0
+    ],
+    "opponent_extra_mvp": 1,
+    "conceder_mvp": false,
+    "conceder_winnings": 0,
+    "opponent_winnings": "(fan_attendance + touchdowns_scored) * 10000",
+    "conceder_spp_lost": true,
+    "conceder_dedicated_fans_loss": {
+      "dice": "D3",
+      "min": 1
+    },
+    "veteran_desertion": {
+      "min_advancements": 3,
+      "dice": "D6",
+      "stays_on": 4
+    },
+    "without_penalty": {
+      "condition": "cannot set up 3+ players on the Line of Scrimmage",
+      "opponent_min_score": [
+        2,
+        0
+      ],
+      "other_penalties": false
+    }
+  },
+  "unplayed_fixture": {
+    "result": "loss_for_both",
+    "mvp": false,
+    "winnings": 0,
+    "real_life_concession": {
+      "conceder": "concede_without_penalty",
+      "opponent_mvps": 2,
+      "opponent_winnings": {
+        "dice": "D6",
+        "multiplier": 10000
+      }
+    }
+  },
+  "friendlies": {
+    "spp": false,
+    "league_points": false,
+    "winnings": false,
+    "casualty_result": "badly_hurt",
+    "miss_next_game_carries": true
+  },
+  "league_points": {
+    "win": 3,
+    "draw": 1,
+    "loss": 0,
+    "optional_bonuses": [
+      {
+        "id": "score_3_plus_touchdowns",
+        "points": 1,
+        "min_touchdowns_scored": 3
+      },
+      {
+        "id": "concede_0_touchdowns",
+        "points": 1,
+        "max_touchdowns_conceded": 0
+      },
+      {
+        "id": "cause_3_plus_casualties",
+        "points": 1,
+        "min_spp_casualties": 3
+      }
+    ],
+    "optional_bonus_usage": [
+      "add_to_total",
+      "tiebreaker"
+    ],
+    "traditional_tiebreakers": [
+      "touchdown_difference",
+      "touchdowns_scored",
+      "casualties_caused"
+    ]
+  },
+  "prizes": {
+    "1st": {
+      "gold": 100000,
+      "league_trophy": true
+    },
+    "2nd": {
+      "gold": 60000
+    },
+    "3rd": {
+      "gold": 30000
+    },
+    "league_trophy": {
+      "extra_team_reroll": 1,
+      "cost": 0,
+      "counts_for_tv": true,
+      "held_until": "end of next season"
+    }
+  },
+  "organisation": {
+    "min_teams": 4,
+    "min_teams_per_division": 4,
+    "recommended_playoff_sizes": [
+      4,
+      8,
+      16
+    ],
+    "playoffs_use_extra_time_and_penalties": true
+  },
+  "redraft": {
+    "steps": [
+      "rest_and_relaxation",
+      "raise_funds",
+      "redraft_team"
+    ],
+    "base_budget": 1000000,
+    "adds_treasury": true,
+    "bonus_per_fixture_played": 20000,
+    "bonus_per_win": 20000,
+    "bonus_per_draw": 10000,
+    "recommended_budget_cap": 1300000,
+    "agent_fee_per_previous_season": 20000,
+    "agent_fee_affects_current_value": false,
+    "rehire_cost": "current_value + agent_fee * previous_seasons",
+    "carry_over_staff_and_rerolls_at": "standard_cost",
+    "rest_and_relaxation": {
+      "miss_next_game_cleared": true,
+      "niggling_injury": {
+        "dice": "D6",
+        "apothecary_modifier": 1,
+        "removed_on": 4,
+        "per": "niggling_injury"
+      },
+      "acquired_hatred": {
+        "dice": "D6",
+        "lost_on": 4,
+        "per": "hatred_type",
+        "inherent_excluded": true
+      },
+      "temporarily_retired": {
+        "dice": "D6",
+        "apothecary_modifier": 1,
+        "reduction_removed_on": 4,
+        "per": "characteristic_reduction",
+        "not_rehired": "retire"
+      }
+    }
+  }
+}

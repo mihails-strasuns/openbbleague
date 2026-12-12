@@ -1,0 +1,485 @@
+{
+  "ruleset": "bb2025",
+  "scraped": "2026-12-11",
+  "documents": [
+    {
+      "id": "dc_2026_11",
+      "title": "Blood Bowl December Update (FAQ and errata)",
+      "publisher": "Games Workshop",
+      "date": "2026-12-09",
+      "announcement_url": "https://www.warhammer-community.com/en-gb/articles/0yv5odwz/blood-bowl-december-update-gives-deathrollers-and-dashing-knights-new-life/",
+      "download_url": "https://www.warhammer-community.com/en-gb/downloads/blood-bowl/"
+    }
+  ],
+  "entries": [
+    {
+      "ref": "Page 33 - Modifying Dice Rolls",
+      "rulebook_pages": [
+        33
+      ],
+      "kind": "rules_text",
+      "structured_changes": 0,
+      "rules_text": {
+        "targets": []
+      }
+    },
+    {
+      "ref": "Page 35 - The Turnover",
+      "rulebook_pages": [
+        35
+      ],
+      "kind": "rules_text",
+      "structured_changes": 0,
+      "rules_text": {
+        "targets": []
+      }
+    },
+    {
+      "ref": "Page 71 - Fumbled Pass",
+      "rulebook_pages": [
+        71
+      ],
+      "kind": "rules_text",
+      "structured_changes": 0,
+      "rules_text": {
+        "targets": []
+      }
+    },
+    {
+      "ref": "Page 122 - Traits!",
+      "rulebook_pages": [
+        122
+      ],
+      "kind": "rules_text",
+      "structured_changes": 0,
+      "rules_text": {
+        "targets": []
+      }
+    },
+    {
+      "ref": "Page 124 - Ball & Chain - Third Paragraph",
+      "rulebook_pages": [
+        124
+      ],
+      "kind": "rules_text",
+      "structured_changes": 0,
+      "rules_text": {
+        "targets": [
+          {
+            "skill": "ball_and_chain"
+          }
+        ]
+      }
+    },
+    {
+      "ref": "Page 126 - Skills and Traits - Bullseye",
+      "rulebook_pages": [
+        126
+      ],
+      "kind": "data+rules_text",
+      "structured_changes": 1,
+      "rules_text": {
+        "targets": [
+          {
+            "skill": "bullseye"
+          }
+        ]
+      }
+    },
+    {
+      "ref": "Page 136 - Skills and Traits - Steady Footing",
+      "rulebook_pages": [
+        136
+      ],
+      "kind": "rules_text",
+      "structured_changes": 0,
+      "rules_text": {
+        "targets": [
+          {
+            "skill": "steady_footing"
+          }
+        ]
+      }
+    },
+    {
+      "ref": "Page 136 - Skills and Traits - Strong Arm",
+      "rulebook_pages": [
+        136
+      ],
+      "kind": "data+rules_text",
+      "structured_changes": 1,
+      "rules_text": {
+        "targets": [
+          {
+            "skill": "strong_arm"
+          }
+        ]
+      }
+    },
+    {
+      "ref": "Page 142 - Purchasing Inducements - 0-3 Prayers to Nuffle",
+      "rulebook_pages": [
+        142
+      ],
+      "kind": "data",
+      "structured_changes": 1
+    },
+    {
+      "ref": "Page 155 - Special Rules - Team Captain",
+      "rulebook_pages": [
+        155
+      ],
+      "kind": "rules_text",
+      "structured_changes": 0,
+      "rules_text": {
+        "targets": [
+          {
+            "special_rule": "team_captain"
+          }
+        ]
+      }
+    },
+    {
+      "ref": "Page 162 - Bretonnian Teams - Knight Catcher",
+      "rulebook_pages": [
+        162
+      ],
+      "kind": "data",
+      "structured_changes": 2
+    },
+    {
+      "ref": "Page 162 - Bretonnian Teams - Grail Knight",
+      "rulebook_pages": [
+        162
+      ],
+      "kind": "data",
+      "structured_changes": 2
+    },
+    {
+      "ref": "Page 165 - Chaos Renegade Teams - Ogre",
+      "rulebook_pages": [
+        165
+      ],
+      "kind": "data",
+      "structured_changes": 2
+    },
+    {
+      "ref": "Page 167 - Dwarf Teams - Dwarf Runner",
+      "rulebook_pages": [
+        167
+      ],
+      "kind": "data",
+      "structured_changes": 1
+    },
+    {
+      "ref": "Page 167 - Dwarf Teams - Deathroller",
+      "rulebook_pages": [
+        167
+      ],
+      "kind": "data",
+      "structured_changes": 1
+    },
+    {
+      "ref": "Pages 172, 173 & 180 - Human Teams, Imperial Nobility Teams, Old World Alliance Teams - Ogre",
+      "rulebook_pages": [
+        172,
+        173,
+        180
+      ],
+      "kind": "data",
+      "structured_changes": 3
+    },
+    {
+      "ref": "Page 180 - Old World Alliance Teams - Halfling Hopeful",
+      "rulebook_pages": [
+        180
+      ],
+      "kind": "data",
+      "structured_changes": 1
+    },
+    {
+      "ref": "Page 180 - Old World Alliance Teams - Altern Forest Treeman",
+      "rulebook_pages": [
+        180
+      ],
+      "kind": "data",
+      "structured_changes": 1
+    },
+    {
+      "ref": "Page 181 - Orc Teams - Goblin Lineman",
+      "rulebook_pages": [
+        181
+      ],
+      "kind": "data",
+      "structured_changes": 1
+    },
+    {
+      "ref": "Page 181 - Orc Teams - Big Un Blocker",
+      "rulebook_pages": [
+        181
+      ],
+      "kind": "data",
+      "structured_changes": 2
+    }
+  ],
+  "changes": [
+    {
+      "op": "set",
+      "field": "cost",
+      "previous": 85000,
+      "current": 90000,
+      "source": "dc_2026_11",
+      "ref": "Page 162 - Bretonnian Teams - Knight Catcher",
+      "location": {
+        "file": "teams.json",
+        "team": "bretonnian",
+        "positional": "bretonnian_knight_catcher"
+      }
+    },
+    {
+      "op": "add",
+      "field": "skills",
+      "value": {
+        "skill": "hit_and_run",
+        "param": null
+      },
+      "source": "dc_2026_11",
+      "ref": "Page 162 - Bretonnian Teams - Knight Catcher",
+      "location": {
+        "file": "teams.json",
+        "team": "bretonnian",
+        "positional": "bretonnian_knight_catcher"
+      }
+    },
+    {
+      "op": "set",
+      "field": "cost",
+      "previous": 95000,
+      "current": 100000,
+      "source": "dc_2026_11",
+      "ref": "Page 162 - Bretonnian Teams - Grail Knight",
+      "location": {
+        "file": "teams.json",
+        "team": "bretonnian",
+        "positional": "grail_knight"
+      }
+    },
+    {
+      "op": "set",
+      "field": "st",
+      "previous": 3,
+      "current": 4,
+      "source": "dc_2026_11",
+      "ref": "Page 162 - Bretonnian Teams - Grail Knight",
+      "location": {
+        "file": "teams.json",
+        "team": "bretonnian",
+        "positional": "grail_knight"
+      }
+    },
+    {
+      "op": "set",
+      "field": "skills",
+      "key": {
+        "skill": "loner"
+      },
+      "attr": "param",
+      "previous": "4+",
+      "current": "3+",
+      "source": "dc_2026_11",
+      "ref": "Page 165 - Chaos Renegade Teams - Ogre",
+      "location": {
+        "file": "teams.json",
+        "team": "chaos_renegades",
+        "positional": "ogre"
+      }
+    },
+    {
+      "op": "add",
+      "field": "skills",
+      "value": {
+        "skill": "mighty_blow",
+        "param": null
+      },
+      "source": "dc_2026_11",
+      "ref": "Page 165 - Chaos Renegade Teams - Ogre",
+      "location": {
+        "file": "teams.json",
+        "team": "chaos_renegades",
+        "positional": "ogre"
+      }
+    },
+    {
+      "op": "add",
+      "field": "secondary",
+      "value": "agility",
+      "source": "dc_2026_11",
+      "ref": "Page 167 - Dwarf Teams - Dwarf Runner",
+      "location": {
+        "file": "teams.json",
+        "team": "dwarf",
+        "positional": "dwarf_runner"
+      }
+    },
+    {
+      "op": "set",
+      "field": "cost",
+      "previous": 170000,
+      "current": 120000,
+      "source": "dc_2026_11",
+      "ref": "Page 167 - Dwarf Teams - Deathroller",
+      "location": {
+        "file": "teams.json",
+        "team": "dwarf",
+        "positional": "deathroller"
+      }
+    },
+    {
+      "op": "remove",
+      "field": "secondary",
+      "value": "mutation",
+      "source": "dc_2026_11",
+      "ref": "Pages 172, 173 & 180 - Human Teams, Imperial Nobility Teams, Old World Alliance Teams - Ogre",
+      "location": {
+        "file": "teams.json",
+        "team": "human",
+        "positional": "ogre"
+      }
+    },
+    {
+      "op": "remove",
+      "field": "secondary",
+      "value": "mutation",
+      "source": "dc_2026_11",
+      "ref": "Pages 172, 173 & 180 - Human Teams, Imperial Nobility Teams, Old World Alliance Teams - Ogre",
+      "location": {
+        "file": "teams.json",
+        "team": "imperial_nobility",
+        "positional": "ogre"
+      }
+    },
+    {
+      "op": "set",
+      "field": "qty_max",
+      "previous": 5,
+      "current": 3,
+      "source": "dc_2026_11",
+      "ref": "Page 180 - Old World Alliance Teams - Halfling Hopeful",
+      "location": {
+        "file": "teams.json",
+        "team": "old_world_alliance",
+        "positional": "halfling_hopeful"
+      }
+    },
+    {
+      "op": "remove",
+      "field": "secondary",
+      "value": "mutation",
+      "source": "dc_2026_11",
+      "ref": "Pages 172, 173 & 180 - Human Teams, Imperial Nobility Teams, Old World Alliance Teams - Ogre",
+      "location": {
+        "file": "teams.json",
+        "team": "old_world_alliance",
+        "positional": "ogre"
+      }
+    },
+    {
+      "op": "add",
+      "field": "skills",
+      "value": {
+        "skill": "loner",
+        "param": "4+"
+      },
+      "source": "dc_2026_11",
+      "ref": "Page 180 - Old World Alliance Teams - Altern Forest Treeman",
+      "location": {
+        "file": "teams.json",
+        "team": "old_world_alliance",
+        "positional": "altern_forest_treeman"
+      }
+    },
+    {
+      "op": "set",
+      "field": "pa",
+      "previous": 3,
+      "current": 4,
+      "source": "dc_2026_11",
+      "ref": "Page 181 - Orc Teams - Goblin Lineman",
+      "location": {
+        "file": "teams.json",
+        "team": "orc",
+        "positional": "goblin_lineman"
+      }
+    },
+    {
+      "op": "remove",
+      "field": "primary",
+      "value": "general",
+      "source": "dc_2026_11",
+      "ref": "Page 181 - Orc Teams - Big Un Blocker",
+      "location": {
+        "file": "teams.json",
+        "team": "orc",
+        "positional": "big_un_blocker"
+      }
+    },
+    {
+      "op": "add",
+      "field": "secondary",
+      "value": "general",
+      "source": "dc_2026_11",
+      "ref": "Page 181 - Orc Teams - Big Un Blocker",
+      "location": {
+        "file": "teams.json",
+        "team": "orc",
+        "positional": "big_un_blocker"
+      }
+    },
+    {
+      "op": "set",
+      "field": "cost",
+      "previous": 10000,
+      "current": 25000,
+      "source": "dc_2026_11",
+      "ref": "Page 142 - Purchasing Inducements - 0-3 Prayers to Nuffle",
+      "location": {
+        "file": "inducements.json",
+        "inducement": "prayers_to_nuffle"
+      }
+    },
+    {
+      "op": "set",
+      "field": "requires_any_of",
+      "previous": [
+        "throw_team_mate"
+      ],
+      "current": [
+        "throw_team_mate",
+        "kick_team_mate"
+      ],
+      "source": "dc_2026_11",
+      "ref": "Page 126 - Skills and Traits - Bullseye",
+      "location": {
+        "file": "skills.json",
+        "skill": "bullseye"
+      }
+    },
+    {
+      "op": "set",
+      "field": "requires_any_of",
+      "previous": [
+        "throw_team_mate"
+      ],
+      "current": [
+        "throw_team_mate",
+        "kick_team_mate"
+      ],
+      "source": "dc_2026_11",
+      "ref": "Page 136 - Skills and Traits - Strong Arm",
+      "location": {
+        "file": "skills.json",
+        "skill": "strong_arm"
+      }
+    }
+  ]
+}

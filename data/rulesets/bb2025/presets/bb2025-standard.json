@@ -1,0 +1,16 @@
+{
+  "id": "bb2025-standard",
+  "name": "BB2025 standard league rules",
+  "ruleset": "bb2025",
+  "version": 1,
+  "parent": null,
+  "note": "The rulebook's league rules as scraped, plus the draft policy the rulebook implies but does not give as numbers.",
+  "steps": [
+    {
+      "op": "set",
+      "path": "draft.sell_refund_percent",
+      "value": { "drafting": 100, "ready": 0 },
+      "note": "Changing your mind while drafting costs nothing; after the draft nothing is refunded."
+    }
+  ]
+}

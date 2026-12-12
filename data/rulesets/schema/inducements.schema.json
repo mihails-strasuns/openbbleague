@@ -1,0 +1,334 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.bbgit.invalid/rulesets/inducements.schema.json",
+  "title": "Inducements",
+  "description": "Inducements and the Prayers to Nuffle table.",
+  "type": "object",
+  "required": [
+    "ruleset",
+    "scraped",
+    "inducements",
+    "prayers_to_nuffle"
+  ],
+  "properties": {
+    "ruleset": {
+      "$ref": "common.schema.json#/$defs/ruleset_id"
+    },
+    "scraped": {
+      "$ref": "common.schema.json#/$defs/date"
+    },
+    "inducements": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/inducement"
+      },
+      "minItems": 1
+    },
+    "prayers_to_nuffle": {
+      "type": "object",
+      "required": [
+        "dice",
+        "reroll_duplicates",
+        "table"
+      ],
+      "properties": {
+        "dice": {
+          "$ref": "common.schema.json#/$defs/dice"
+        },
+        "reroll_duplicates": {
+          "type": "boolean"
+        },
+        "table": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "roll",
+              "id",
+              "name"
+            ],
+            "properties": {
+              "roll": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "id": {
+                "$ref": "common.schema.json#/$defs/id"
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "additionalProperties": false
+          },
+          "minItems": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "condition": {
+      "description": "Exactly one condition.",
+      "type": "object",
+      "properties": {
+        "special_rule": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "team": {
+          "$ref": "common.schema.json#/$defs/id"
+        }
+      },
+      "additionalProperties": false,
+      "minProperties": 1,
+      "maxProperties": 1
+    },
+    "cost_variant": {
+      "type": "object",
+      "required": [
+        "condition",
+        "cost"
+      ],
+      "properties": {
+        "condition": {
+          "$ref": "#/$defs/condition"
+        },
+        "cost": {
+          "$ref": "common.schema.json#/$defs/money"
+        }
+      },
+      "additionalProperties": false
+    },
+    "max_variant": {
+      "type": "object",
+      "required": [
+        "condition",
+        "max"
+      ],
+      "properties": {
+        "condition": {
+          "$ref": "#/$defs/condition"
+        },
+        "max": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "eligibility": {
+      "type": "object",
+      "properties": {
+        "any_team": {
+          "type": "boolean"
+        },
+        "apothecary_allowed": {
+          "type": "boolean"
+        },
+        "special_rule": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "choice": {
+          "description": "Required choice of the special rule.",
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "see": {
+          "description": "Eligibility defined elsewhere, e.g. star_players.",
+          "$ref": "common.schema.json#/$defs/id"
+        }
+      },
+      "additionalProperties": false,
+      "minProperties": 1,
+      "dependentRequired": {
+        "choice": [
+          "special_rule"
+        ]
+      }
+    },
+    "option": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "cost",
+        "cost_variants",
+        "eligibility",
+        "both_teams_may_hire"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "cost": {
+          "$ref": "common.schema.json#/$defs/money"
+        },
+        "cost_variants": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/cost_variant"
+          }
+        },
+        "eligibility": {
+          "$ref": "#/$defs/eligibility"
+        },
+        "both_teams_may_hire": {
+          "type": "boolean"
+        },
+        "excludes_star_player": {
+          "$ref": "common.schema.json#/$defs/id"
+        }
+      },
+      "allOf": [
+        {
+          "$ref": "common.schema.json#/$defs/amendable"
+        }
+      ],
+      "unevaluatedProperties": false
+    },
+    "inducement": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "max",
+        "cost",
+        "price_varies",
+        "eligibility",
+        "cost_variants",
+        "max_variants",
+        "options"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "max": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "cost": {
+          "description": "Null when price_varies.",
+          "anyOf": [
+            {
+              "$ref": "common.schema.json#/$defs/money"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "price_varies": {
+          "description": "Cost lives in options or another rule.",
+          "type": "boolean"
+        },
+        "eligibility": {
+          "description": "Null when eligibility lives on the options.",
+          "anyOf": [
+            {
+              "$ref": "#/$defs/eligibility"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "cost_variants": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/cost_variant"
+          }
+        },
+        "max_variants": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/max_variant"
+          }
+        },
+        "options": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/option"
+          }
+        },
+        "mercenary": {
+          "type": "object",
+          "required": [
+            "counts_toward_positional_qty",
+            "gains",
+            "hireable_post_game",
+            "max_extra_skills",
+            "optional_primary_skill_cost",
+            "surcharge"
+          ],
+          "properties": {
+            "counts_toward_positional_qty": {
+              "type": "boolean"
+            },
+            "gains": {
+              "type": "array",
+              "items": {
+                "$ref": "common.schema.json#/$defs/skill_ref"
+              }
+            },
+            "hireable_post_game": {
+              "type": "boolean"
+            },
+            "max_extra_skills": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "optional_primary_skill_cost": {
+              "$ref": "common.schema.json#/$defs/money"
+            },
+            "surcharge": {
+              "$ref": "common.schema.json#/$defs/money"
+            }
+          },
+          "additionalProperties": false
+        },
+        "star_players": {
+          "type": "object",
+          "required": [
+            "cannot_exceed_max_players",
+            "earn_spp",
+            "pair_counts_as_one_choice",
+            "pair_takes_roster_slots"
+          ],
+          "properties": {
+            "cannot_exceed_max_players": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "earn_spp": {
+              "type": "boolean"
+            },
+            "pair_counts_as_one_choice": {
+              "type": "boolean"
+            },
+            "pair_takes_roster_slots": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "allOf": [
+        {
+          "$ref": "common.schema.json#/$defs/amendable"
+        }
+      ],
+      "unevaluatedProperties": false
+    }
+  }
+}

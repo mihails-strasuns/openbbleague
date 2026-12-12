@@ -1,0 +1,47 @@
+{
+  "ruleset": "bb2025",
+  "scraped": "2026-12-11",
+  "common_budgets": [
+    1100000,
+    1150000,
+    1200000
+  ],
+  "spend_all_gold": true,
+  "dedicated_fans_start": 0,
+  "skill_points_by_tier": {
+    "1": 6,
+    "2": 8,
+    "3": 9,
+    "4": 10
+  },
+  "skill_point_costs": {
+    "primary_skill": 1,
+    "secondary_skill": 2,
+    "star_player": 2,
+    "mega_star": 4
+  },
+  "max_secondary_skills_by_tier": {
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 4
+  },
+  "max_star_players_by_tier": {
+    "1": 1,
+    "2": 2,
+    "3": 2,
+    "4": 2
+  },
+  "max_mega_stars": 1,
+  "max_extra_skills_per_player": 1,
+  "max_each_elite_skill": 4,
+  "skills_add_value": false,
+  "pair_star_counts_as_one_choice": true,
+  "mega_stars": [
+    "griff_oberwald",
+    "hakflem_skuttlespike",
+    "hthark_the_unstoppable",
+    "ivan_the_animal_deathshroud",
+    "morg_n_thorg"
+  ]
+}

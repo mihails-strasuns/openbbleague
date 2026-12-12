@@ -1,0 +1,29 @@
+[package]
+name = "bbgit-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[dependencies]
+anyhow = "1.0.105"
+bbgit-core = { version = "0.1.0", path = "../bbgit-core" }
+clap = { version = "4.6.10", features = ["derive", "env"] }
+comfy-table = "8.0.1"
+owo-colors = "4.4.2"
+rustyline = "19.0.0"
+serde_json = "1.0.157"
+shlex = "2.0.1"
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+assert_cmd = "2.2.2"
+tempfile = "3.27.0"
+rusqlite = { version = "0.44.0", features = ["bundled"] }
+
+[[bin]]
+name = "bbgit"
+path = "src/main.rs"
